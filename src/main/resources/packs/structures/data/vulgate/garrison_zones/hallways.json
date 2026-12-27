@@ -1,0 +1,32 @@
+{
+  "templates": [
+    "minecraft:trial_chambers/hallway/cache_1",
+    "minecraft:trial_chambers/hallway/corner_staircase",
+    "minecraft:trial_chambers/hallway/corner_staircase_down",
+    "minecraft:trial_chambers/hallway/left_corner",
+    "minecraft:trial_chambers/hallway/right_corner",
+    "minecraft:trial_chambers/hallway/long_straight_staircase",
+    "minecraft:trial_chambers/hallway/long_straight_staircase_down",
+    "minecraft:trial_chambers/hallway/lower_hallway_connector",
+    "minecraft:trial_chambers/hallway/upper_hallway_connector",
+    "minecraft:trial_chambers/hallway/straight",
+    "minecraft:trial_chambers/hallway/straight_staircase",
+    "minecraft:trial_chambers/hallway/straight_staircase_down",
+    "vulgate:chamber/alchemist_passage"
+  ],
+  "population": "normal",
+  "spawns": [
+    {
+      "mob": "tuff_golem",
+      "weight": 4,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "mob": "silverfish",
+      "weight": 4,
+      "min": 1,
+      "max": 3
+    }
+  ]
+}

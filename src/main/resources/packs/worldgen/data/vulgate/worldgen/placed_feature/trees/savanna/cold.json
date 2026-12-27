@@ -1,0 +1,153 @@
+{
+  "feature": "vulgate:trees/savanna/cold",
+  "placement": [
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:trees/savanna/cold",
+      "noise_scale": 1.0,
+      "noise_minimum": 0.5,
+      "noise_maximum": 6.5,
+      "count_minimum": 0,
+      "count_maximum": 6,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                2,
+                2,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                -2,
+                2,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                0,
+                2,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                0,
+                2,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                2,
+                -3,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                -2,
+                -3,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -3,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -3,
+                -2
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:would_survive",
+        "state": {
+          "Name": "minecraft:oak_sapling",
+          "Properties": {
+            "stage": "0"
+          }
+        }
+      }
+    }
+  ]
+}

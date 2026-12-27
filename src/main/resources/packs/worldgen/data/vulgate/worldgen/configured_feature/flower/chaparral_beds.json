@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 64,
+    "xz_spread": 6,
+    "y_spread": 3,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:noise_provider",
+            "seed": 3457,
+            "noise": {
+              "firstOctave": -5,
+              "amplitudes": [
+                1
+              ]
+            },
+            "scale": 1.0,
+            "states": [
+              {
+                "Name": "nomansland:white_flowerbed"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:yellow_flowerbed"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:white_flowerbed"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:yellow_flowerbed"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air",
+            "offset": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

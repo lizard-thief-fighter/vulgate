@@ -1,0 +1,48 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": [
+    "nomansland:creeper_monument",
+    "nomansland:deep_well",
+    "nomansland:desert_ruin",
+    "nomansland:desert_well",
+    "nomansland:sniffer_monument",
+    "nomansland:meeting_point",
+    "nomansland:dream_meeting_point"
+  ],
+  "spawn_condition": {
+    "type": "lithostitched:all_of",
+    "conditions": [
+      {
+        "type": "lithostitched:height_filter",
+        "range_type": "heightmap_relative",
+        "heightmap": "OCEAN_FLOOR_WG",
+        "permitted_range": {
+          "min_inclusive": -16,
+          "max_inclusive": 0
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 12,
+        "distance_between_points": 4,
+        "condition": {
+          "type": "lithostitched:not",
+          "condition": {
+            "type": "lithostitched:height_filter",
+            "range_type": "heightmap_relative",
+            "heightmap": "OCEAN_FLOOR_WG",
+            "permitted_range": {
+              "min_inclusive": -3,
+              "max_inclusive": 3
+            }
+          }
+        },
+        "allowed_count": {
+          "min_inclusive": 0,
+          "max_inclusive": 0
+        }
+      }
+    ]
+  },
+  "append": false
+}

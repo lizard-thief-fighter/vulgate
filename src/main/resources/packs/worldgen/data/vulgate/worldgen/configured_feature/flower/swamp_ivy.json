@@ -1,0 +1,95 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 64,
+    "xz_spread": 5,
+    "y_spread": 2,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:noise_provider",
+            "seed": 4570,
+            "noise": {
+              "firstOctave": -5,
+              "amplitudes": [
+                1
+              ]
+            },
+            "scale": 1.0,
+            "states": [
+              {
+                "Name": "nomansland:ground_ivy"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:ground_ivy"
+              },
+              {
+                "Name": "nomansland:ground_ivy"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:ground_ivy"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:ground_ivy"
+              },
+              {
+                "Name": "nomansland:ground_ivy"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:ground_ivy"
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:air",
+                "offset": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:grass_block",
+                  "minecraft:mud"
+                ],
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

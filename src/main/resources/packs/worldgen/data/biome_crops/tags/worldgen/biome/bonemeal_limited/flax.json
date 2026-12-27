@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:badlands",
+    "minecraft:desert",
+    "vulgate:arid_river",
+    "minecraft:savanna",
+    "vulgate:lush_desert",
+    "minecraft:wooded_badlands"
+  ]
+}

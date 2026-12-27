@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "vulgate:snowy_tundra",
+    "minecraft:snowy_taiga"
+  ]
+}

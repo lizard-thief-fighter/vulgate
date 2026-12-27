@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:nether_wastes",
+    {
+      "id": "abyssaline:overgrown_wastes",
+      "required": false
+    },
+    {
+      "id": "abyssaline:distorted_wastes",
+      "required": false
+    },
+    {
+      "id": "abyssaline:crimson_steppe",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "vulgate:tundra",
+    "vulgate:chaparral",
+    "vulgate:bayou",
+    "vulgate:lush_desert"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:snowy_taiga",
+    "vulgate:snowy_tundra",
+    "minecraft:grove",
+    "minecraft:frozen_river",
+    "minecraft:frozen_ocean"
+  ]
+}

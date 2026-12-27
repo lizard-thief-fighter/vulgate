@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:forest",
+    "minecraft:dark_forest",
+    "minecraft:cherry_grove",
+    "minecraft:meadow",
+    "minecraft:taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "vulgate:tundra",
+    "minecraft:lush_caves"
+  ]
+}

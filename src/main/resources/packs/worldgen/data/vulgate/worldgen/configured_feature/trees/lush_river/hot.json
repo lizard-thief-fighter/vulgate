@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.08,
+        "feature": {
+          "feature": "vulgate:tree/jungle_mega",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.5109,
+        "feature": {
+          "feature": "vulgate:tree/jungle_small",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1111,
+        "feature": {
+          "feature": "vulgate:tree/mangrove_large",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "vulgate:tree/mangrove_small",
+      "placement": []
+    }
+  }
+}

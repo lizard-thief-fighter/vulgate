@@ -1,0 +1,10 @@
+{
+  "feature": "nomansland:patch_duckweed",
+  "placement": [
+    {"type": "minecraft:rarity_filter", "chance": 3},
+    {"type": "minecraft:in_square"},
+    {"type": "minecraft:heightmap", "heightmap": "WORLD_SURFACE_WG"},
+    {"type": "minecraft:surface_water_depth_filter", "max_water_depth": 3},
+    {"type": "minecraft:biome"}
+  ]
+}

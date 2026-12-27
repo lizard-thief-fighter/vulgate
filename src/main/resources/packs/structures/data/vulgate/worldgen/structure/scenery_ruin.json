@@ -1,0 +1,8 @@
+{
+  "type": "vulgate:scenery_floor",
+  "biomes": "#vulgate:has_structure/scenery_ruin",
+  "step": "underground_decoration",
+  "terrain_adaptation": "beard_thin",
+  "spawn_overrides": {},
+  "start_pool": "vulgate:scenery/ruins"
+}

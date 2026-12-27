@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 256,
+    "xz_spread": 10,
+    "y_spread": 3,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:noise_provider",
+            "seed": 7741,
+            "noise": {
+              "firstOctave": -5,
+              "amplitudes": [
+                1.0
+              ]
+            },
+            "scale": 1.0,
+            "states": [
+              {
+                "Name": "nomansland:oat_grass"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+          }
+        }
+      ]
+    }
+  }
+}

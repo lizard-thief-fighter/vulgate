@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_ore/diamond",
+  "features": [
+    "vulgate:ore/diamond",
+    "vulgate:ore/diamond_medium"
+  ],
+  "step": "underground_ores"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "minecraft:lush_caves",
+  "features": ["vulgate:colony/brown_cave", "vulgate:colony/red_cave", "vulgate:colony/field_cave"],
+  "steps": "vegetal_decoration"
+}

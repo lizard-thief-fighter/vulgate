@@ -1,0 +1,7 @@
+{
+  "type": "lithostitched:composite",
+  "config": {
+    "features": ["vulgate:fairy_ring/clear_flowers", "vulgate:fairy_ring/field_mushroom_ring"],
+    "placement_type": "never_cancel"
+  }
+}

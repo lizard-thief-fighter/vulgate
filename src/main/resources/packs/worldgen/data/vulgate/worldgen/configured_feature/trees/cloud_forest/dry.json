@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.47,
+        "feature": {
+          "feature": "vulgate:tree/birch_large",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.3774,
+        "feature": {
+          "feature": "vulgate:tree/birch_small",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.6061,
+        "feature": {
+          "feature": "vulgate:tree/walnut_large",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "vulgate:tree/walnut_small",
+      "placement": []
+    }
+  }
+}

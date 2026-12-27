@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:old_growth_birch_forest",
+    "minecraft:savanna",
+    "minecraft:plains",
+    "minecraft:desert",
+    "minecraft:badlands",
+    "minecraft:swamp"
+  ]
+}

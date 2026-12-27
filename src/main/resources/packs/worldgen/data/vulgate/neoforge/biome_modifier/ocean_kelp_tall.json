@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": ["minecraft:ocean", "minecraft:deep_ocean"],
+  "features": "vulgate:ocean/kelp_tall",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.445,
+        "feature": {
+          "feature": "vulgate:tree/oak_small",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.009,
+        "feature": {
+          "feature": "vulgate:tree/oak_bees",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.5455,
+        "feature": {
+          "feature": "vulgate:tree/birch_small",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "vulgate:tree/walnut_small",
+      "placement": []
+    }
+  }
+}

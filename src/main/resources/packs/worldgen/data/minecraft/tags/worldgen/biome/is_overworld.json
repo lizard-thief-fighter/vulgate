@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "vulgate:tundra",
+    "vulgate:snowy_tundra",
+    "vulgate:arid_river",
+    "vulgate:lush_river",
+    "vulgate:chaparral",
+    "vulgate:cloud_forest",
+    "vulgate:bayou",
+    "vulgate:lush_desert"
+  ]
+}

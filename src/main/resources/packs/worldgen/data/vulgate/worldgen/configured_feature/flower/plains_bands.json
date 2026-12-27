@@ -1,0 +1,125 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 32,
+    "xz_spread": 4,
+    "y_spread": 2,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:noise_provider",
+            "seed": 4568,
+            "noise": {
+              "firstOctave": -5,
+              "amplitudes": [
+                1
+              ]
+            },
+            "scale": 1.0,
+            "states": [
+              {
+                "Name": "nomansland:yellow_flowerbed"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:clover_patch"
+              },
+              {
+                "Name": "minecraft:dandelion"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:blue_lupine"
+              },
+              {
+                "Name": "nomansland:clover_patch"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:cornflower"
+              },
+              {
+                "Name": "nomansland:blue_flowerbed"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:yellow_lupine"
+              },
+              {
+                "Name": "nomansland:clover_patch"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:cornflower"
+              },
+              {
+                "Name": "nomansland:yellow_flowerbed"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:clover_patch"
+              },
+              {
+                "Name": "nomansland:blue_lupine"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:dandelion"
+              },
+              {
+                "Name": "nomansland:blue_flowerbed"
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:air",
+                "offset": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "#vulgate:paths",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

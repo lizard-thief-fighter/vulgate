@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:soul_sand_valley",
+    "minecraft:nether_wastes",
+    {
+      "id": "abyssaline:infected_valley",
+      "required": false
+    }
+  ]
+}

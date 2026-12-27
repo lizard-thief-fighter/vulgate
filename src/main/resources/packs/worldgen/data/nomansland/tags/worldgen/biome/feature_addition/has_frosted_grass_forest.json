@@ -1,0 +1,24 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:frozen_peaks",
+    "minecraft:frozen_river",
+    "minecraft:grove",
+    "minecraft:ice_spikes",
+    "minecraft:jagged_peaks",
+    "minecraft:snowy_beach",
+    "vulgate:snowy_tundra",
+    {
+      "id": "nomansland:frozen_shore",
+      "required": false
+    },
+    {
+      "id": "nomansland:frozen_woods",
+      "required": false
+    },
+    {
+      "id": "nomansland:maple_grove",
+      "required": false
+    }
+  ]
+}

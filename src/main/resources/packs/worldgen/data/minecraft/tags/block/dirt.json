@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:dirt_path",
+    "nomansland:dirt_path"
+  ],
+  "remove": [
+    "minecraft:mycelium"
+  ]
+}

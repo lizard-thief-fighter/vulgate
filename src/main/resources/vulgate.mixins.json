@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "vulgate.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChamberSinglePoolElementMixin",
+    "ChamberStructureMixin",
+    "ChorusPlantBlockMixin",
+    "ExplorationMapFunctionAccessor",
+    "FallenTreeFeatureMixin",
+    "FortressSinglePoolElementMixin",
+    "GarrisonPotBlockEntityMixin",
+    "GarrisonPotBlockMixin",
+    "LootPoolSingletonContainerMixin",
+    "NMLSurfaceRulesMixin",
+    "NyliumBlockMixin",
+    "OceanRuinPieceMixin",
+    "SinglePoolElementAccessor",
+    "TreasureMapForEmeraldsMixin",
+    "WorldGenRegionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

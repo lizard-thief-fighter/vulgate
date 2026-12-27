@@ -1,0 +1,38 @@
+{
+  "feature": "minecraft:bamboo_no_podzol",
+  "placement": [
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:trees/stony_shore/bamboo",
+      "noise_scale": 1.0,
+      "noise_minimum": 0.5,
+      "noise_maximum": 40.5,
+      "count_minimum": 0,
+      "count_maximum": 40,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:would_survive",
+        "state": {
+          "Name": "minecraft:bamboo_sapling"
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:old_growth_birch_forest",
+    "minecraft:cherry_grove",
+    "minecraft:dark_forest",
+    "minecraft:forest",
+    "vulgate:bayou",
+    "minecraft:meadow",
+    "minecraft:swamp"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "fallback": "vulgate:chamber/alchemist_cap",
+  "elements": [
+    {
+      "weight": 150,
+      "element": {
+        "element_type": "lithostitched:delegating",
+        "delegate": {
+          "element_type": "vulgate:chamber_alchemist",
+          "location": "nomansland:alchemist_ruins/moon_sanctum_1",
+          "processors": "nomansland:alchemist_ruins",
+          "projection": "rigid"
+        },
+        "name": "vulgate:chamber_moon_sanctum",
+        "max_count": 1
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "vulgate:chamber_alchemist",
+        "location": "nomansland:alchemist_ruins/rooms/large/sanctum_1",
+        "processors": "nomansland:alchemist_ruins",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "vulgate:chamber_alchemist",
+        "location": "nomansland:alchemist_ruins/rooms/large/sanctum_2",
+        "processors": "nomansland:alchemist_ruins",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "vulgate:chamber_alchemist",
+        "location": "nomansland:alchemist_ruins/rooms/small/pool_1",
+        "processors": "nomansland:alchemist_ruins",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "vulgate:chamber_alchemist",
+        "location": "nomansland:alchemist_ruins/rooms/small/pool_2",
+        "processors": "nomansland:alchemist_ruins",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "vulgate:chamber_alchemist",
+        "location": "nomansland:alchemist_ruins/rooms/small/pool_3",
+        "processors": "nomansland:alchemist_ruins",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "vulgate:chamber_alchemist",
+        "location": "nomansland:alchemist_ruins/rooms/small/storage_11",
+        "processors": "nomansland:alchemist_ruins",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "vulgate:chamber_alchemist",
+        "location": "nomansland:alchemist_ruins/rooms/small/storage_16",
+        "processors": "nomansland:alchemist_ruins",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

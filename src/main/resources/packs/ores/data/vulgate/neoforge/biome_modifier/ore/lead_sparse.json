@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oreganized_plumbum"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      {
+        "type": "neoforge:not",
+        "value": "#vulgate:has_ore/lead"
+      }
+    ]
+  },
+  "features": [
+    "vulgate:ore/lead_sparse"
+  ],
+  "step": "underground_ores"
+}

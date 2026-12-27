@@ -1,0 +1,20 @@
+{
+  "advancement.vulgate.find_alchemist_ruins": "Discover the trial chambers that swallowed an ancestral ruin",
+  "biome.vulgate.arid_river": "Arid River",
+  "biome.vulgate.bayou": "Bayou",
+  "biome.vulgate.chaparral": "Chaparral",
+  "biome.vulgate.cloud_forest": "Cloud Forest",
+  "biome.vulgate.lush_desert": "Lush Desert",
+  "biome.vulgate.lush_river": "Lush River",
+  "biome.vulgate.snowy_tundra": "Snowy Tundra",
+  "biome.vulgate.tundra": "Tundra",
+  "block.vulgate.suspicious_soul_sand": "Suspicious Soul Sand",
+  "vulgate.configs.biomes": "[Vulgate] No Man's Land's own biomes were on in %s. They don't work with this worldgen, so they were turned off.",
+  "vulgate.configs.differ": "[Vulgate] Some settings differ from what this worldgen is made for, so the world will come out differently:",
+  "vulgate.configs.entry": "%1$s: %2$s is %3$s, meant to be %4$s",
+  "vulgate.configs.more": "and %s more, see the log",
+  "vulgate.configuration.ores": "Ores",
+  "vulgate.configuration.ores.tooltip": "Use the Vulgate ore layout. Off leaves ores to vanilla and other mods. Needs a restart, only affects new chunks.",
+  "vulgate.configuration.structures": "Structures",
+  "vulgate.configuration.structures.tooltip": "Use Vulgate's structure changes: removed, reworked and added structures, their loot, maps and mobs. Off leaves structures to vanilla and other mods. Needs a restart. Chunks that already exist keep their structures."
+}

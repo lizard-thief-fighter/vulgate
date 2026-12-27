@@ -1,0 +1,358 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.3333333333333333,
+        "feature": {
+          "feature": {
+            "type": "minecraft:random_patch",
+            "config": {
+              "tries": 256,
+              "xz_spread": 10,
+              "y_spread": 3,
+              "feature": {
+                "feature": {
+                  "type": "minecraft:random_selector",
+                  "config": {
+                    "features": [
+                      {
+                        "chance": 0.0833,
+                        "feature": {
+                          "feature": {
+                            "type": "minecraft:simple_block",
+                            "config": {
+                              "to_place": {
+                                "type": "minecraft:weighted_state_provider",
+                                "entries": [
+                                  {
+                                    "data": {
+                                      "Name": "minecraft:dandelion"
+                                    },
+                                    "weight": 1
+                                  },
+                                  {
+                                    "data": {
+                                      "Name": "nomansland:yellow_lupine"
+                                    },
+                                    "weight": 1
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          "placement": []
+                        }
+                      }
+                    ],
+                    "default": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "config": {
+                          "to_place": {
+                            "type": "minecraft:noise_provider",
+                            "seed": 94676,
+                            "noise": {
+                              "firstOctave": -5,
+                              "amplitudes": [
+                                1.0
+                              ]
+                            },
+                            "scale": 1.0,
+                            "states": [
+                              {
+                                "Name": "nomansland:yellow_flowerbed"
+                              },
+                              {
+                                "Name": "minecraft:air"
+                              },
+                              {
+                                "Name": "minecraft:air"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "placement": []
+                    }
+                  }
+                },
+                "placement": [
+                  {
+                    "type": "minecraft:block_predicate_filter",
+                    "predicate": {
+                      "type": "minecraft:all_of",
+                      "predicates": [
+                        {
+                          "type": "minecraft:matching_blocks",
+                          "blocks": "minecraft:air",
+                          "offset": [
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_blocks",
+                          "blocks": [
+                            "minecraft:grass_block",
+                            "minecraft:dirt",
+                            "minecraft:coarse_dirt",
+                            "minecraft:podzol"
+                          ],
+                          "offset": [
+                            0,
+                            -1,
+                            0
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.5,
+        "feature": {
+          "feature": {
+            "type": "minecraft:random_patch",
+            "config": {
+              "tries": 256,
+              "xz_spread": 10,
+              "y_spread": 3,
+              "feature": {
+                "feature": {
+                  "type": "minecraft:random_selector",
+                  "config": {
+                    "features": [
+                      {
+                        "chance": 0.1667,
+                        "feature": {
+                          "feature": {
+                            "type": "minecraft:simple_block",
+                            "config": {
+                              "to_place": {
+                                "type": "minecraft:weighted_state_provider",
+                                "entries": [
+                                  {
+                                    "data": {
+                                      "Name": "minecraft:oxeye_daisy"
+                                    },
+                                    "weight": 1
+                                  },
+                                  {
+                                    "data": {
+                                      "Name": "minecraft:azure_bluet"
+                                    },
+                                    "weight": 1
+                                  },
+                                  {
+                                    "data": {
+                                      "Name": "minecraft:lily_of_the_valley"
+                                    },
+                                    "weight": 1
+                                  },
+                                  {
+                                    "data": {
+                                      "Name": "minecraft:white_tulip"
+                                    },
+                                    "weight": 1
+                                  },
+                                  {
+                                    "data": {
+                                      "Name": "minecraft:pink_tulip"
+                                    },
+                                    "weight": 1
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          "placement": []
+                        }
+                      }
+                    ],
+                    "default": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "config": {
+                          "to_place": {
+                            "type": "minecraft:noise_provider",
+                            "seed": 31964,
+                            "noise": {
+                              "firstOctave": -5,
+                              "amplitudes": [
+                                1.0
+                              ]
+                            },
+                            "scale": 1.0,
+                            "states": [
+                              {
+                                "Name": "nomansland:white_flowerbed"
+                              },
+                              {
+                                "Name": "minecraft:air"
+                              },
+                              {
+                                "Name": "minecraft:air"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "placement": []
+                    }
+                  }
+                },
+                "placement": [
+                  {
+                    "type": "minecraft:block_predicate_filter",
+                    "predicate": {
+                      "type": "minecraft:all_of",
+                      "predicates": [
+                        {
+                          "type": "minecraft:matching_blocks",
+                          "blocks": "minecraft:air",
+                          "offset": [
+                            0,
+                            0,
+                            0
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_blocks",
+                          "blocks": [
+                            "minecraft:grass_block",
+                            "minecraft:dirt",
+                            "minecraft:coarse_dirt",
+                            "minecraft:podzol"
+                          ],
+                          "offset": [
+                            0,
+                            -1,
+                            0
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": {
+        "type": "minecraft:random_patch",
+        "config": {
+          "tries": 256,
+          "xz_spread": 10,
+          "y_spread": 3,
+          "feature": {
+            "feature": {
+              "type": "minecraft:random_selector",
+              "config": {
+                "features": [
+                  {
+                    "chance": 0.0455,
+                    "feature": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "config": {
+                          "to_place": {
+                            "type": "minecraft:weighted_state_provider",
+                            "entries": [
+                              {
+                                "data": {
+                                  "Name": "minecraft:cornflower"
+                                },
+                                "weight": 1
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "placement": []
+                    }
+                  }
+                ],
+                "default": {
+                  "feature": {
+                    "type": "minecraft:simple_block",
+                    "config": {
+                      "to_place": {
+                        "type": "minecraft:noise_provider",
+                        "seed": 90124,
+                        "noise": {
+                          "firstOctave": -5,
+                          "amplitudes": [
+                            1.0
+                          ]
+                        },
+                        "scale": 1.0,
+                        "states": [
+                          {
+                            "Name": "nomansland:blue_flowerbed"
+                          },
+                          {
+                            "Name": "minecraft:air"
+                          },
+                          {
+                            "Name": "minecraft:air"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "placement": []
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air",
+                      "offset": [
+                        0,
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": [
+                        "minecraft:grass_block",
+                        "minecraft:dirt",
+                        "minecraft:coarse_dirt",
+                        "minecraft:podzol"
+                      ],
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      },
+      "placement": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:forest",
+    "minecraft:flower_forest",
+    "minecraft:swamp",
+    "minecraft:wooded_badlands",
+    "#minecraft:is_savanna",
+    "#minecraft:is_jungle"
+  ]
+}

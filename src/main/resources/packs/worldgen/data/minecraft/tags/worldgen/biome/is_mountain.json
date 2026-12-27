@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "vulgate:snowy_tundra"
+  ],
+  "remove": [
+    "minecraft:cherry_grove"
+  ]
+}

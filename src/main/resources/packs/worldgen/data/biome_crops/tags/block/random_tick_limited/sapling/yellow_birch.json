@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nomansland:yellow_birch_sapling",
+      "required": false
+    }
+  ]
+}

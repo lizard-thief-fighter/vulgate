@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.42,
+        "feature": {
+          "feature": "vulgate:tree/frosted_spruce_small",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.3103,
+        "feature": {
+          "feature": "vulgate:tree/frosted_spruce_large",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.7,
+        "feature": {
+          "feature": "vulgate:tree/frosted_pine_small",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "vulgate:tree/frosted_pine_large",
+      "placement": []
+    }
+  }
+}

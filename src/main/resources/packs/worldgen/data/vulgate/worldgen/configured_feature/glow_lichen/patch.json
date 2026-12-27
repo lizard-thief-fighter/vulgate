@@ -1,0 +1,1346 @@
+{
+ "type": "minecraft:simple_random_selector",
+ "config": {
+  "features": [
+   {
+    "feature": {
+     "type": "minecraft:disk",
+     "config": {
+      "state_provider": {
+       "fallback": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+         "Name": "minecraft:air"
+        }
+       },
+       "rules": [
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           1,
+           0
+          ],
+          "direction": "down"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "true",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           0,
+           -1
+          ],
+          "direction": "south"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "true",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           0,
+           1
+          ],
+          "direction": "north"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "true",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           1,
+           0,
+           0
+          ],
+          "direction": "west"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "true",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           -1,
+           0,
+           0
+          ],
+          "direction": "east"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "true",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           -1,
+           0
+          ],
+          "direction": "up"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "true",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "target": {
+       "type": "minecraft:all_of",
+       "predicates": [
+        {
+         "type": "minecraft:matching_blocks",
+         "blocks": "minecraft:air"
+        },
+        {
+         "type": "minecraft:any_of",
+         "predicates": [
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            1,
+            0
+           ],
+           "direction": "down"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            0,
+            -1
+           ],
+           "direction": "south"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            0,
+            1
+           ],
+           "direction": "north"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            1,
+            0,
+            0
+           ],
+           "direction": "west"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            -1,
+            0,
+            0
+           ],
+           "direction": "east"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            -1,
+            0
+           ],
+           "direction": "up"
+          }
+         ]
+        }
+       ]
+      },
+      "radius": {
+       "type": "minecraft:uniform",
+       "min_inclusive": 4,
+       "max_inclusive": 8
+      },
+      "half_height": 4
+     }
+    },
+    "placement": []
+   },
+   {
+    "feature": {
+     "type": "minecraft:disk",
+     "config": {
+      "state_provider": {
+       "fallback": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+         "Name": "minecraft:air"
+        }
+       },
+       "rules": [
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           1,
+           0
+          ],
+          "direction": "down"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "true",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           0,
+           -1
+          ],
+          "direction": "south"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "true",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           0,
+           1
+          ],
+          "direction": "north"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "true",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           1,
+           0,
+           0
+          ],
+          "direction": "west"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "true",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           -1,
+           0,
+           0
+          ],
+          "direction": "east"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "true",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           -1,
+           0
+          ],
+          "direction": "up"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "true",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "target": {
+       "type": "minecraft:all_of",
+       "predicates": [
+        {
+         "type": "minecraft:matching_blocks",
+         "blocks": "minecraft:air"
+        },
+        {
+         "type": "minecraft:any_of",
+         "predicates": [
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            1,
+            0
+           ],
+           "direction": "down"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            0,
+            -1
+           ],
+           "direction": "south"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            0,
+            1
+           ],
+           "direction": "north"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            1,
+            0,
+            0
+           ],
+           "direction": "west"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            -1,
+            0,
+            0
+           ],
+           "direction": "east"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            -1,
+            0
+           ],
+           "direction": "up"
+          }
+         ]
+        }
+       ]
+      },
+      "radius": {
+       "type": "minecraft:uniform",
+       "min_inclusive": 4,
+       "max_inclusive": 8
+      },
+      "half_height": 4
+     }
+    },
+    "placement": []
+   },
+   {
+    "feature": {
+     "type": "minecraft:disk",
+     "config": {
+      "state_provider": {
+       "fallback": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+         "Name": "minecraft:air"
+        }
+       },
+       "rules": [
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           1,
+           0
+          ],
+          "direction": "down"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "true",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           0,
+           -1
+          ],
+          "direction": "south"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "true",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           0,
+           1
+          ],
+          "direction": "north"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "true",
+             "east": "false",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           1,
+           0,
+           0
+          ],
+          "direction": "west"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "true",
+             "west": "false",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           -1,
+           0,
+           0
+          ],
+          "direction": "east"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "true",
+             "down": "false",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        },
+        {
+         "if_true": {
+          "type": "minecraft:has_sturdy_face",
+          "offset": [
+           0,
+           -1,
+           0
+          ],
+          "direction": "up"
+         },
+         "then": {
+          "type": "minecraft:noise_provider",
+          "seed": 5150,
+          "noise": {
+           "firstOctave": -4,
+           "amplitudes": [
+            1.0,
+            1.0
+           ]
+          },
+          "scale": 1.0,
+          "states": [
+           {
+            "Name": "minecraft:glow_lichen",
+            "Properties": {
+             "up": "false",
+             "north": "false",
+             "south": "false",
+             "east": "false",
+             "west": "false",
+             "down": "true",
+             "waterlogged": "false"
+            }
+           },
+           {
+            "Name": "minecraft:air"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "target": {
+       "type": "minecraft:all_of",
+       "predicates": [
+        {
+         "type": "minecraft:matching_blocks",
+         "blocks": "minecraft:air"
+        },
+        {
+         "type": "minecraft:any_of",
+         "predicates": [
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            1,
+            0
+           ],
+           "direction": "down"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            0,
+            -1
+           ],
+           "direction": "south"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            0,
+            1
+           ],
+           "direction": "north"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            1,
+            0,
+            0
+           ],
+           "direction": "west"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            -1,
+            0,
+            0
+           ],
+           "direction": "east"
+          },
+          {
+           "type": "minecraft:has_sturdy_face",
+           "offset": [
+            0,
+            -1,
+            0
+           ],
+           "direction": "up"
+          }
+         ]
+        }
+       ]
+      },
+      "radius": {
+       "type": "minecraft:uniform",
+       "min_inclusive": 4,
+       "max_inclusive": 8
+      },
+      "half_height": 4
+     }
+    },
+    "placement": []
+   },
+   {
+    "feature": {
+     "type": "minecraft:random_patch",
+     "config": {
+      "tries": 3,
+      "xz_spread": 8,
+      "y_spread": 2,
+      "feature": {
+       "feature": {
+        "type": "minecraft:disk",
+        "config": {
+         "state_provider": {
+          "fallback": {
+           "type": "minecraft:simple_state_provider",
+           "state": {
+            "Name": "minecraft:air"
+           }
+          },
+          "rules": [
+           {
+            "if_true": {
+             "type": "minecraft:has_sturdy_face",
+             "offset": [
+              0,
+              1,
+              0
+             ],
+             "direction": "down"
+            },
+            "then": {
+             "type": "minecraft:noise_provider",
+             "seed": 5150,
+             "noise": {
+              "firstOctave": -4,
+              "amplitudes": [
+               1.0,
+               1.0
+              ]
+             },
+             "scale": 1.0,
+             "states": [
+              {
+               "Name": "minecraft:glow_lichen",
+               "Properties": {
+                "up": "true",
+                "north": "false",
+                "south": "false",
+                "east": "false",
+                "west": "false",
+                "down": "false",
+                "waterlogged": "false"
+               }
+              },
+              {
+               "Name": "minecraft:air"
+              }
+             ]
+            }
+           },
+           {
+            "if_true": {
+             "type": "minecraft:has_sturdy_face",
+             "offset": [
+              0,
+              0,
+              -1
+             ],
+             "direction": "south"
+            },
+            "then": {
+             "type": "minecraft:noise_provider",
+             "seed": 5150,
+             "noise": {
+              "firstOctave": -4,
+              "amplitudes": [
+               1.0,
+               1.0
+              ]
+             },
+             "scale": 1.0,
+             "states": [
+              {
+               "Name": "minecraft:glow_lichen",
+               "Properties": {
+                "up": "false",
+                "north": "true",
+                "south": "false",
+                "east": "false",
+                "west": "false",
+                "down": "false",
+                "waterlogged": "false"
+               }
+              },
+              {
+               "Name": "minecraft:air"
+              }
+             ]
+            }
+           },
+           {
+            "if_true": {
+             "type": "minecraft:has_sturdy_face",
+             "offset": [
+              0,
+              0,
+              1
+             ],
+             "direction": "north"
+            },
+            "then": {
+             "type": "minecraft:noise_provider",
+             "seed": 5150,
+             "noise": {
+              "firstOctave": -4,
+              "amplitudes": [
+               1.0,
+               1.0
+              ]
+             },
+             "scale": 1.0,
+             "states": [
+              {
+               "Name": "minecraft:glow_lichen",
+               "Properties": {
+                "up": "false",
+                "north": "false",
+                "south": "true",
+                "east": "false",
+                "west": "false",
+                "down": "false",
+                "waterlogged": "false"
+               }
+              },
+              {
+               "Name": "minecraft:air"
+              }
+             ]
+            }
+           },
+           {
+            "if_true": {
+             "type": "minecraft:has_sturdy_face",
+             "offset": [
+              1,
+              0,
+              0
+             ],
+             "direction": "west"
+            },
+            "then": {
+             "type": "minecraft:noise_provider",
+             "seed": 5150,
+             "noise": {
+              "firstOctave": -4,
+              "amplitudes": [
+               1.0,
+               1.0
+              ]
+             },
+             "scale": 1.0,
+             "states": [
+              {
+               "Name": "minecraft:glow_lichen",
+               "Properties": {
+                "up": "false",
+                "north": "false",
+                "south": "false",
+                "east": "true",
+                "west": "false",
+                "down": "false",
+                "waterlogged": "false"
+               }
+              },
+              {
+               "Name": "minecraft:air"
+              }
+             ]
+            }
+           },
+           {
+            "if_true": {
+             "type": "minecraft:has_sturdy_face",
+             "offset": [
+              -1,
+              0,
+              0
+             ],
+             "direction": "east"
+            },
+            "then": {
+             "type": "minecraft:noise_provider",
+             "seed": 5150,
+             "noise": {
+              "firstOctave": -4,
+              "amplitudes": [
+               1.0,
+               1.0
+              ]
+             },
+             "scale": 1.0,
+             "states": [
+              {
+               "Name": "minecraft:glow_lichen",
+               "Properties": {
+                "up": "false",
+                "north": "false",
+                "south": "false",
+                "east": "false",
+                "west": "true",
+                "down": "false",
+                "waterlogged": "false"
+               }
+              },
+              {
+               "Name": "minecraft:air"
+              }
+             ]
+            }
+           },
+           {
+            "if_true": {
+             "type": "minecraft:has_sturdy_face",
+             "offset": [
+              0,
+              -1,
+              0
+             ],
+             "direction": "up"
+            },
+            "then": {
+             "type": "minecraft:noise_provider",
+             "seed": 5150,
+             "noise": {
+              "firstOctave": -4,
+              "amplitudes": [
+               1.0,
+               1.0
+              ]
+             },
+             "scale": 1.0,
+             "states": [
+              {
+               "Name": "minecraft:glow_lichen",
+               "Properties": {
+                "up": "false",
+                "north": "false",
+                "south": "false",
+                "east": "false",
+                "west": "false",
+                "down": "true",
+                "waterlogged": "false"
+               }
+              },
+              {
+               "Name": "minecraft:air"
+              }
+             ]
+            }
+           }
+          ]
+         },
+         "target": {
+          "type": "minecraft:all_of",
+          "predicates": [
+           {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+           },
+           {
+            "type": "minecraft:any_of",
+            "predicates": [
+             {
+              "type": "minecraft:has_sturdy_face",
+              "offset": [
+               0,
+               1,
+               0
+              ],
+              "direction": "down"
+             },
+             {
+              "type": "minecraft:has_sturdy_face",
+              "offset": [
+               0,
+               0,
+               -1
+              ],
+              "direction": "south"
+             },
+             {
+              "type": "minecraft:has_sturdy_face",
+              "offset": [
+               0,
+               0,
+               1
+              ],
+              "direction": "north"
+             },
+             {
+              "type": "minecraft:has_sturdy_face",
+              "offset": [
+               1,
+               0,
+               0
+              ],
+              "direction": "west"
+             },
+             {
+              "type": "minecraft:has_sturdy_face",
+              "offset": [
+               -1,
+               0,
+               0
+              ],
+              "direction": "east"
+             },
+             {
+              "type": "minecraft:has_sturdy_face",
+              "offset": [
+               0,
+               -1,
+               0
+              ],
+              "direction": "up"
+             }
+            ]
+           }
+          ]
+         },
+         "radius": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 6,
+          "max_inclusive": 8
+         },
+         "half_height": 4
+        }
+       },
+       "placement": []
+      }
+     }
+    },
+    "placement": []
+   }
+  ]
+ }
+}

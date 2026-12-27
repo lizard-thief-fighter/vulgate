@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:grove",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:frozen_river",
+    "minecraft:meadow",
+    "minecraft:wooded_badlands",
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks"
+  ]
+}

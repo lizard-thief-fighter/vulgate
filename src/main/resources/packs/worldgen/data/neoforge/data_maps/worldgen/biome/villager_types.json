@@ -1,0 +1,19 @@
+{
+  "values": {
+    "vulgate:tundra": {
+      "villager_type": "minecraft:taiga"
+    },
+    "vulgate:snowy_tundra": {
+      "villager_type": "minecraft:snow"
+    },
+    "vulgate:cloud_forest": {
+      "villager_type": "minecraft:jungle"
+    },
+    "vulgate:bayou": {
+      "villager_type": "minecraft:swamp"
+    },
+    "vulgate:lush_desert": {
+      "villager_type": "minecraft:savanna"
+    }
+  }
+}

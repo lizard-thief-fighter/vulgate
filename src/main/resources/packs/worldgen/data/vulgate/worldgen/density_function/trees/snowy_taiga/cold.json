@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:spline",
+  "spline": {
+    "coordinate": "vulgate:climate/temperature",
+    "points": [
+      {
+        "location": -0.53,
+        "value": 3.0,
+        "derivative": 0.0
+      },
+      {
+        "location": -0.485,
+        "value": 0.0,
+        "derivative": 0.0
+      }
+    ]
+  }
+}

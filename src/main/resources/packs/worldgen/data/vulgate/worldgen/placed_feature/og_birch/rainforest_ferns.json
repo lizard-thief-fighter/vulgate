@@ -1,0 +1,47 @@
+{
+  "feature": "minecraft:patch_large_fern",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 1
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING"
+    },
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:climate/vegetation",
+      "noise_scale": 1.0,
+      "noise_minimum": 0.221999,
+      "noise_maximum": 0.222,
+      "count_minimum": 0,
+      "count_maximum": 1,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:mycelium",
+            "nomansland:mycelium_path"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

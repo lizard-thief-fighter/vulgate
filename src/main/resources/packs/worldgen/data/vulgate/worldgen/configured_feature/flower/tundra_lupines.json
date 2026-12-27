@@ -1,0 +1,87 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 20,
+    "xz_spread": 6,
+    "y_spread": 3,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:noise_provider",
+            "seed": 3456,
+            "noise": {
+              "firstOctave": -5,
+              "amplitudes": [
+                1
+              ]
+            },
+            "scale": 1.0,
+            "states": [
+              {
+                "Name": "nomansland:red_lupine"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:yellow_lupine"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:red_lupine"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:pink_lupine"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:yellow_lupine"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:red_lupine"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "minecraft:air"
+              },
+              {
+                "Name": "nomansland:yellow_lupine"
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air",
+            "offset": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

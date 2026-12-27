@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "vulgate:chaparral",
+    "minecraft:plains",
+    "minecraft:old_growth_birch_forest",
+    "vulgate:lush_desert",
+    "minecraft:warm_ocean"
+  ]
+}

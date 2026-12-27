@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "minecraft:beach",
+    "minecraft:mushroom_fields",
+    "minecraft:jungle"
+  ]
+}

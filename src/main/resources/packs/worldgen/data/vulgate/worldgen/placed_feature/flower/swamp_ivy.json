@@ -1,0 +1,39 @@
+{
+  "feature": "vulgate:flower/swamp_ivy",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:swamp/grove",
+      "noise_scale": 1.0,
+      "noise_minimum": -0.1,
+      "noise_maximum": 0.4,
+      "count_minimum": 0,
+      "count_maximum": 2,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:climate/temperature",
+      "noise_scale": 1.0,
+      "noise_minimum": -0.300001,
+      "noise_maximum": -0.3,
+      "count_minimum": 0,
+      "count_maximum": 1,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

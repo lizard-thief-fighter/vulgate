@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.005,
+        "feature": {
+          "feature": "vulgate:tree/yellow_birch_bees",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "vulgate:tree/yellow_birch_large",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "vulgate:tree/yellow_birch_small",
+      "placement": []
+    }
+  }
+}

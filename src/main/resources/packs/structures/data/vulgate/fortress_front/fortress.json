@@ -1,0 +1,6 @@
+{ "interior": [
+  "minecraft:nether_fortress/inside/",
+  "minecraft:nether_fortress/shell/",
+  "minecraft:nether_fortress/stage/",
+  "minecraft:nether_fortress/wall/"
+] }

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nomansland:red_maple_sapling",
+      "required": false
+    }
+  ]
+}

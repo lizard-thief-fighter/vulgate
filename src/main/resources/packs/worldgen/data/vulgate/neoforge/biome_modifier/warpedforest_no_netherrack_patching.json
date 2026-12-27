@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mr_abyssaline_nether"
+    }
+  ],
+  "type": "neoforge:remove_features",
+  "biomes": "#vulgate:end_stone_forest",
+  "features": [
+    "abyssaline:pf_terrain/steep_surface_netherrack_warped"
+  ],
+  "steps": [
+    "underground_decoration"
+  ]
+}

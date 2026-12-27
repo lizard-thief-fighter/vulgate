@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nomansland:autumnal_oak_sapling",
+      "required": false
+    }
+  ]
+}

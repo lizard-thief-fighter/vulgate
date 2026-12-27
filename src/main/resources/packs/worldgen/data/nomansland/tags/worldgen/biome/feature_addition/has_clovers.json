@@ -1,0 +1,15 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:taiga",
+    "minecraft:old_growth_spruce_taiga",
+    {
+      "id": "minecraft:old_growth_pine_taiga",
+      "required": false
+    },
+    "#minecraft:is_forest",
+    "#minecraft:is_hill",
+    "minecraft:plains",
+    "minecraft:cherry_grove"
+  ]
+}

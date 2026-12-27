@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": [
+    "minecraft:swamp",
+    "vulgate:bayou"
+  ],
+  "features": [
+    "nomansland:patch_cattail",
+    "nomansland:patch_reeds",
+    "nomansland:patch_waterlily_common"
+  ],
+  "steps": "vegetal_decoration"
+}

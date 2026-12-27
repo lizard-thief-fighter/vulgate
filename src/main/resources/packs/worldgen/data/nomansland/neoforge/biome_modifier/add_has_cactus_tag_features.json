@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#nomansland:has_cactus",
+  "features": [
+    "nomansland:patch_barrel_cactus_desert",
+    "nomansland:patch_succulent_desert",
+    "vulgate:flower/tulip_mix"
+  ],
+  "step": "vegetal_decoration"
+}

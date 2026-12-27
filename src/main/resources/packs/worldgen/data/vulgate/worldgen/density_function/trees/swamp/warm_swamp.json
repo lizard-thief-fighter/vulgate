@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:mul",
+  "argument1": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": "vulgate:climate/temperature",
+      "points": [
+        {
+          "location": -0.32,
+          "derivative": 0.0,
+          "value": 0.0
+        },
+        {
+          "location": -0.26,
+          "derivative": 0.0,
+          "value": 7.0
+        }
+      ]
+    }
+  },
+  "argument2": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": "vulgate:swamp/grove",
+      "points": [
+        {
+          "location": -0.4,
+          "derivative": 0,
+          "value": 0.0
+        },
+        {
+          "location": 0.15,
+          "derivative": 0,
+          "value": 1.0
+        }
+      ]
+    }
+  }
+}

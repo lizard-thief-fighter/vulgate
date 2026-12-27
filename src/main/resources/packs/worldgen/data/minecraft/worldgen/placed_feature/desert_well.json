@@ -1,0 +1,111 @@
+{
+  "feature": "minecraft:desert_well",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 1000
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                -2,
+                -1,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                -2,
+                -1,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                -2,
+                -1,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                -1,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                -1,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                2,
+                -1,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                2,
+                -1,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                2,
+                -1,
+                2
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

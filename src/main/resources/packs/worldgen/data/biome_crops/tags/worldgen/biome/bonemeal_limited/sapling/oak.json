@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:plains",
+    "minecraft:meadow",
+    "minecraft:forest",
+    "minecraft:dark_forest",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "vulgate:chaparral",
+    "minecraft:windswept_hills",
+    "minecraft:wooded_badlands",
+    "minecraft:old_growth_birch_forest",
+    "vulgate:lush_river",
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "minecraft:ocean",
+    "minecraft:cold_ocean",
+    "minecraft:warm_ocean",
+    "minecraft:deep_ocean",
+    "minecraft:deep_cold_ocean",
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:flower",
+  "config": {
+    "tries": 69,
+    "xz_spread": 6,
+    "y_spread": 2,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:dual_noise_provider",
+            "seed": 2345,
+            "noise": {
+              "firstOctave": -3,
+              "amplitudes": [
+                1.0
+              ]
+            },
+            "scale": 0.5,
+            "states": [
+              {
+                "Name": "minecraft:poppy"
+              },
+              {
+                "Name": "minecraft:cornflower"
+              },
+              {
+                "Name": "nomansland:aconite"
+              },
+              {
+                "Name": "nomansland:blue_lupine"
+              },
+              {
+                "Name": "nomansland:red_lupine"
+              },
+              {
+                "Name": "nomansland:autumn_crocus"
+              }
+            ],
+            "variety": {
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "slow_noise": {
+              "firstOctave": -10,
+              "amplitudes": [
+                1.0
+              ]
+            },
+            "slow_scale": 1.0
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air",
+            "offset": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

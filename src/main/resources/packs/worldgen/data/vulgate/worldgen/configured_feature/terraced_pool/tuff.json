@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": "vulgate:terraced_pool/tuff_b5",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.5,
+        "feature": {
+          "feature": "vulgate:terraced_pool/tuff_b6",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "vulgate:terraced_pool/tuff_b7",
+      "placement": []
+    }
+  }
+}

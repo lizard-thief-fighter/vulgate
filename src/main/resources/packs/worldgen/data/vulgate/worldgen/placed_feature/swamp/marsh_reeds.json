@@ -1,0 +1,36 @@
+{
+  "feature": "nomansland:patch_reeds",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 2
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
+    },
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:climate/temperature",
+      "noise_scale": 1.0,
+      "noise_minimum": -0.3,
+      "noise_maximum": -0.300001,
+      "count_minimum": 0,
+      "count_maximum": 1,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:water"
+      }
+    }
+  ]
+}

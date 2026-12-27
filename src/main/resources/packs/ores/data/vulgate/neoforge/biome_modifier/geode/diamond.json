@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_geode/diamond",
+  "features": [
+    "vulgate:geode/diamond"
+  ],
+  "step": "local_modifications"
+}

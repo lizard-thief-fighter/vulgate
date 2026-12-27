@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_ore/iron",
+  "features": [
+    "vulgate:ore/iron"
+  ],
+  "step": "underground_ores"
+}

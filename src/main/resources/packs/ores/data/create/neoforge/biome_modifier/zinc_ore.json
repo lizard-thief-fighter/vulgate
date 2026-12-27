@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_ore/zinc",
+  "features": "create:zinc_ore",
+  "step": "underground_ores"
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:crimson_forest",
+    {
+      "id": "abyssaline:scarlet_undergrowth",
+      "required": false
+    },
+    {
+      "id": "abyssaline:crimson_steppe",
+      "required": false
+    },
+    {
+      "id": "abyssaline:nether_jungle",
+      "required": false
+    }
+  ]
+}

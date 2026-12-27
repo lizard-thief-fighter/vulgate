@@ -1,0 +1,10 @@
+{
+  "type": "nomansland:change_colors",
+  "biomes": "minecraft:cherry_grove",
+  "fog_color": 15724287,
+  "foliage_color": 8562762,
+  "grass_color": 9487989,
+  "sky_color": 8307162,
+  "water_color": 6076582,
+  "water_fog_color": 3114359
+}

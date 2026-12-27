@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "minecraft:desert",
+    "minecraft:stony_peaks",
+    "minecraft:frozen_peaks",
+    "minecraft:swamp",
+    "minecraft:badlands",
+    "minecraft:wooded_badlands"
+  ]
+}

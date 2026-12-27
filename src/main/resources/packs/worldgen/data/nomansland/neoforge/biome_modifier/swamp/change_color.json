@@ -1,0 +1,10 @@
+{
+  "type": "nomansland:change_colors",
+  "biomes": "minecraft:swamp",
+  "fog_color": 10996903,
+  "grass_color": 8826437,
+  "foliage_color": 8102716,
+  "sky_color": 7715315,
+  "water_color": 5536348,
+  "water_fog_color": 2897190
+}

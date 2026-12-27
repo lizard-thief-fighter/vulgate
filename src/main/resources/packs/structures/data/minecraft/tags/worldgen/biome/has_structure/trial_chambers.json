@@ -1,0 +1,16 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:forest",
+    "minecraft:dark_forest",
+    "minecraft:cherry_grove",
+    "minecraft:meadow",
+    "minecraft:taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "vulgate:chaparral",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:plains"
+  ]
+}

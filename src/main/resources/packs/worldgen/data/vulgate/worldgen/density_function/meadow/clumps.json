@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:noise",
+    "noise": "vulgate:meadow/clumps",
+    "xz_scale": 1.0,
+    "y_scale": 0.0
+  },
+  "argument2": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:noise",
+      "noise": "vulgate:meadow/bloom",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+    },
+    "min_inclusive": 0.2921,
+    "max_exclusive": 100,
+    "when_in_range": 0.0,
+    "when_out_of_range": {
+      "type": "minecraft:range_choice",
+      "input": {
+        "type": "minecraft:noise",
+        "noise": "vulgate:meadow/bloom",
+        "xz_scale": 1.0,
+        "y_scale": 0.0
+      },
+      "min_inclusive": 0.0869,
+      "max_exclusive": 0.2921,
+      "when_in_range": -0.2,
+      "when_out_of_range": {
+        "type": "minecraft:range_choice",
+        "input": {
+          "type": "minecraft:noise",
+          "noise": "vulgate:meadow/bloom",
+          "xz_scale": 1.0,
+          "y_scale": 0.0
+        },
+        "min_inclusive": -0.0905,
+        "max_exclusive": 0.0869,
+        "when_in_range": -0.45,
+        "when_out_of_range": -10.0
+      }
+    }
+  }
+}

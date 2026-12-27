@@ -1,0 +1,20 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "vulgate:cloud_forest",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:plains",
+    "nomansland:prairie",
+    "minecraft:desert",
+    "minecraft:wooded_badlands"
+  ],
+  "spawners": [
+    {
+      "type": "nomansland:tortoise",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

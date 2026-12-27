@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [],
+    "default": {
+      "feature": "vulgate:tree/yellow_birch_small",
+      "placement": []
+    }
+  }
+}

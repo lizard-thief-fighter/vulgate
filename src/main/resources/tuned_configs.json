@@ -1,0 +1,74 @@
+{
+  "tectonic.json": {
+    "minor_version": 1,
+    "general": {
+      "mod_enabled": true,
+      "snow_start_offset": 196
+    },
+    "global_terrain": {
+      "elevation_boost": 0.0,
+      "max_y": 320,
+      "min_y": -64,
+      "ultrasmooth": false,
+      "vertical_scale": 1.0
+    },
+    "continents": {
+      "continents_scale": 0.1,
+      "erosion_scale": 0.15,
+      "flat_terrain_skew": 0.1,
+      "ocean_offset": -0.8,
+      "ridge_scale": 0.15,
+      "river_ice": true,
+      "underground_rivers": true
+    },
+    "islands": {
+      "enabled": true,
+      "noise_multiplier": 1.0,
+      "noise_offset": 0.0,
+      "noise_scale": 0.11
+    },
+    "oceans": {
+      "deep_ocean_depth": -0.45,
+      "ocean_depth": -0.22
+    },
+    "biomes": {
+      "temperature_multiplier": 1.0,
+      "temperature_offset": 0.0,
+      "temperature_scale": 0.15,
+      "vegetation_multiplier": 1.0,
+      "vegetation_offset": 0.0,
+      "vegetation_scale": 0.05
+    },
+    "caves": {
+      "depth_cutoff_start": 0.0
+    },
+    "experimental": {
+      "alternate_continents_scaling": false,
+      "alternate_erosion_scaling": false,
+      "improved_jungle_pillars": false
+    }
+  },
+  "nomansland-common.toml": {
+    "biomes": {
+      "biomes": false,
+      "genericCavesBiomes": false,
+      "mapleBiomes": false,
+      "oldGrowthForest": false,
+      "autumnal": false,
+      "borealForest": false,
+      "darkTaiga": false,
+      "darkSwamp": false,
+      "frozenWoods": false,
+      "bayou": false,
+      "bog": false,
+      "prairie": false,
+      "lavenderField": false,
+      "blackwaterRiver": false,
+      "lushRiver": false,
+      "desertRiver": false,
+      "frozenShore": false,
+      "mudBeach": false,
+      "tropicalBeach": false
+    }
+  }
+}

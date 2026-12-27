@@ -1,0 +1,456 @@
+{
+  "feature": "vulgate:trees/grove/cold",
+  "placement": [
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:trees/grove/cold",
+      "noise_scale": 1.0,
+      "noise_minimum": 0.5,
+      "noise_maximum": 6.5,
+      "count_minimum": 0,
+      "count_maximum": 6,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_fluids",
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                2,
+                2,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                -2,
+                2,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                0,
+                2,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                0,
+                2,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                2,
+                -3,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                -2,
+                -3,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -3,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -3,
+                -2
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:replaceable"
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:dirt",
+              "minecraft:snow_block",
+              "minecraft:grass_block"
+            ],
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                3,
+                7,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                3,
+                9,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                2,
+                7,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                2,
+                9,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                7,
+                3
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                9,
+                3
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -2,
+                7,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -2,
+                9,
+                2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -3,
+                7,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -3,
+                9,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -2,
+                7,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -2,
+                9,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                7,
+                -3
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                9,
+                -3
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                2,
+                7,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                2,
+                9,
+                -2
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                5,
+                7,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                5,
+                9,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                4,
+                7,
+                4
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                4,
+                9,
+                4
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                7,
+                5
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                9,
+                5
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -4,
+                7,
+                4
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -4,
+                9,
+                4
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -5,
+                7,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -5,
+                9,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -4,
+                7,
+                -4
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                -4,
+                9,
+                -4
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                7,
+                -5
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                0,
+                9,
+                -5
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                4,
+                7,
+                -4
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "nomansland:pale_cherry_leaves",
+              "offset": [
+                4,
+                9,
+                -4
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

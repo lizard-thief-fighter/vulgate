@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_ore/redstone",
+  "features": [
+    "vulgate:ore/redstone"
+  ],
+  "step": "underground_ores"
+}

@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="vulgate_soak"
+version="1"
+[[mixins]]
+config="vulgate_soak.mixins.json"
+[[dependencies.vulgate_soak]]
+modId="vulgate"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
