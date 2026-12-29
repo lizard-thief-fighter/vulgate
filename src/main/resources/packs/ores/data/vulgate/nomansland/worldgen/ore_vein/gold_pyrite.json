@@ -6,7 +6,7 @@
     }
   ],
   "biomes": "#vulgate:has_ore/gold",
-  "sample_biome_at_surface": true,
+  "sample_biome_at_surface": false,
   "probability": 1.0,
   "generation_order": 10,
   "spacing": 128,
@@ -19,13 +19,13 @@
   "min_height": {
     "type": "constant",
     "value": {
-      "absolute": 0
+      "absolute": 20
     }
   },
   "max_height": {
     "type": "constant",
     "value": {
-      "absolute": 80
+      "absolute": 100
     }
   },
   "vein_radius": {

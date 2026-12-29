@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:cache_2d",
+    "argument": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": "vulgate:terrain/badlands",
+        "argument2": "vulgate:river/extra_depth"
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": "vulgate:swamp/mask",
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": "vulgate:swamp/ground",
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -1.0,
+              "argument2": "vulgate:terrain/ground"
+            }
+          },
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": "vulgate:river/extra_depth"
+          }
+        }
+      }
+    }
+  }
+}

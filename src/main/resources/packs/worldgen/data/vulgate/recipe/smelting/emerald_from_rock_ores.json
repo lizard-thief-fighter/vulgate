@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "emerald",
+  "ingredient": {
+    "tag": "vulgate:ores/emerald"
+  },
+  "result": {
+    "id": "minecraft:emerald"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

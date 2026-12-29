@@ -1,6 +1,14 @@
 {
   "replace": false,
   "values": [
-    "#vulgate:reference/nether/basalt"
+    "#vulgate:reference/nether/basalt",
+    "#vulgate:reference/nether/crimson",
+    "#vulgate:reference/nether/soul",
+    "#vulgate:reference/nether/wastes",
+    "#vulgate:end_stone_forest",
+    {
+      "id": "infernalexp:glowstone_canyon",
+      "required": false
+    }
   ]
 }

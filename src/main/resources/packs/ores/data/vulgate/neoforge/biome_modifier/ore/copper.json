@@ -1,8 +1,9 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#vulgate:has_ore/copper",
+  "biomes": "#minecraft:is_overworld",
   "features": [
-    "vulgate:ore/copper"
+    "vulgate:ore/copper",
+    "vulgate:ore/copper_high"
   ],
   "step": "underground_ores"
 }

@@ -1,0 +1,384 @@
+{
+  "type": "lithostitched:composite",
+  "config": {
+    "placement_type": "cancel_on_failure",
+    "features": [
+      {
+        "feature": "nomansland:underground/nether_quartzite_geode",
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "config": {
+            "to_place": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "nomansland:quartzite_cluster",
+                "Properties": {
+                  "facing": "up",
+                  "waterlogged": "false"
+                }
+              }
+            }
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 4
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:clamped_normal",
+              "mean": 5.0,
+              "deviation": 0.8,
+              "min_inclusive": 4,
+              "max_inclusive": 6
+            },
+            "y_spread": 10
+          },
+          {
+            "type": "minecraft:environment_scan",
+            "direction_of_search": "up",
+            "max_steps": 32,
+            "target_condition": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:base_stone_nether",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:nylium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:would_survive",
+                  "state": {
+                    "Name": "nomansland:quartzite_cluster",
+                    "Properties": {
+                      "facing": "up",
+                      "waterlogged": "false"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "config": {
+            "to_place": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "nomansland:large_quartzite_bud",
+                "Properties": {
+                  "facing": "up",
+                  "waterlogged": "false"
+                }
+              }
+            }
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 6
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:clamped_normal",
+              "mean": 5.0,
+              "deviation": 1.4,
+              "min_inclusive": 3,
+              "max_inclusive": 7
+            },
+            "y_spread": 10
+          },
+          {
+            "type": "minecraft:environment_scan",
+            "direction_of_search": "up",
+            "max_steps": 32,
+            "target_condition": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:base_stone_nether",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:nylium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:would_survive",
+                  "state": {
+                    "Name": "nomansland:large_quartzite_bud",
+                    "Properties": {
+                      "facing": "up",
+                      "waterlogged": "false"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "config": {
+            "to_place": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "nomansland:medium_quartzite_bud",
+                "Properties": {
+                  "facing": "up",
+                  "waterlogged": "false"
+                }
+              }
+            }
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 7
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:clamped_normal",
+              "mean": 5.0,
+              "deviation": 2.2,
+              "min_inclusive": 2,
+              "max_inclusive": 8
+            },
+            "y_spread": 10
+          },
+          {
+            "type": "minecraft:environment_scan",
+            "direction_of_search": "up",
+            "max_steps": 32,
+            "target_condition": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:base_stone_nether",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:nylium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:would_survive",
+                  "state": {
+                    "Name": "nomansland:medium_quartzite_bud",
+                    "Properties": {
+                      "facing": "up",
+                      "waterlogged": "false"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "config": {
+            "to_place": {
+              "type": "minecraft:simple_state_provider",
+              "state": {
+                "Name": "nomansland:small_quartzite_bud",
+                "Properties": {
+                  "facing": "up",
+                  "waterlogged": "false"
+                }
+              }
+            }
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 10
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:clamped_normal",
+              "mean": 5.0,
+              "deviation": 3.5,
+              "min_inclusive": 0,
+              "max_inclusive": 10
+            },
+            "y_spread": 10
+          },
+          {
+            "type": "minecraft:environment_scan",
+            "direction_of_search": "up",
+            "max_steps": 32,
+            "target_condition": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:base_stone_nether",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:nylium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:would_survive",
+                  "state": {
+                    "Name": "nomansland:small_quartzite_bud",
+                    "Properties": {
+                      "facing": "up",
+                      "waterlogged": "false"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

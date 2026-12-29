@@ -1,0 +1,50 @@
+{
+  "feature": "minecraft:ore_copper_small",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 22,
+            "weight": 65
+          },
+          {
+            "data": 23,
+            "weight": 35
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": -20
+        },
+        "max_inclusive": {
+          "absolute": 330
+        },
+        "plateau": 310
+      }
+    },
+    {
+      "type": "minecraft:surface_relative_threshold_filter",
+      "heightmap": "OCEAN_FLOOR_WG",
+      "max_inclusive": -10
+    },
+    {
+      "type": "vulgate:biome_chance",
+      "biomes": "#vulgate:has_ore/copper",
+      "outside": 0.3333
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

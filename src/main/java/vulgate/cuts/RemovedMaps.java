@@ -17,6 +17,7 @@ public final class RemovedMaps {
             BELL_SANCTUARY,
             StructureTags.ON_TREASURE_MAPS,
             StructureTags.ON_OCEAN_EXPLORER_MAPS,
+            StructureTags.ON_TRIAL_CHAMBERS_MAPS,
             StructureTags.ON_WOODLAND_EXPLORER_MAPS);
 
     private RemovedMaps() {}

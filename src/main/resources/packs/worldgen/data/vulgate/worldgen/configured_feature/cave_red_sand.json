@@ -1,0 +1,35 @@
+{
+  "type": "vulgate:cave_patches",
+  "config": {
+    "biomes": [
+      "minecraft:badlands",
+      "minecraft:wooded_badlands"
+    ],
+    "below_biome": true,
+    "replaceable": "#vulgate:cave_red_sand_replaceable",
+    "patches": "vulgate:cave/sand",
+    "core": {
+      "block": {
+        "Name": "minecraft:red_sand"
+      },
+      "hanging": {
+        "Name": "minecraft:red_sandstone"
+      }
+    },
+    "core_above": 0.25,
+    "rim": {
+      "block": {
+        "Name": "nomansland:red_sand_path"
+      },
+      "covered": {
+        "Name": "minecraft:red_sand"
+      },
+      "hanging": {
+        "Name": "minecraft:smooth_red_sandstone"
+      }
+    },
+    "rim_above": 0.15,
+    "cover": 6,
+    "min_y": 20
+  }
+}

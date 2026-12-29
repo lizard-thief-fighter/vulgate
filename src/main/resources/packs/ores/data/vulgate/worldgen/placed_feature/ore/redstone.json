@@ -7,11 +7,11 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 4,
+            "data": 12,
             "weight": 50
           },
           {
-            "data": 5,
+            "data": 13,
             "weight": 50
           }
         ]
@@ -25,13 +25,18 @@
       "height": {
         "type": "minecraft:trapezoid",
         "min_inclusive": {
-          "absolute": -60
+          "absolute": -80
         },
         "max_inclusive": {
-          "absolute": 0
+          "absolute": 20
         },
         "plateau": 0
       }
+    },
+    {
+      "type": "vulgate:biome_chance",
+      "biomes": "#vulgate:has_ore/redstone",
+      "outside": 0.3333
     },
     {
       "type": "minecraft:biome"

@@ -1,0 +1,29 @@
+{
+  "feature": "vulgate:cover/tall_grass",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 2
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:badlands/canyon",
+      "noise_scale": 1.0,
+      "noise_minimum": -1e-06,
+      "noise_maximum": 0.0,
+      "count_minimum": 0,
+      "count_maximum": 1,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

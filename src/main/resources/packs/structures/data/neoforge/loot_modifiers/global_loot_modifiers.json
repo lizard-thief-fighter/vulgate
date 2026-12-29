@@ -1,6 +1,7 @@
 {
   "replace": false,
   "entries": [
-    "vulgate:loot/sculk_echo_shard"
+    "vulgate:loot/sculk_echo_shard",
+    "vulgate:loot/fortress_scrap"
   ]
 }

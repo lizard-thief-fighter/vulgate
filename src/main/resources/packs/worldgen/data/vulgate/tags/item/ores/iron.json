@@ -1,0 +1,16 @@
+{
+  "values": [
+    "vulgate:granite_iron_ore",
+    "vulgate:diorite_iron_ore",
+    "vulgate:andesite_iron_ore",
+    "vulgate:tuff_iron_ore",
+    "vulgate:calcite_iron_ore",
+    "vulgate:dripstone_iron_ore",
+    "vulgate:limestone_iron_ore",
+    "vulgate:smooth_sandstone_iron_ore",
+    "vulgate:smooth_red_sandstone_iron_ore",
+    "vulgate:netherrack_iron_ore",
+    "vulgate:blackstone_iron_ore",
+    "vulgate:smooth_basalt_iron_ore"
+  ]
+}

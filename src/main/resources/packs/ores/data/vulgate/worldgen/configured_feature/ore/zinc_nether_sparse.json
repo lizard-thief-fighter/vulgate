@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 14,
+    "targets": [
+      {
+        "state": {
+          "Name": "vulgate:soul_sand_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:soul_sand"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:soul_soil_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:soul_soil"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:netherrack_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:netherrack"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:blackstone_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:blackstone"
+        }
+      }
+    ]
+  }
+}

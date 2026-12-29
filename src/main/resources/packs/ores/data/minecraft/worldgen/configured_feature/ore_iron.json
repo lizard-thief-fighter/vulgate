@@ -6,6 +6,87 @@
     "targets": [
       {
         "state": {
+          "Name": "vulgate:granite_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:granite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:diorite_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:diorite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:andesite_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:andesite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:tuff_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:tuff"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:calcite_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:calcite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:dripstone_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:dripstone_block"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:limestone_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "vulgate:limestone"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:smooth_sandstone_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_sandstone"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:smooth_red_sandstone_iron_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_red_sandstone"
+        }
+      },
+      {
+        "state": {
           "Name": "minecraft:iron_ore"
         },
         "target": {

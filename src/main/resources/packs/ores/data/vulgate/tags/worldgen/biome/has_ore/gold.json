@@ -1,7 +1,6 @@
 {
   "replace": false,
   "values": [
-    "#vulgate:reference/nether/wastes",
-    "#vulgate:reference/nether/crimson"
+    "#vulgate:reference/nether/wastes"
   ]
 }

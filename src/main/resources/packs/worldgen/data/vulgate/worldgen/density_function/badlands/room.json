@@ -1,0 +1,113 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:cache_2d",
+    "argument": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": "vulgate:badlands/climate",
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "tectonic:config_noise",
+                "noise": "minecraft:temperature",
+                "key": "temperature",
+                "shift_x": 0.0,
+                "shift_z": 0.0
+              },
+              "points": [
+                {
+                  "location": 0.026,
+                  "derivative": 0,
+                  "value": 0.0
+                },
+                {
+                  "location": 0.034,
+                  "derivative": 0,
+                  "value": 1.0
+                },
+                {
+                  "location": 0.147,
+                  "derivative": 0,
+                  "value": 1.0
+                },
+                {
+                  "location": 0.155,
+                  "derivative": 0,
+                  "value": 0.0
+                }
+              ]
+            }
+          },
+          "argument2": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "tectonic:config_noise",
+                "noise": "minecraft:vegetation",
+                "key": "vegetation",
+                "shift_x": 0.0,
+                "shift_z": 0.0
+              },
+              "points": [
+                {
+                  "location": -0.187,
+                  "derivative": 0,
+                  "value": 1.0
+                },
+                {
+                  "location": -0.182,
+                  "derivative": 0,
+                  "value": 0.0
+                }
+              ]
+            }
+          }
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:spline",
+          "spline": {
+            "coordinate": "tectonic:noise/continent/ridges_folded",
+            "points": [
+              {
+                "location": 0.084,
+                "derivative": 0,
+                "value": 0.0
+              },
+              {
+                "location": 0.122,
+                "derivative": 0,
+                "value": 1.0
+              }
+            ]
+          }
+        },
+        "argument2": {
+          "type": "minecraft:spline",
+          "spline": {
+            "coordinate": "tectonic:noise/raw_continents",
+            "points": [
+              {
+                "location": -0.152,
+                "derivative": 0,
+                "value": 0.0
+              },
+              {
+                "location": -0.112,
+                "derivative": 0,
+                "value": 1.0
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

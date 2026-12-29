@@ -183,7 +183,7 @@
     "argument2": {
       "type": "minecraft:spline",
       "spline": {
-        "coordinate": "vulgate:badlands/base_offset",
+        "coordinate": "vulgate:terrain/ground",
         "points": [
           {
             "location": -0.03,

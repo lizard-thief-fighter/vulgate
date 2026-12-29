@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:wrap_density_function",
+  "priority": 400,
+  "target_function": "tectonic:region/heart",
+  "wrapper_function": "vulgate:terrain/dunes"
+}

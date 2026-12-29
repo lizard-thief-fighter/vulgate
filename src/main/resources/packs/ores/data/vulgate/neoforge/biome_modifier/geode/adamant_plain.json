@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_geode/adamant",
+  "features": [
+    "vulgate:geode/adamant_plain"
+  ],
+  "step": "local_modifications"
+}

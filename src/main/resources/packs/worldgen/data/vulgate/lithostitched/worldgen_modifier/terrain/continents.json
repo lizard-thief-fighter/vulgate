@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:wrap_density_function",
+  "priority": 500,
+  "target_function": "tectonic:terrain_spline/offset/continents",
+  "wrapper_function": "vulgate:terrain/continents"
+}

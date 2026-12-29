@@ -1,5 +1,199 @@
 # changelog
 
+## 0.4.36
+- no more deep wells
+
+## 0.4.35
+- no more fossils in the nether from us, the ruins stay
+
+## 0.4.34
+- drowned and sniffer monuments are off again, creeper stays
+- trail ruins have obsidian to brush up
+- no more chests at ruined portals
+
+## 0.4.33
+- trial chambers are gone, and everything we built on top of them
+- creeper, drowned and sniffer monuments are back
+- so are alchemist ruins, and their maps lead to them again
+
+## 0.4.32
+- ore boulders hold 4 to 8 ore, always one on top
+- chunks generate a bit faster
+
+## 0.4.31
+- ore boulders are 4x rarer but actually full of ore
+- no more mud on cliffs and pillars in bayous and swamps
+- half as many crag rocks in cloud forest
+- water mosaic sticks to the banks of lush rivers
+- ores in granite and friends count as stone ores again
+- faster terrain
+
+## 0.4.30
+- badlands and wooded badlands split the space about evenly, wooded on the savanna side
+- wider ravines, with a lot more trees and grass in the wooded ones
+- beaches instead of stony shores along dry coasts
+- plains are a bit yellower
+
+## 0.4.29
+- ores match the rock they sit in: granite, diorite, andesite, tuff, calcite, dripstone, limestone, smooth sandstone, plus a few in the nether
+- no ore in plain sandstone or red sandstone anymore
+
+## 0.4.28
+- jungle boulders have redstone instead of copper
+
+## 0.4.27
+- the pale boulders in groves have zinc instead of copper
+
+## 0.4.26
+- cave ice, icicles and sand stop where the deepslate starts
+
+## 0.4.25
+- new icicle textures, darker and greyer so they fit in with the ice and stone
+
+## 0.4.24
+- same kind of patches under deserts with sand and sand paths, and red sand under badlands
+
+## 0.4.23
+- caves in the cold have patches of packed ice with calcite around them, up the walls and across the ceiling
+- icicles on cave roofs there too
+- icicles can hang from pretty much anything solid now
+
+## 0.4.22
+- lush caves only show up under copper biomes, and there are fewer of them
+- dripstone caves stick to deserts and badlands, give or take the edges
+
+## 0.4.21
+- coal is only in swamps and high up in mountains now (160 and above), make charcoal
+
+## 0.4.20
+- maples and pines are back in jagged peaks, with small thickets in the hollows
+- a lot more grass up there too
+
+## 0.4.19
+- no lily pads in normal rivers, they kept stopping boats
+
+## 0.4.18
+- wide rivers are deeper, narrow ones are about the same
+
+## 0.4.17
+- mushroom colonies come in smaller patches, mixed in with normal mushrooms
+
+## 0.4.16
+- arid rivers through savanna have plain stone cliffs now, terracotta stays in the badlands
+- no more granite and dripstone pillars in chaparral and savanna
+
+## 0.4.15
+- no more lava lakes on the surface
+
+## 0.4.14
+- ores spread out more, each one has its own depth now
+- deepslate starts around 20
+- more copper up high, some of it in cliffs
+- half as much coal and lead
+- slightly fewer diamond geodes, more loose diamonds
+
+## 0.4.13
+- a few more emerald geodes in the deep dark, fewer loose emeralds there
+
+## 0.4.12
+- ore heights are redone
+- deepslate starts around 30 now
+- copper, lead and zinc go all the way up into mountains
+- emeralds climb too, for fun
+- a lot more diamonds and emeralds come from geodes
+- adamant geodes can sit in lava now
+
+## 0.4.11
+- stone pillars match where they stand: granite on dripstone in chaparral and savanna, calcite on diorite in the snow
+- ore boulders in dark forests and old taiga have a little copper instead of a pile of iron
+- jungles and groves get them too, the grove ones are diorite and calcite
+- no stony shores along dry hot coasts
+- dirt and path patches in tundra and chaparral are half the size
+
+## 0.4.10
+- badlands canyons are deeper and wider
+- no more grass and dirt stuck to canyon walls
+- dirt, mud and gravel patches stay off cliffs everywhere, no more lonely blocks up there
+
+## 0.4.9
+- badlands fade out through savanna instead of slamming into plains and meadows
+- a bit of forest between chaparral and cloud forest
+- arid rivers only have a little iron now, so iron and redstone are further apart
+- biome layout file is half the size
+
+## 0.4.8
+- no more giant shallow puddles on flat land, swamps get to keep theirs
+- way less floating terrain
+- rivers through really flat land count as rivers now
+- badlands plateaus follow the tectonic climate scales, change them all you want
+
+## 0.4.7
+- dripstone caves stay deeper under badlands, so no more granite in the cliffs
+- chaparral and savanna are back to normal stone
+- other biomes creep into the mountains again in places
+- no more lone trees on the peaks
+
+## 0.4.6
+- snowy places are diorite all the way through, with a bit of calcite
+- chaparral and savanna sit on granite now
+- smooth red sandstone under badlands, smooth sandstone under deserts
+- more tuff low on jagged peaks
+- diamonds and emeralds are back to how rare they were
+
+## 0.4.5
+- canyon walls are terracotta all the way down, no more granite
+
+## 0.4.4
+- swamps are wet again
+- badlands plateaus and canyons are back
+- deserts get dunes about as often as plains get hills
+- less dirt, sand and gravel creeping into rivers
+
+## 0.4.3
+- terrain is plain tectonic again, only the config is ours
+- no badlands plateaus, carved swamps, desert dunes or mega caves for now
+
+## 0.4.2
+- twice as much ore in the overworld
+
+## 0.4.1
+- worldgen is fast again, oops
+
+## 0.4.0
+- badlands have actual plateaus now, with canyons through them
+- plateaus stop at rivers, beaches and other biomes
+- grass and trees stay down on the canyon floors
+
+## 0.3.3
+- bigger iron and zinc veins in the nether, same size as the overworld ones, just fewer of them
+
+## 0.3.2
+- zinc ore listens to create's worldgen setting again, so leave that on
+
+## 0.3.1
+- zinc shows up even with create worldgen turned off, overworld too
+
+## 0.3.0
+- nether ores are redone, every ore has a home biome now
+- gold in the wastes, iron in the basalt deltas, zinc in soul sand valleys (look up)
+- zinc ore in soul sand and soul soil, textures are placeholders
+- nether ores drop raw ore instead of nuggets
+- no more nether quartz ore, look for geodes in crimson and warped forests
+- ancient debris geodes everywhere around the lava sea
+- netherite scrap in some fortress chests
+
+## 0.2.1
+- patches of sandy grass in deserts, dead bushes grow in clumps between them
+- beachgrass is called sandy grass
+- amethyst patches are smaller, no big buds
+
+## 0.2.0
+- beaches stay by the sea
+- amethyst buds on the ground above amethyst geodes
+- swamps are actually wet now
+- less autumn in forests
+- tall grass in plains, except near the edges and the flowers
+
 ## 0.1.0
 - its a mod now
 - eight biomes with actual names

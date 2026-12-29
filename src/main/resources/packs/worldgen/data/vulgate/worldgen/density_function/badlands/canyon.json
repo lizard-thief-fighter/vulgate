@@ -1,5 +1,41 @@
 {
   "type": "minecraft:mul",
   "argument1": -1.0,
-  "argument2": "vulgate:badlands/mesa_noise"
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": "vulgate:badlands/plateau",
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": 1.0,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -1.0,
+          "argument2": "vulgate:badlands/plateau"
+        }
+      },
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": "vulgate:badlands/mesa_noise",
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -0.5,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": "vulgate:badlands/room",
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": 1.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1.0,
+                "argument2": "vulgate:badlands/solid"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
 }

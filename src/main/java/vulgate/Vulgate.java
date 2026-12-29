@@ -22,14 +22,17 @@ import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.slf4j.Logger;
-import vulgate.chamber.ChamberFeature;
+import vulgate.caves.CavePatchesFeature;
 import vulgate.cuts.CutsFeature;
 import vulgate.fortress.FortressFeature;
-import vulgate.garrison.GarrisonFeature;
 import vulgate.golem.AbandonedVillages;
 import vulgate.golem.SpawnConfig;
 import vulgate.golem.ZombieReplacement;
+import vulgate.ores.BiomeChanceFilter;
+import vulgate.ores.NetherOres;
+import vulgate.ores.RockOres;
 import vulgate.scenery.SceneryFeature;
+import vulgate.surface.LevelCondition;
 import vulgate.warpedforest.WarpedForestFeature;
 
 import java.nio.file.Path;
@@ -62,11 +65,14 @@ public final class Vulgate {
         container.registerConfig(ModConfig.Type.STARTUP, SPEC, "vulgate.toml");
         container.registerConfig(ModConfig.Type.COMMON, SpawnConfig.SPEC, "vulgate-spawns.toml");
         TRUNK_PLACERS.register(bus);
+        LevelCondition.init(bus);
+        CavePatchesFeature.init(bus);
         WarpedForestFeature.init(bus);
-        ChamberFeature.init(bus);
         SceneryFeature.init(bus);
+        NetherOres.init(bus);
+        RockOres.init(bus);
+        BiomeChanceFilter.init(bus);
         FortressFeature.init(bus);
-        GarrisonFeature.init(bus, container);
         if (structures()) CutsFeature.init();
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, ZombieReplacement::onFinalizeSpawn);
         if (structures()) NeoForge.EVENT_BUS.addListener(AbandonedVillages::potentialSpawns);
@@ -84,7 +90,8 @@ public final class Vulgate {
 
     private void addPacks(AddPackFindersEvent event) {
         if (event.getPackType() == PackType.CLIENT_RESOURCES) {
-            if (structures()) add(event, "names");
+            add(event, "plant_names");
+            add(event, "textures");
             return;
         }
         add(event, "worldgen");

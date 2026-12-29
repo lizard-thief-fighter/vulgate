@@ -1,0 +1,13 @@
+{
+  "values": [
+    "vulgate:granite_coal_ore",
+    "vulgate:diorite_coal_ore",
+    "vulgate:andesite_coal_ore",
+    "vulgate:tuff_coal_ore",
+    "vulgate:calcite_coal_ore",
+    "vulgate:dripstone_coal_ore",
+    "vulgate:limestone_coal_ore",
+    "vulgate:smooth_sandstone_coal_ore",
+    "vulgate:smooth_red_sandstone_coal_ore"
+  ]
+}

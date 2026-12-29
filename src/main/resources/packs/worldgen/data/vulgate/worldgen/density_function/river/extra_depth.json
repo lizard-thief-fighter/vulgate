@@ -1,0 +1,125 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:cache_2d",
+    "argument": {
+      "type": "minecraft:range_choice",
+      "input": "tectonic:noise/continent/ridges_folded",
+      "min_inclusive": -64.0,
+      "max_exclusive": 0.07,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "tectonic:noise/continent/erosion_folded",
+        "min_inclusive": 0.375,
+        "max_exclusive": 64.0,
+        "when_in_range": {
+          "type": "minecraft:mul",
+          "argument1": -0.062,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:spline",
+                  "spline": {
+                    "coordinate": "tectonic:noise/raw_continents",
+                    "points": [
+                      {
+                        "location": -0.16,
+                        "derivative": 0,
+                        "value": 0.0
+                      },
+                      {
+                        "location": -0.1,
+                        "derivative": 0,
+                        "value": 1.0
+                      }
+                    ]
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:spline",
+                  "spline": {
+                    "coordinate": "tectonic:noise/continent/erosion_folded",
+                    "points": [
+                      {
+                        "location": 0.375,
+                        "derivative": 0,
+                        "value": 0.0
+                      },
+                      {
+                        "location": 0.42,
+                        "derivative": 0,
+                        "value": 1.0
+                      }
+                    ]
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "tectonic:noise/continent/ridges_folded",
+                  "points": [
+                    {
+                      "location": 0.02,
+                      "derivative": 0,
+                      "value": 1.0
+                    },
+                    {
+                      "location": 0.07,
+                      "derivative": -6.0,
+                      "value": 0.0
+                    },
+                    {
+                      "location": 0.0701,
+                      "derivative": 0,
+                      "value": 0.0
+                    }
+                  ]
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "vulgate:river/steepness",
+                "points": [
+                  {
+                    "location": 0.0,
+                    "derivative": 0,
+                    "value": 1.6
+                  },
+                  {
+                    "location": 0.25,
+                    "derivative": 0,
+                    "value": 1.4
+                  },
+                  {
+                    "location": 1.0,
+                    "derivative": -0.4,
+                    "value": 0.8
+                  },
+                  {
+                    "location": 2.25,
+                    "derivative": -0.15,
+                    "value": 0.4
+                  },
+                  {
+                    "location": 6.5,
+                    "derivative": 0,
+                    "value": 0.0
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "when_out_of_range": 0.0
+      },
+      "when_out_of_range": 0.0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "values": [
+    "vulgate:granite_zinc_ore",
+    "vulgate:diorite_zinc_ore",
+    "vulgate:andesite_zinc_ore",
+    "vulgate:tuff_zinc_ore",
+    "vulgate:calcite_zinc_ore",
+    "vulgate:dripstone_zinc_ore",
+    "vulgate:limestone_zinc_ore",
+    "vulgate:smooth_sandstone_zinc_ore",
+    "vulgate:smooth_red_sandstone_zinc_ore",
+    "vulgate:netherrack_zinc_ore",
+    "vulgate:blackstone_zinc_ore"
+  ]
+}

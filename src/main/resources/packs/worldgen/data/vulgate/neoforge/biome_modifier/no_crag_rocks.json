@@ -4,7 +4,14 @@
     "minecraft:stony_peaks",
     "minecraft:jagged_peaks",
     "minecraft:swamp",
-    "vulgate:bayou"
+    "vulgate:bayou",
+    "vulgate:chaparral",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "vulgate:snowy_tundra",
+    "minecraft:snowy_taiga",
+    "minecraft:grove",
+    "vulgate:cloud_forest"
   ],
   "features": "nomansland:crag_rock",
   "steps": "raw_generation"

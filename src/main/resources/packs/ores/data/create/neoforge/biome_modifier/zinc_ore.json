@@ -6,7 +6,10 @@
     }
   ],
   "type": "neoforge:add_features",
-  "biomes": "#vulgate:has_ore/zinc",
-  "features": "create:zinc_ore",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "create:zinc_ore",
+    "vulgate:ore/zinc_high"
+  ],
   "step": "underground_ores"
 }

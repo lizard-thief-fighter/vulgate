@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:wrap_density_function",
+  "priority": 1500,
+  "target_function": "tectonic:biome_parameter/ridges",
+  "wrapper_function": "vulgate:terrain/rivers"
+}

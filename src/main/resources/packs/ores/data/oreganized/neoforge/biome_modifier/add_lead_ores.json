@@ -6,9 +6,10 @@
     }
   ],
   "type": "neoforge:add_features",
-  "biomes": "#vulgate:has_ore/lead",
+  "biomes": "#minecraft:is_overworld",
   "features": [
-    "oreganized:lead_ore"
+    "oreganized:lead_ore",
+    "vulgate:ore/lead_high"
   ],
   "step": "underground_ores"
 }

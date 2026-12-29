@@ -62,6 +62,7 @@
     ],
     [
       "vulgate:rock/peak",
+      "vulgate:thicket/jagged",
       "vulgate:trees/jagged_peaks",
       "vulgate:cover/peak_grass",
       "minecraft:glow_lichen"

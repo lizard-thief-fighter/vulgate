@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "lizard_core"
+      }
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "iron_ingot",
+  "ingredient": {
+    "tag": "vulgate:ores/iron"
+  },
+  "result": {
+    "id": "minecraft:iron_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

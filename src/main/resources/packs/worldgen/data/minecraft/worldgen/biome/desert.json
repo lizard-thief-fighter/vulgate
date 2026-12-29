@@ -59,13 +59,12 @@
       "minecraft:spring_lava"
     ],
     [
-      "vulgate:cover/dead_bush_edge",
+      "vulgate:cover/desert_dead_bush",
       "vulgate:cover/beachgrass",
       "vulgate:ground/sand_spill",
       "minecraft:glow_lichen",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
-      "minecraft:patch_dead_bush_2",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_desert",

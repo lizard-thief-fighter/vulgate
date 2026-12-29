@@ -8,11 +8,11 @@
         "distribution": [
           {
             "data": 0,
-            "weight": 60
+            "weight": 55
           },
           {
             "data": 1,
-            "weight": 40
+            "weight": 45
           }
         ]
       }
@@ -25,10 +25,10 @@
       "height": {
         "type": "minecraft:trapezoid",
         "min_inclusive": {
-          "absolute": -70
+          "absolute": -100
         },
         "max_inclusive": {
-          "absolute": -30
+          "absolute": 0
         },
         "plateau": 0
       }

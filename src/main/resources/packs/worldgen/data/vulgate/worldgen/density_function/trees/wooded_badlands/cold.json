@@ -4,12 +4,12 @@
     "coordinate": "vulgate:climate/temperature",
     "points": [
       {
-        "location": 0.036,
+        "location": 0.022,
         "value": 5.0,
         "derivative": 0.0
       },
       {
-        "location": 0.115,
+        "location": 0.074,
         "value": 0.0,
         "derivative": 0.0
       }

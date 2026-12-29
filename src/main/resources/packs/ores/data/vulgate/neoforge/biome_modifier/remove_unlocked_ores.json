@@ -31,6 +31,7 @@
   ],
   "steps": [
     "underground_ores",
-    "local_modifications"
+    "local_modifications",
+    "underground_decoration"
   ]
 }

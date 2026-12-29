@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "vulgate:snowy_tundra",
+    "minecraft:snowy_taiga",
+    "minecraft:grove"
+  ],
+  "features": "vulgate:rock/pillar_snowy",
+  "step": "raw_generation"
+}

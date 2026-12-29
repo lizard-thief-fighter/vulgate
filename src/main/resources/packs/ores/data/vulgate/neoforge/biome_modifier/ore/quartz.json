@@ -1,8 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#vulgate:has_ore/quartz",
-  "features": [
-    "vulgate:ore/quartz_nether"
-  ],
-  "step": "underground_ores"
-}

@@ -4,12 +4,12 @@
     "coordinate": "vulgate:climate/vegetation",
     "points": [
       {
-        "location": 0.0,
+        "location": -0.015,
         "value": 0.0,
         "derivative": 0.0
       },
       {
-        "location": 0.1,
+        "location": 0.035,
         "value": 27.0,
         "derivative": 0.0
       }

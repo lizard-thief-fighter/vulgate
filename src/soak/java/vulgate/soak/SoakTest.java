@@ -17,7 +17,6 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
@@ -61,55 +60,6 @@ public final class SoakTest {
             for (String part : parts) if (id.contains(part)) out.merge(id, n, Integer::sum);
         });
         return out;
-    }
-
-    @GameTest(template = "empty", timeoutTicks = 100000, batch = "a")
-    public static void soakChamber(GameTestHelper helper) {
-        ServerLevel level = helper.getLevel();
-        for (int i = 0; i < 3; i++) {
-            StructureStart start = find(level, "minecraft:trial_chambers", new BlockPos(i * 6000, 0, i * 3000));
-            if (start == null) {
-                LOG.info("SOAK chamber {}: none", i);
-                continue;
-            }
-            Map<Block, Integer> counts = count(level, start.getPieces().stream().map(StructurePiece::getBoundingBox).toList());
-            int copperFull = counts.entrySet().stream().filter(e -> {
-                String id = BuiltInRegistries.BLOCK.getKey(e.getKey()).getPath();
-                return id.contains("copper") && !id.contains("bulb") && !id.contains("door") && !id.contains("ore");
-            }).mapToInt(Map.Entry::getValue).sum();
-            int alchemist = 0, concrete = 0;
-            for (StructurePiece piece : start.getPieces()) if (piece.toString().contains("lchemist")) alchemist++;
-            concrete = named(counts, "concrete").values().stream().mapToInt(Integer::intValue).sum();
-            Map<String, int[]> dim = new TreeMap<>();
-            for (StructurePiece piece : start.getPieces()) {
-                var room = vulgate.garrison.GarrisonPieces.room(piece);
-                if (room == null) continue;
-                BoundingBox b = piece.getBoundingBox();
-                int[] c = dim.computeIfAbsent(room.zone().name, k -> new int[4]);
-                c[3]++;
-                for (BlockPos p : BlockPos.betweenClosed(b.minX(), b.minY() + 1, b.minZ(), b.maxX(), b.maxY(), b.maxZ())) {
-                    if (!level.getBlockState(p).isAir() || !level.getBlockState(p.above()).isAir()
-                            || !level.getBlockState(p.below()).isSolidRender(level, p.below())) continue;
-                    c[0]++;
-                    int light = level.getBrightness(LightLayer.BLOCK, p);
-                    if (light <= 7) c[1]++;
-                    if (light == 0) c[2]++;
-                }
-            }
-            StringBuilder zones = new StringBuilder();
-            dim.forEach((zone, c) -> zones.append(zone).append(" x").append(c[3]).append(": floor ").append(c[0]).append(" dim ")
-                    .append(c[1]).append(" dark ").append(c[2]).append("; "));
-            StructureStart monolith = null;
-            var set = level.registryAccess().registryOrThrow(Registries.STRUCTURE).get(ResourceLocation.parse("vulgate:chamber_monolith"));
-            monolith = level.getChunk(start.getChunkPos().x, start.getChunkPos().z).getStartForStructure(set);
-            LOG.info("SOAK chamber {} at {} pieces={} alchemistPieces={} copper={} tuff={} forbidden={} concrete={} heavyCore={} pots={} monolith={} zones[{}]",
-                    i, start.getChunkPos().getWorldPosition(), start.getPieces().size(), alchemist, copperFull,
-                    named(counts, "tuff").values().stream().mapToInt(Integer::intValue).sum(),
-                    named(counts, "vault", "spawner"), concrete, named(counts, "heavy_core"), named(counts, "_pot"),
-                    monolith != null && monolith.isValid() ? monolith.getBoundingBox() : "none", zones);
-            helper.assertTrue(named(counts, "vault", "spawner").isEmpty(), "chamber still has " + named(counts, "vault", "spawner"));
-        }
-        helper.succeed();
     }
 
     @GameTest(template = "empty", timeoutTicks = 100000, batch = "b")
@@ -166,7 +116,7 @@ public final class SoakTest {
         var structures = nether.registryAccess().registryOrThrow(Registries.STRUCTURE);
         for (var entry : structures.entrySet()) {
             String id = entry.getKey().location().toString();
-            if (!id.startsWith("vulgate:") || id.contains("monolith")) continue;
+            if (!id.startsWith("vulgate:")) continue;
             int good = 0, bad = 0;
             for (int i = 0; i < 3; i++) {
                 StructureStart start = find(nether, id, new BlockPos(i * 2500, 60, -i * 1700));

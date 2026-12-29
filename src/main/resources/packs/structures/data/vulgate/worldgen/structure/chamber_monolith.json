@@ -1,8 +1,0 @@
-{
-  "type": "vulgate:chamber_monolith",
-  "biomes": "#minecraft:has_structure/trial_chambers",
-  "step": "surface_structures",
-  "terrain_adaptation": "beard_thin",
-  "spawn_overrides": {},
-  "start_pool": "vulgate:chamber/monolith"
-}

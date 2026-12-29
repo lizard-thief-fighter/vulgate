@@ -45,7 +45,6 @@ import java.util.List;
 @PrefixGameTestTemplate(false)
 public final class SceneryTest {
     private static final List<String> RUINS = List.of("broken_wall", "colonnade", "hut", "gateway", "tower_stub");
-    private static final List<String> FOSSILS = List.of("ribcage", "skull", "spine", "fallen_ribs", "claw");
 
     private static ResourceLocation id(String path) {
         return ResourceLocation.fromNamespaceAndPath("vulgate", path);
@@ -62,7 +61,7 @@ public final class SceneryTest {
         BlockState state = helper.getBlockState(pos);
         helper.assertTrue(BlockEntityType.BRUSHABLE_BLOCK.isValid(state), "not valid for the brushable block entity");
         BrushableBlockEntity brushable = helper.getBlockEntity(pos);
-        brushable.setLootTable(table("fossils"), 42L);
+        brushable.setLootTable(table("ruins"), 42L);
         Player player = helper.makeMockPlayer(GameType.SURVIVAL);
         long time = helper.getLevel().getGameTime();
         int deepest = 0;
@@ -87,7 +86,7 @@ public final class SceneryTest {
     @GameTest(template = "empty")
     public static void sceneryLootIsOneModestStack(GameTestHelper helper) {
         ServerLevel level = helper.getLevel();
-        for (String name : List.of("ruins", "fossils")) {
+        for (String name : List.of("ruins")) {
             LootTable loot = level.getServer().reloadableRegistries().getLootTable(table(name));
             LootParams params = new LootParams.Builder(level)
                     .withParameter(LootContextParams.ORIGIN, Vec3.ZERO)
@@ -118,30 +117,28 @@ public final class SceneryTest {
     @GameTest(template = "empty", batch = "sceneryTemplates")
     public static void sceneryTemplatesPlace(GameTestHelper helper) {
         ServerLevel level = helper.getLevel();
-        for (boolean ruin : new boolean[]{true, false}) {
-            for (String name : ruin ? RUINS : FOSSILS) {
-                StructureTemplate template = level.getStructureManager().get(id("scenery/" + name)).orElse(null);
-                helper.assertTrue(template != null, "missing template " + name);
-                var size = template.getSize();
-                helper.assertTrue(size.getX() <= 16 && size.getZ() <= 16 && size.getY() <= 10, name + " is too big: " + size);
-                BlockPos origin = helper.absolutePos(new BlockPos(0, 2, 0));
-                template.placeInWorld(level, origin, origin, new StructurePlaceSettings().setKnownShape(true), level.random, 2);
-                int solid = 0, suspicious = 0;
-                for (BlockPos at : BlockPos.betweenClosed(origin, origin.offset(size.getX() - 1, size.getY() - 1, size.getZ() - 1))) {
-                    BlockState state = level.getBlockState(at);
-                    if (!state.isAir()) solid++;
-                    if (state.is(SceneryFeature.SUSPICIOUS_SOUL_SAND.get())) {
-                        suspicious++;
-                        BrushableBlockEntity brushable = (BrushableBlockEntity) level.getBlockEntity(at);
-                        String stored = brushable.saveWithoutMetadata(level.registryAccess()).getString("LootTable");
-                        helper.assertTrue(stored.equals(table(ruin ? "ruins" : "fossils").location().toString()),
-                                name + " has loot table '" + stored + "'");
-                    }
-                    level.setBlock(at, Blocks.AIR.defaultBlockState(), 2);
+        for (String name : RUINS) {
+            StructureTemplate template = level.getStructureManager().get(id("scenery/" + name)).orElse(null);
+            helper.assertTrue(template != null, "missing template " + name);
+            var size = template.getSize();
+            helper.assertTrue(size.getX() <= 16 && size.getZ() <= 16 && size.getY() <= 10, name + " is too big: " + size);
+            BlockPos origin = helper.absolutePos(new BlockPos(0, 2, 0));
+            template.placeInWorld(level, origin, origin, new StructurePlaceSettings().setKnownShape(true), level.random, 2);
+            int solid = 0, suspicious = 0;
+            for (BlockPos at : BlockPos.betweenClosed(origin, origin.offset(size.getX() - 1, size.getY() - 1, size.getZ() - 1))) {
+                BlockState state = level.getBlockState(at);
+                if (!state.isAir()) solid++;
+                if (state.is(SceneryFeature.SUSPICIOUS_SOUL_SAND.get())) {
+                    suspicious++;
+                    BrushableBlockEntity brushable = (BrushableBlockEntity) level.getBlockEntity(at);
+                    String stored = brushable.saveWithoutMetadata(level.registryAccess()).getString("LootTable");
+                    helper.assertTrue(stored.equals(table("ruins").location().toString()),
+                            name + " has loot table '" + stored + "'");
                 }
-                helper.assertTrue(solid > 30, name + " placed only " + solid + " blocks");
-                helper.assertTrue(suspicious >= 1 && suspicious <= 3, name + " has " + suspicious + " suspicious blocks");
+                level.setBlock(at, Blocks.AIR.defaultBlockState(), 2);
             }
+            helper.assertTrue(solid > 30, name + " placed only " + solid + " blocks");
+            helper.assertTrue(suspicious >= 1 && suspicious <= 3, name + " has " + suspicious + " suspicious blocks");
         }
         helper.succeed();
     }
@@ -150,7 +147,7 @@ public final class SceneryTest {
     public static void sceneryFindsNetherFloors(GameTestHelper helper) {
         ServerLevel nether = helper.getLevel().getServer().getLevel(Level.NETHER);
         var chunks = nether.getChunkSource();
-        for (String kind : List.of("scenery_ruin", "scenery_fossil")) {
+        for (String kind : List.of("scenery_ruin")) {
             Structure structure = structure(nether, kind).value();
             helper.assertTrue(structure instanceof SceneryStructure, kind + " has the wrong type");
             int found = 0, tried = 0;
@@ -186,7 +183,7 @@ public final class SceneryTest {
     @GameTest(template = "empty", batch = "sceneryNatural", timeoutTicks = 400)
     public static void sceneryGeneratesInTheNether(GameTestHelper helper) {
         ServerLevel nether = helper.getLevel().getServer().getLevel(Level.NETHER);
-        for (String kind : List.of("scenery_ruin", "scenery_fossil")) {
+        for (String kind : List.of("scenery_ruin")) {
             System.out.println("[scenery] searching " + kind);
             Holder<Structure> holder = structure(nether, kind);
             StructureStart start = firstSite(nether, kind, holder.value());
@@ -203,7 +200,7 @@ public final class SceneryTest {
             int placed = 0;
             for (BlockPos pos : BlockPos.betweenClosed(box.minX(), box.minY(), box.minZ(), box.maxX(), box.maxY(), box.maxZ())) {
                 BlockState state = nether.getBlockState(pos);
-                if (state.is(Blocks.BONE_BLOCK) || state.is(Blocks.POLISHED_BASALT) || state.is(Blocks.NETHER_BRICKS)
+                if (state.is(Blocks.POLISHED_BASALT) || state.is(Blocks.NETHER_BRICKS)
                         || state.is(Blocks.POLISHED_BLACKSTONE_BRICKS)) placed++;
             }
             int supported = 0;

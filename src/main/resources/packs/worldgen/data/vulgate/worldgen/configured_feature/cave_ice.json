@@ -1,0 +1,34 @@
+{
+  "type": "vulgate:cave_patches",
+  "config": {
+    "biomes": "#vulgate:icy_caves",
+    "replaceable": "#vulgate:cave_ice_replaceable",
+    "patches": "vulgate:cave/ice",
+    "core": {
+      "block": {
+        "Name": "minecraft:packed_ice"
+      }
+    },
+    "core_above": 0.25,
+    "rim": {
+      "block": {
+        "Name": "minecraft:calcite"
+      }
+    },
+    "rim_above": 0.15,
+    "cover": 6,
+    "icicles": {
+      "noise": "vulgate:cave/icicles",
+      "block": {
+        "Name": "nomansland:icicles",
+        "Properties": {
+          "vertical_direction": "down"
+        }
+      },
+      "above": 0.05,
+      "density": 1.0,
+      "limit": 0.4
+    },
+    "min_y": 20
+  }
+}

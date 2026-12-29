@@ -1,0 +1,147 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:cache_2d",
+    "argument": {
+      "type": "minecraft:range_choice",
+      "input": "tectonic:noise/continent/erosion_folded",
+      "min_inclusive": 0.93,
+      "max_exclusive": 64.0,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": {
+          "type": "minecraft:min",
+          "argument1": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": "tectonic:noise/continent/erosion_folded",
+              "points": [
+                {
+                  "location": 0.93,
+                  "derivative": 0,
+                  "value": 0.0
+                },
+                {
+                  "location": 0.98,
+                  "derivative": 0,
+                  "value": 1.0
+                }
+              ]
+            }
+          },
+          "argument2": {
+            "type": "minecraft:min",
+            "argument1": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "tectonic:noise/continent/ridges_folded",
+                "points": [
+                  {
+                    "location": 0.07,
+                    "derivative": 0,
+                    "value": 0.0
+                  },
+                  {
+                    "location": 0.12,
+                    "derivative": 0,
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "tectonic:noise/raw_continents",
+                "points": [
+                  {
+                    "location": -0.08,
+                    "derivative": 0,
+                    "value": 0.0
+                  },
+                  {
+                    "location": -0.02,
+                    "derivative": 0,
+                    "value": 1.0
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "min_inclusive": 0.001,
+        "max_exclusive": 2.0,
+        "when_in_range": {
+          "type": "minecraft:add",
+          "argument1": -0.2,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": 0.23,
+            "argument2": {
+              "type": "minecraft:min",
+              "argument1": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "tectonic:noise/continent/erosion_folded",
+                  "points": [
+                    {
+                      "location": 0.93,
+                      "derivative": 0,
+                      "value": 0.0
+                    },
+                    {
+                      "location": 0.98,
+                      "derivative": 0,
+                      "value": 1.0
+                    }
+                  ]
+                }
+              },
+              "argument2": {
+                "type": "minecraft:min",
+                "argument1": {
+                  "type": "minecraft:spline",
+                  "spline": {
+                    "coordinate": "tectonic:noise/continent/ridges_folded",
+                    "points": [
+                      {
+                        "location": 0.07,
+                        "derivative": 0,
+                        "value": 0.0
+                      },
+                      {
+                        "location": 0.12,
+                        "derivative": 0,
+                        "value": 1.0
+                      }
+                    ]
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:spline",
+                  "spline": {
+                    "coordinate": "tectonic:noise/raw_continents",
+                    "points": [
+                      {
+                        "location": -0.08,
+                        "derivative": 0,
+                        "value": 0.0
+                      },
+                      {
+                        "location": -0.02,
+                        "derivative": 0,
+                        "value": 1.0
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "when_out_of_range": -10.0
+      },
+      "when_out_of_range": -10.0
+    }
+  }
+}

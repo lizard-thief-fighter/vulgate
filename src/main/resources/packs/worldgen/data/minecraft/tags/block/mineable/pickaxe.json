@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#vulgate:ores/coal",
+    "#vulgate:ores/copper",
+    "#vulgate:ores/iron",
+    "#vulgate:ores/redstone",
+    "#vulgate:ores/emerald",
+    "#vulgate:ores/diamond",
+    "#vulgate:ores/zinc",
+    "#vulgate:ores/lead"
+  ]
+}

@@ -2,11 +2,21 @@
   "feature": "vulgate:cover/beachgrass",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 5
+      "type": "minecraft:count",
+      "count": 5
     },
     {
       "type": "minecraft:in_square"
+    },
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:meadow/clumps",
+      "noise_scale": 1.0,
+      "noise_minimum": -0.1,
+      "noise_maximum": 0.6,
+      "count_minimum": 0,
+      "count_maximum": 3,
+      "clamped": true
     },
     {
       "type": "minecraft:heightmap",

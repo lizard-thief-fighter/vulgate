@@ -72,7 +72,7 @@
       "minecraft:patch_melon",
       "nomansland:patch_hearty_succulent",
       "minecraft:seagrass_river",
-      "nomansland:patch_water_mosaic"
+      "vulgate:river/water_mosaic_banks"
     ],
     [
       "minecraft:freeze_top_layer"

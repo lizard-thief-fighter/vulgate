@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "vulgate:block/ore/dripstone_diamond_ore"
+  }
+}

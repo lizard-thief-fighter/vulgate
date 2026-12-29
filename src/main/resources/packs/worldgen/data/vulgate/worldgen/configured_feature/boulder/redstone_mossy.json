@@ -1,0 +1,463 @@
+{
+  "type": "lithostitched:composite",
+  "config": {
+    "placement_type": "cancel_on_failure",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:geode",
+          "config": {
+            "blocks": {
+              "alternate_inner_layer_provider": {
+                "type": "minecraft:simple_state_provider",
+                "state": {
+                  "Name": "minecraft:stone"
+                }
+              },
+              "cannot_replace": "#minecraft:features_cannot_replace",
+              "filling_provider": {
+                "type": "minecraft:simple_state_provider",
+                "state": {
+                  "Name": "minecraft:stone"
+                }
+              },
+              "inner_layer_provider": {
+                "type": "minecraft:noise_provider",
+                "noise": {
+                  "amplitudes": [
+                    1,
+                    1,
+                    1.25
+                  ],
+                  "firstOctave": -5
+                },
+                "scale": 1,
+                "seed": 0,
+                "states": [
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  }
+                ]
+              },
+              "inner_placements": [
+                {
+                  "Name": "minecraft:cobblestone"
+                }
+              ],
+              "invalid_blocks": "#minecraft:geode_invalid_blocks",
+              "middle_layer_provider": {
+                "type": "minecraft:noise_provider",
+                "noise": {
+                  "amplitudes": [
+                    1,
+                    1,
+                    1.25
+                  ],
+                  "firstOctave": -5
+                },
+                "scale": 1,
+                "seed": 0,
+                "states": [
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  }
+                ]
+              },
+              "outer_layer_provider": {
+                "type": "minecraft:noise_provider",
+                "noise": {
+                  "amplitudes": [
+                    1,
+                    1,
+                    1.25
+                  ],
+                  "firstOctave": -5
+                },
+                "scale": 1,
+                "seed": 0,
+                "states": [
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:mossy_cobblestone"
+                  },
+                  {
+                    "Name": "minecraft:cobblestone"
+                  }
+                ]
+              }
+            },
+            "crack": {
+              "base_crack_size": 0.5,
+              "crack_point_offset": 2,
+              "generate_crack_chance": 0.075
+            },
+            "distribution_points": {
+              "type": "minecraft:biased_to_bottom",
+              "min_inclusive": 2,
+              "max_inclusive": 3
+            },
+            "invalid_blocks_threshold": 0,
+            "layers": {
+              "filling": 1,
+              "inner_layer": 1.25,
+              "middle_layer": 1.5,
+              "outer_layer": 2.2
+            },
+            "max_gen_offset": 12,
+            "min_gen_offset": -12,
+            "noise_multiplier": 0.07,
+            "outer_wall_distance": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 4
+            },
+            "point_offset": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            },
+            "use_alternate_layer0_chance": 0,
+            "use_potential_placements_chance": 0
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:replace_single_block",
+          "config": {
+            "targets": [
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:stone"
+                },
+                "state": {
+                  "Name": "minecraft:redstone_ore",
+                  "Properties": {
+                    "lit": "false"
+                  }
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:cobblestone"
+                },
+                "state": {
+                  "Name": "minecraft:redstone_ore",
+                  "Properties": {
+                    "lit": "false"
+                  }
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:mossy_cobblestone"
+                },
+                "state": {
+                  "Name": "minecraft:redstone_ore",
+                  "Properties": {
+                    "lit": "false"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 4
+            },
+            "y_spread": 0
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "WORLD_SURFACE"
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": 0,
+            "y_spread": -1
+          }
+        ]
+      },
+      {
+        "feature": {
+          "type": "minecraft:replace_single_block",
+          "config": {
+            "targets": [
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:stone"
+                },
+                "state": {
+                  "Name": "minecraft:redstone_ore",
+                  "Properties": {
+                    "lit": "false"
+                  }
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:cobblestone"
+                },
+                "state": {
+                  "Name": "minecraft:redstone_ore",
+                  "Properties": {
+                    "lit": "false"
+                  }
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:mossy_cobblestone"
+                },
+                "state": {
+                  "Name": "minecraft:redstone_ore",
+                  "Properties": {
+                    "lit": "false"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 5,
+              "max_inclusive": 7
+            }
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 4
+            },
+            "y_spread": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 4
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

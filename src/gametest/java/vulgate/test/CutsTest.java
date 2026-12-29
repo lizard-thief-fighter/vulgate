@@ -42,7 +42,7 @@ import java.util.Set;
 public final class CutsTest {
     private static final List<String> REMOVED = List.of("minecraft:stronghold", "minecraft:mansion",
             "minecraft:desert_pyramid", "minecraft:igloo", "minecraft:buried_treasure", "minecraft:monument",
-            "minecraft:end_city", "nomansland:bell_sanctuary", "nomansland:alchemist_ruins");
+            "minecraft:end_city", "minecraft:trial_chambers", "nomansland:bell_sanctuary");
 
     @GameTest(template = "empty")
     public static void cutsRemovedStructures(GameTestHelper helper) {
@@ -53,17 +53,21 @@ public final class CutsTest {
         for (String id : REMOVED) {
             removed.add(structures.getHolderOrThrow(ResourceKey.create(Registries.STRUCTURE, ResourceLocation.parse(id))));
         }
-        for (String id : REMOVED.subList(0, 7)) {
+        for (String id : REMOVED.subList(0, 8)) {
             Structure structure = structures.get(ResourceLocation.parse(id));
             helper.assertTrue(structure.biomes().size() == 0, id + " still has biomes");
         }
-        for (String id : List.of("nomansland:bell_sanctuaries", "nomansland:alchemist_ruins")) {
+        for (String id : List.of("drowned_monument", "sniffer_monument", "deep_well")) {
+            helper.assertTrue(structures.get(ResourceLocation.parse("nomansland:" + id)).biomes().size() == 0, id + " still has biomes");
+        }
+        for (String id : List.of("nomansland:bell_sanctuaries", "minecraft:trial_chambers")) {
             StructureSet set = sets.get(ResourceLocation.parse(id));
             helper.assertTrue(set != null && set.structures().isEmpty(), id + " structure set is not empty");
         }
         for (String id : List.of("minecraft:jungle_pyramid", "minecraft:mineshaft", "minecraft:village_plains",
                 "minecraft:pillager_outpost", "minecraft:ancient_city", "minecraft:shipwreck",
-                "minecraft:trail_ruins", "minecraft:ruined_portal", "minecraft:trial_chambers")) {
+                "minecraft:trail_ruins", "minecraft:ruined_portal", "nomansland:alchemist_ruins",
+                "nomansland:creeper_monument", "nomansland:desert_well")) {
             Structure structure = structures.get(ResourceLocation.parse(id));
             boolean inSet = sets.stream().anyMatch(set -> set.structures().stream().anyMatch(e -> e.structure().value() == structure));
             helper.assertTrue(inSet && structure.biomes().size() > 0, id + " should still generate");
@@ -79,12 +83,70 @@ public final class CutsTest {
     }
 
     @GameTest(template = "empty")
-    public static void cutsTrialChambersStayCentral(GameTestHelper helper) {
-        Structure chambers = helper.getLevel().registryAccess().registryOrThrow(Registries.STRUCTURE)
-                .get(ResourceLocation.parse("minecraft:trial_chambers"));
-        Set<String> biomes = new HashSet<>();
-        chambers.biomes().forEach(biome -> biomes.add(biome.unwrapKey().orElseThrow().location().toString()));
-        helper.assertValueEqual(biomes, Set.of("minecraft:forest", "minecraft:dark_forest", "minecraft:cherry_grove", "minecraft:meadow", "minecraft:taiga", "minecraft:old_growth_spruce_taiga", "minecraft:savanna", "minecraft:savanna_plateau", "vulgate:chaparral", "minecraft:old_growth_birch_forest", "minecraft:plains"), "trial chamber biomes");
+    public static void coalOnlyInSwampsAndMountains(GameTestHelper helper) {
+        for (var biome : helper.getLevel().registryAccess().registryOrThrow(Registries.BIOME).entrySet()) {
+            String name = biome.getKey().location().toString();
+            Set<String> coal = new HashSet<>();
+            for (var step : biome.getValue().getGenerationSettings().features()) {
+                for (var feature : step) {
+                    String id = feature.unwrapKey().map(key -> key.location().toString()).orElse("");
+                    if (id.contains("coal")) coal.add(id);
+                }
+            }
+            if (name.equals("minecraft:swamp") || name.equals("vulgate:bayou")) {
+                helper.assertTrue(coal.equals(Set.of("vulgate:ore/coal_high", "vulgate:ore/coal_prime")), name + " has " + coal);
+            }
+            if (name.equals("minecraft:forest") || name.equals("minecraft:plains") || name.equals("minecraft:jagged_peaks")) {
+                helper.assertTrue(coal.equals(Set.of("vulgate:ore/coal_high")), name + " has " + coal);
+            }
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void riversHaveNoLilyPads(GameTestHelper helper) {
+        List<String> with = new ArrayList<>();
+        for (var biome : helper.getLevel().registryAccess().registryOrThrow(Registries.BIOME).entrySet()) {
+            for (var step : biome.getValue().getGenerationSettings().features()) {
+                for (var feature : step) {
+                    String id = feature.unwrapKey().map(key -> key.location().toString()).orElse("");
+                    if (id.contains("waterlily") || id.contains("lily_pad")) with.add(biome.getKey().location().toString());
+                }
+            }
+        }
+        System.out.println("lily pads in " + with);
+        helper.assertTrue(!with.contains("minecraft:river"), "lily pads in rivers");
+        helper.assertTrue(with.contains("minecraft:swamp"), "no lily pads in swamps");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void cutsSurfaceLavaLakes(GameTestHelper helper) {
+        int underground = 0;
+        for (var biome : helper.getLevel().registryAccess().registryOrThrow(Registries.BIOME).entrySet()) {
+            for (var step : biome.getValue().getGenerationSettings().features()) {
+                for (var feature : step) {
+                    String id = feature.unwrapKey().map(key -> key.location().toString()).orElse("");
+                    helper.assertTrue(!id.equals("minecraft:lake_lava_surface"), "surface lava lakes in " + biome.getKey().location());
+                    if (id.equals("minecraft:lake_lava_underground")) underground++;
+                }
+            }
+        }
+        helper.assertTrue(underground > 30, "underground lava lakes are gone too");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void monumentsHaveOurBiomes(GameTestHelper helper) {
+        Registry<Structure> structures = helper.getLevel().registryAccess().registryOrThrow(Registries.STRUCTURE);
+        for (String id : List.of("creeper_monument", "alchemist_ruins")) {
+            Set<String> biomes = new java.util.TreeSet<>();
+            structures.get(ResourceLocation.parse("nomansland:" + id)).biomes().forEach(biome -> {
+                String name = biome.unwrapKey().orElseThrow().location().toString();
+                if (!name.startsWith("nomansland:")) biomes.add(name);
+            });
+            helper.assertTrue(!biomes.isEmpty(), id + " has no biomes");
+        }
         helper.succeed();
     }
 
@@ -92,7 +154,7 @@ public final class CutsTest {
     public static void cutsStructureTagsRetargeted(GameTestHelper helper) {
         helper.assertValueEqual(tagIds(helper, StructureTags.EYE_OF_ENDER_LOCATED), Set.of("minecraft:ancient_city"), "eye tag");
         helper.assertValueEqual(tagIds(helper, TagKey.create(Registries.STRUCTURE,
-                ResourceLocation.parse("nomansland:alchemist_ruins"))), Set.of("minecraft:trial_chambers"), "alchemist map tag");
+                ResourceLocation.parse("nomansland:alchemist_ruins"))), Set.of("nomansland:alchemist_ruins"), "alchemist map tag");
         helper.succeed();
     }
 
@@ -115,9 +177,9 @@ public final class CutsTest {
         Set<TagKey<Structure>> wandering = destinations(wanderer);
         helper.assertTrue(sold.stream().noneMatch(RemovedMaps::isRemoved), "cartographer sells " + sold);
         helper.assertTrue(wandering.stream().noneMatch(RemovedMaps::isRemoved), "wandering trader sells " + wandering);
-        helper.assertTrue(sold.contains(StructureTags.ON_TRIAL_CHAMBERS_MAPS), "trial chamber map trade is gone");
+        helper.assertTrue(!sold.contains(StructureTags.ON_TRIAL_CHAMBERS_MAPS), "trial chamber maps are still sold");
         helper.assertTrue(wandering.stream().anyMatch(tag -> tag.location().toString().equals("nomansland:alchemist_ruins")),
-                "the retargeted alchemist map trade is gone");
+                "the alchemist map trade is gone");
         helper.succeed();
     }
 

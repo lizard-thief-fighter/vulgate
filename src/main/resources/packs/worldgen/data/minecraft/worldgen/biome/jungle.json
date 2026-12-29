@@ -28,7 +28,9 @@
     "water_fog_color": 329011
   },
   "features": [
-    [],
+    [
+      "vulgate:boulder/redstone_mossy"
+    ],
     [
       "minecraft:lake_lava_underground",
       "minecraft:lake_lava_surface"

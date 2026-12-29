@@ -1,8 +1,9 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#vulgate:has_ore/iron",
+  "biomes": "#minecraft:is_overworld",
   "features": [
-    "vulgate:ore/iron"
+    "vulgate:ore/iron",
+    "vulgate:ore/iron_low"
   ],
   "step": "underground_ores"
 }

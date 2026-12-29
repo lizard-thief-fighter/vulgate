@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:desert",
+    "vulgate:lush_desert"
+  ],
+  "features": "vulgate:cave_sand",
+  "step": "underground_decoration"
+}

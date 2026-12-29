@@ -1,8 +1,8 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#vulgate:has_ore/coal",
+  "biomes": "#minecraft:is_overworld",
   "features": [
-    "vulgate:ore/coal"
+    "vulgate:ore/coal_high"
   ],
   "step": "underground_ores"
 }

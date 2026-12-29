@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.3,
+        "feature": {
+          "feature": "vulgate:thicket/maple",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.43,
+        "feature": {
+          "feature": "vulgate:thicket/pine",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "vulgate:thicket/open",
+      "placement": []
+    }
+  }
+}

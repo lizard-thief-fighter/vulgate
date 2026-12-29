@@ -1,9 +1,9 @@
 {
-  "feature": "vulgate:cover/tall_grass",
+  "feature": "vulgate:cover/plains_tall_grass",
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 7
+      "count": 4
     },
     {
       "type": "minecraft:in_square"
@@ -14,6 +14,120 @@
     },
     {
       "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              13,
+              0,
+              0
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -13,
+              0,
+              0
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              13
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              -13
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              9,
+              0,
+              9
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              9,
+              0,
+              -9
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -9,
+              0,
+              9
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -9,
+              0,
+              -9
+            ],
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "minecraft:plains"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:meadow/clumps",
+      "noise_scale": 1.0,
+      "noise_minimum": 0.35,
+      "noise_maximum": -0.1,
+      "count_minimum": 0,
+      "count_maximum": 3,
+      "clamped": true
     }
   ]
 }

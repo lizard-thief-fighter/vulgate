@@ -1,0 +1,13 @@
+{
+  "values": [
+    "vulgate:granite_copper_ore",
+    "vulgate:diorite_copper_ore",
+    "vulgate:andesite_copper_ore",
+    "vulgate:tuff_copper_ore",
+    "vulgate:calcite_copper_ore",
+    "vulgate:dripstone_copper_ore",
+    "vulgate:limestone_copper_ore",
+    "vulgate:smooth_sandstone_copper_ore",
+    "vulgate:smooth_red_sandstone_copper_ore"
+  ]
+}

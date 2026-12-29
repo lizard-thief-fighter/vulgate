@@ -67,6 +67,8 @@
       "vulgate:trees/wooded_badlands/cold",
       "vulgate:trees/wooded_badlands/hot",
       "minecraft:patch_grass_badlands",
+      "vulgate:cover/canyon_grass",
+      "vulgate:cover/canyon_tall_grass",
       "minecraft:patch_dead_bush_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",

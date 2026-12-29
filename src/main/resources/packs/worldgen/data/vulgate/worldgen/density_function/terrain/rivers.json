@@ -1,0 +1,82 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:range_choice",
+    "input": "tectonic:continent_selector",
+    "min_inclusive": 0.5,
+    "max_exclusive": 2.0,
+    "when_in_range": {
+      "type": "minecraft:range_choice",
+      "input": "tectonic:noise/continent/ridges_folded",
+      "min_inclusive": -64.0,
+      "max_exclusive": 0.13,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "tectonic:terrain_spline/offset/continents",
+        "min_inclusive": -64.0,
+        "max_exclusive": 0.005,
+        "when_in_range": 0.0,
+        "when_out_of_range": {
+          "type": "minecraft:range_choice",
+          "input": "tectonic:noise/continent/erosion_folded",
+          "min_inclusive": -64.0,
+          "max_exclusive": 0.349,
+          "when_in_range": {
+            "type": "minecraft:range_choice",
+            "input": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "tectonic:terrain_spline/offset/continents",
+                  "points": [
+                    {
+                      "location": 0.0,
+                      "derivative": 0,
+                      "value": 0.068
+                    },
+                    {
+                      "location": 0.0338,
+                      "derivative": 0,
+                      "value": 0.055
+                    },
+                    {
+                      "location": 0.135,
+                      "derivative": 0,
+                      "value": 0.045
+                    },
+                    {
+                      "location": 0.18,
+                      "derivative": 0,
+                      "value": 0.0
+                    }
+                  ]
+                }
+              },
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1.0,
+                "argument2": "tectonic:noise/continent/ridges_folded"
+              }
+            },
+            "min_inclusive": 0.0,
+            "max_exclusive": 64.0,
+            "when_in_range": 0.0,
+            "when_out_of_range": {
+              "type": "lithostitched:wrapped_marker"
+            }
+          },
+          "when_out_of_range": {
+            "type": "lithostitched:wrapped_marker"
+          }
+        }
+      },
+      "when_out_of_range": {
+        "type": "lithostitched:wrapped_marker"
+      }
+    },
+    "when_out_of_range": {
+      "type": "lithostitched:wrapped_marker"
+    }
+  }
+}

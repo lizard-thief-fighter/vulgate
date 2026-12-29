@@ -2,7 +2,7 @@
   "type": "neoforge:add_features",
   "biomes": "#vulgate:has_geode/quartz",
   "features": [
-    "nomansland:underground/nether_quartzite_geode"
+    "vulgate:geode/quartz"
   ],
   "step": "local_modifications"
 }

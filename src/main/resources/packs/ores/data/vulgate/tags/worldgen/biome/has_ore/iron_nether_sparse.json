@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#vulgate:reference/nether/soul",
+    "#vulgate:reference/nether/wastes"
+  ]
+}

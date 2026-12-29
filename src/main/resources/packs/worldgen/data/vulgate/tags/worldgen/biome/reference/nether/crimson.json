@@ -7,10 +7,6 @@
       "required": false
     },
     {
-      "id": "abyssaline:crimson_steppe",
-      "required": false
-    },
-    {
       "id": "abyssaline:nether_jungle",
       "required": false
     }

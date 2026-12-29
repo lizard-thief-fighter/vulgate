@@ -1,7 +1,8 @@
 {
   "values": [
-    "minecraft:sandstone",
-    "minecraft:red_sandstone",
+    "minecraft:dripstone_block",
+    "minecraft:smooth_sandstone",
+    "minecraft:smooth_red_sandstone",
     "minecraft:calcite",
     {
       "id": "create:limestone",

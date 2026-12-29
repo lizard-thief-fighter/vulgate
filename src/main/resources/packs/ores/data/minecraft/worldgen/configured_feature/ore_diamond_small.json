@@ -6,6 +6,87 @@
     "targets": [
       {
         "state": {
+          "Name": "vulgate:granite_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:granite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:diorite_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:diorite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:andesite_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:andesite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:tuff_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:tuff"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:calcite_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:calcite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:dripstone_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:dripstone_block"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:limestone_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "vulgate:limestone"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:smooth_sandstone_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_sandstone"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:smooth_red_sandstone_diamond_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_red_sandstone"
+        }
+      },
+      {
+        "state": {
           "Name": "minecraft:diamond_ore"
         },
         "target": {

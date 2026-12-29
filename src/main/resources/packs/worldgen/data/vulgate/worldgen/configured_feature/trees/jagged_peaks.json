@@ -3,7 +3,7 @@
   "config": {
     "features": [
       {
-        "chance": 0.5,
+        "chance": 0.7,
         "feature": {
           "feature": "vulgate:tree/pine_small",
           "placement": []

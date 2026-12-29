@@ -5,10 +5,5 @@
     "separation": 24,
     "spacing": 64
   },
-  "structures": [
-    {
-      "structure": "minecraft:trial_chambers",
-      "weight": 1
-    }
-  ]
+  "structures": []
 }

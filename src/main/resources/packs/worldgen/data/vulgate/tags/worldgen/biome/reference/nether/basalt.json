@@ -5,6 +5,10 @@
     {
       "id": "abyssaline:basalt_garden",
       "required": false
+    },
+    {
+      "id": "infernalexp:delta_shores",
+      "required": false
     }
   ]
 }

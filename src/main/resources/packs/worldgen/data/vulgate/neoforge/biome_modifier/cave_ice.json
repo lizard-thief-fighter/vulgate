@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:icy_caves",
+  "features": "vulgate:cave_ice",
+  "step": "underground_decoration"
+}

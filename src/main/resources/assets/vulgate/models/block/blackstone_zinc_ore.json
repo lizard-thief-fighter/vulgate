@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "vulgate:block/ore/blackstone_zinc_ore_top",
+    "side": "vulgate:block/ore/blackstone_zinc_ore"
+  }
+}

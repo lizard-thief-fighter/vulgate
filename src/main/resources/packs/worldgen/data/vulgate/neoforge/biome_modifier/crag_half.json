@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "vulgate:cloud_forest",
+  "features": "vulgate:rock/crag_half",
+  "step": "raw_generation"
+}

@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "#vulgate:reference/nether/wastes"
+    "#vulgate:reference/nether/crimson",
+    "#vulgate:end_stone_forest"
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "values": [
+    "vulgate:granite_lead_ore",
+    "vulgate:diorite_lead_ore",
+    "vulgate:andesite_lead_ore",
+    "vulgate:tuff_lead_ore",
+    "vulgate:calcite_lead_ore",
+    "vulgate:dripstone_lead_ore",
+    "vulgate:limestone_lead_ore",
+    "vulgate:smooth_sandstone_lead_ore",
+    "vulgate:smooth_red_sandstone_lead_ore"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "values": [
+    "vulgate:granite_redstone_ore",
+    "vulgate:diorite_redstone_ore",
+    "vulgate:andesite_redstone_ore",
+    "vulgate:tuff_redstone_ore",
+    "vulgate:calcite_redstone_ore",
+    "vulgate:dripstone_redstone_ore",
+    "vulgate:limestone_redstone_ore",
+    "vulgate:smooth_sandstone_redstone_ore",
+    "vulgate:smooth_red_sandstone_redstone_ore"
+  ]
+}

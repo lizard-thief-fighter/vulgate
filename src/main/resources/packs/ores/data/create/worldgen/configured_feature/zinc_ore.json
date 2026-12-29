@@ -12,6 +12,87 @@
     "targets": [
       {
         "state": {
+          "Name": "vulgate:granite_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:granite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:diorite_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:diorite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:andesite_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:andesite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:tuff_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:tuff"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:calcite_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:calcite"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:dripstone_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:dripstone_block"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:limestone_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "vulgate:limestone"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:smooth_sandstone_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_sandstone"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:smooth_red_sandstone_zinc_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_red_sandstone"
+        }
+      },
+      {
+        "state": {
           "Name": "create:zinc_ore"
         },
         "target": {
