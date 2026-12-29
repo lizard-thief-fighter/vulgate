@@ -1,5 +1,13 @@
 # changelog
 
+## 0.4.37
+- caves cut through cobble n mossy cobble now
+- jungle temple bridges are wooden platforms, no more campfires
+- no more floating glow lichen
+- you spawn on a continent now, not in the sea
+- some seeds took forever to create, fixed
+- jungle temples want flat ground now
+
 ## 0.4.36
 - no more deep wells
 

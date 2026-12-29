@@ -1,0 +1,52 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": "#vulgate:needs_flat_jungle",
+  "spawn_condition": {
+    "type": "lithostitched:all_of",
+    "conditions": [
+      {
+        "type": "lithostitched:grid",
+        "radius": 30,
+        "distance_between_points": 10,
+        "condition": {
+          "type": "lithostitched:not",
+          "condition": {
+            "type": "lithostitched:height_filter",
+            "range_type": "absolute",
+            "heightmap": "OCEAN_FLOOR_WG",
+            "permitted_range": {
+              "min_inclusive": 62,
+              "max_inclusive": 320
+            }
+          }
+        },
+        "allowed_count": {
+          "min_inclusive": 0,
+          "max_inclusive": 0
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 30,
+        "distance_between_points": 10,
+        "condition": {
+          "type": "lithostitched:not",
+          "condition": {
+            "type": "lithostitched:height_filter",
+            "range_type": "heightmap_relative",
+            "heightmap": "OCEAN_FLOOR_WG",
+            "permitted_range": {
+              "min_inclusive": -6,
+              "max_inclusive": 8
+            }
+          }
+        },
+        "allowed_count": {
+          "min_inclusive": 0,
+          "max_inclusive": 0
+        }
+      }
+    ]
+  },
+  "append": false
+}
