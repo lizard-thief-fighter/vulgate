@@ -34,9 +34,20 @@
       }
     },
     {
-      "type": "vulgate:biome_chance",
-      "biomes": "#vulgate:has_ore/copper",
-      "outside": 0.3333
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "lithostitched:matching_biomes",
+            "biomes": "#vulgate:has_ore/copper"
+          },
+          {
+            "type": "lithostitched:random_chance",
+            "chance": 0.3333
+          }
+        ]
+      }
     },
     {
       "type": "minecraft:biome"

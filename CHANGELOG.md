@@ -1,5 +1,15 @@
 # changelog
 
+## 0.4.40
+- mangroves dont wander as far out of the bayou, some were getting cut off at chunk edges
+
+## 0.4.39
+- cleaned up a bunch of mixins, fortresses and ruined portals are done w/ lithostitched now
+- ores roll a little different, so new chunks wont match old ones exactly
+
+## 0.4.38
+- works with lizard core's new id
+
 ## 0.4.37
 - caves cut through cobble n mossy cobble now
 - jungle temple bridges are wooden platforms, no more campfires

@@ -44,9 +44,20 @@
       "max_inclusive": -20
     },
     {
-      "type": "vulgate:biome_chance",
-      "biomes": "#vulgate:has_ore/lead",
-      "outside": 0.3333
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "lithostitched:matching_biomes",
+            "biomes": "#vulgate:has_ore/lead"
+          },
+          {
+            "type": "lithostitched:random_chance",
+            "chance": 0.3333
+          }
+        ]
+      }
     },
     {
       "type": "minecraft:biome"

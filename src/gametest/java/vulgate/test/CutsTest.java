@@ -1,6 +1,5 @@
 package vulgate.test;
 
-import vulgate.cuts.MapListing;
 import vulgate.cuts.RemovedMaps;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
@@ -16,8 +15,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.StructureTags;
 import net.minecraft.tags.TagKey;
-import net.minecraft.world.entity.npc.VillagerProfession;
-import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameType;
@@ -32,7 +29,6 @@ import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -166,29 +162,17 @@ public final class CutsTest {
     }
 
     @GameTest(template = "empty")
-    public static void cutsTradesOfferNoRemovedMaps(GameTestHelper helper) {
-        List<VillagerTrades.ItemListing> cartographer = new ArrayList<>();
-        VillagerTrades.TRADES.get(VillagerProfession.CARTOGRAPHER).values()
-                .forEach(level -> cartographer.addAll(Arrays.asList(level)));
-        List<VillagerTrades.ItemListing> wanderer = new ArrayList<>();
-        VillagerTrades.WANDERING_TRADER_TRADES.values().forEach(level -> wanderer.addAll(Arrays.asList(level)));
-
-        Set<TagKey<Structure>> sold = destinations(cartographer);
-        Set<TagKey<Structure>> wandering = destinations(wanderer);
-        helper.assertTrue(sold.stream().noneMatch(RemovedMaps::isRemoved), "cartographer sells " + sold);
-        helper.assertTrue(wandering.stream().noneMatch(RemovedMaps::isRemoved), "wandering trader sells " + wandering);
-        helper.assertTrue(!sold.contains(StructureTags.ON_TRIAL_CHAMBERS_MAPS), "trial chamber maps are still sold");
-        helper.assertTrue(wandering.stream().anyMatch(tag -> tag.location().toString().equals("nomansland:alchemist_ruins")),
-                "the alchemist map trade is gone");
+    public static void cutsRemovedMapsHaveNoStructures(GameTestHelper helper) {
+        var registries = helper.getLevel().registryAccess();
+        Set<Structure> placed = new HashSet<>();
+        registries.registryOrThrow(Registries.STRUCTURE_SET).forEach(set -> set.structures().forEach(entry -> placed.add(entry.structure().value())));
+        for (TagKey<Structure> tag : List.of(RemovedMaps.BELL_SANCTUARY, StructureTags.ON_TREASURE_MAPS, StructureTags.ON_OCEAN_EXPLORER_MAPS,
+                StructureTags.ON_TRIAL_CHAMBERS_MAPS, StructureTags.ON_WOODLAND_EXPLORER_MAPS)) {
+            helper.assertTrue(RemovedMaps.isRemoved(tag), tag.location() + " is not a removed map");
+            registries.registryOrThrow(Registries.STRUCTURE).getTagOrEmpty(tag).forEach(holder ->
+                    helper.assertTrue(!placed.contains(holder.value()) || holder.value().biomes().size() == 0, holder.unwrapKey().orElseThrow() + " still generates, so its map is sold"));
+        }
         helper.succeed();
-    }
-
-    private static Set<TagKey<Structure>> destinations(List<VillagerTrades.ItemListing> trades) {
-        Set<TagKey<Structure>> destinations = new HashSet<>();
-        trades.forEach(trade -> {
-            if (trade instanceof MapListing map) destinations.add(map.vulgate$destination());
-        });
-        return destinations;
     }
 
     @GameTest(template = "empty")

@@ -1,12 +1,7 @@
 package vulgate.fortress;
 
-import com.google.gson.Gson;
-import com.google.gson.JsonElement;
 import vulgate.WarpstoneMobs;
-import vulgate.mixin.SinglePoolElementAccessor;
-import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
 import java.util.Set;
 import java.util.stream.Stream;
 import javax.annotation.Nullable;
@@ -14,10 +9,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.server.packs.resources.ResourceManager;
-import net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener;
-import net.minecraft.util.GsonHelper;
-import net.minecraft.util.profiling.ProfilerFiller;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.level.biome.MobSpawnSettings.SpawnerData;
@@ -25,7 +16,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.structure.BuiltinStructures;
 import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
 import net.minecraft.world.level.levelgen.structure.Structure;
-import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.levelgen.structure.StructureStart;
 import net.minecraft.world.level.levelgen.structure.pools.SinglePoolElement;
@@ -36,44 +26,20 @@ public final class FortressFronts {
 
     public enum Front { INTERIOR, OUTDOOR }
 
-    private static volatile List<String> interiorPrefixes = List.of();
+    private static final List<String> INTERIOR = List.of("inside/", "shell/", "stage/", "wall/");
 
     private static final Set<EntityType<?>> REPLACED = Set.of(EntityType.ZOMBIFIED_PIGLIN, EntityType.SKELETON,
         EntityType.BLAZE, EntityType.WITHER_SKELETON, EntityType.MAGMA_CUBE);
 
-    static final class Loader extends SimpleJsonResourceReloadListener {
-        Loader() {
-            super(new Gson(), "fortress_front");
-        }
-
-        @Override
-        protected void apply(Map<ResourceLocation, JsonElement> files, ResourceManager manager, ProfilerFiller profiler) {
-            List<String> prefixes = new ArrayList<>();
-            files.values().forEach(file -> GsonHelper.getAsJsonArray(file.getAsJsonObject(), "interior")
-                .forEach(e -> prefixes.add(e.getAsString())));
-            interiorPrefixes = List.copyOf(prefixes);
-            INTERIORS.clear();
-        }
-    }
-
     public static Front frontOf(StructurePiece piece) {
         if (piece instanceof PoolElementStructurePiece pooled) {
             if (pooled.getElement() instanceof SinglePoolElement single) {
-                String id = ((SinglePoolElementAccessor) single).vulgate$template().left()
-                    .map(ResourceLocation::toString).orElse("");
-                if (interiorPrefixes.stream().anyMatch(id::startsWith)) return Front.INTERIOR;
+                String path = single.template.left().map(ResourceLocation::getPath).orElse("");
+                if (INTERIOR.stream().anyMatch(room -> path.startsWith("nether_fortress/" + room))) return Front.INTERIOR;
             }
             return Front.OUTDOOR;
         }
         return piece.getClass().getSimpleName().startsWith("Castle") ? Front.INTERIOR : Front.OUTDOOR;
-    }
-
-    private static final java.util.Map<StructureStart, List<BoundingBox>> INTERIORS =
-        java.util.Collections.synchronizedMap(new java.util.WeakHashMap<>());
-
-    private static List<BoundingBox> interiorBoxes(StructureStart start) {
-        return INTERIORS.computeIfAbsent(start, s -> s.getPieces().stream()
-            .filter(piece -> frontOf(piece) == Front.INTERIOR).map(StructurePiece::getBoundingBox).toList());
     }
 
     @Nullable
@@ -82,8 +48,8 @@ public final class FortressFronts {
         if (fortress == null) return null;
         StructureStart start = level.structureManager().getStructureAt(pos, fortress);
         if (!start.isValid()) return null;
-        for (BoundingBox box : interiorBoxes(start)) {
-            if (box.isInside(pos)) return Front.INTERIOR;
+        for (StructurePiece piece : start.getPieces()) {
+            if (piece.getBoundingBox().isInside(pos) && frontOf(piece) == Front.INTERIOR) return Front.INTERIOR;
         }
         Front front = level.structureManager().structureHasPieceAt(pos, start) ? Front.OUTDOOR : null;
         if (front == null && level.getBlockState(pos.below()).is(Blocks.NETHER_BRICKS)) front = Front.OUTDOOR;

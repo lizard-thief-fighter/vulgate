@@ -38,9 +38,23 @@
       "max_inclusive": -50
     },
     {
-      "type": "vulgate:biome_chance",
-      "biomes": "#vulgate:has_geode/emerald",
-      "inside": 0.38
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "lithostitched:matching_biomes",
+              "biomes": "#vulgate:has_geode/emerald"
+            }
+          },
+          {
+            "type": "lithostitched:random_chance",
+            "chance": 0.38
+          }
+        ]
+      }
     },
     {
       "type": "minecraft:biome"

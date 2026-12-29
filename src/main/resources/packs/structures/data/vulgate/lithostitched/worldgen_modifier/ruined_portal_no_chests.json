@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:add_processor_list_processors",
+  "processor_lists": "lithostitched:ruined_portal",
+  "processors": [
+    {
+      "processor_type": "minecraft:block_ignore",
+      "blocks": [
+        {
+          "Name": "minecraft:chest"
+        }
+      ]
+    }
+  ]
+}

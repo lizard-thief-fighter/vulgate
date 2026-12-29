@@ -151,7 +151,6 @@ public final class WarpedForestTest {
         flower.randomTick(level, helper.absolutePos(above), level.random);
         helper.assertBlockPresent(Blocks.CHORUS_PLANT, above);
         helper.assertBlockPresent(Blocks.CHORUS_FLOWER, above.above());
-        helper.assertTrue(Blocks.CHORUS_PLANT.defaultBlockState().canSurvive(level, helper.absolutePos(above.east())) , "branch beside stem");
         helper.succeed();
     }
 

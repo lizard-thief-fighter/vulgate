@@ -13,6 +13,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntityType;
@@ -49,6 +50,8 @@ public final class FortressTests {
     @GameTest(template = "empty")
     public static void fortressStripsSpawnersAndVaults(GameTestHelper helper) {
         ServerLevel level = helper.getLevel();
+        var degradation = level.registryAccess().registryOrThrow(Registries.PROCESSOR_LIST)
+            .getHolderOrThrow(ResourceKey.create(Registries.PROCESSOR_LIST, ResourceLocation.withDefaultNamespace("nether_fortress_generic_degradation")));
         String[] templates = {"spawner/nether_fortress_trial_spawner_blaze", "spawner/nether_fortress_overhaul_spawner",
             "chest/nether_keep_vault", "inside/nether_fortress_blaze_room1"};
         BlockPos origin = helper.absolutePos(new BlockPos(0, 1, 0));
@@ -59,7 +62,7 @@ public final class FortressTests {
             helper.assertTrue(STRIPPED.stream().anyMatch(b -> !template.filterBlocks(origin, new StructurePlaceSettings(), b).isEmpty()),
                 name + " should contain something to strip");
             BlockPos.betweenClosed(origin, origin.offset(15, 10, 15)).forEach(p -> level.setBlock(p, Blocks.AIR.defaultBlockState(), 2));
-            StructurePoolElement.single(id.toString()).apply(StructureTemplatePool.Projection.RIGID).place(
+            StructurePoolElement.single(id.toString(), degradation).apply(StructureTemplatePool.Projection.RIGID).place(
                 level.getStructureManager(), level, level.structureManager(), level.getChunkSource().getGenerator(),
                 origin, origin, Rotation.NONE, area, level.getRandom(), LiquidSettings.APPLY_WATERLOGGING, false);
             long left = BlockPos.betweenClosedStream(area).filter(p -> STRIPPED.stream().anyMatch(level.getBlockState(p)::is)).count();

@@ -4,11 +4,8 @@
   "package": "vulgate.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "ChorusPlantBlockMixin",
     "ClimateSamplerMixin",
-    "ExplorationMapFunctionAccessor",
     "FallenTreeFeatureMixin",
-    "FortressSinglePoolElementMixin",
     "GeodeFeatureMixin",
     "IciclesBlockMixin",
     "LootPoolSingletonContainerMixin",
@@ -16,11 +13,8 @@
     "NMLSurfaceRulesMixin",
     "NyliumBlockMixin",
     "OceanRuinPieceMixin",
-    "RuinedPortalPieceMixin",
     "SampleDensityConditionMixin",
-    "SinglePoolElementAccessor",
     "StructureTemplateManagerMixin",
-    "TreasureMapForEmeraldsMixin",
     "WorldGenRegionMixin"
   ],
   "injectors": {
