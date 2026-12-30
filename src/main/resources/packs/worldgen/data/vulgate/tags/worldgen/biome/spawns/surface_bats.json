@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_temperate/overworld",
+    "minecraft:jungle",
+    "vulgate:cloud_forest",
+    "minecraft:swamp",
+    "vulgate:bayou"
+  ]
+}

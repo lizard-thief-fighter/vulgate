@@ -1,0 +1,16 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:river",
+    "vulgate:lush_river",
+    "vulgate:arid_river"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:drowned",
+      "weight": 27,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

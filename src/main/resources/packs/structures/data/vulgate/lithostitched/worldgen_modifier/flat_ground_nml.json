@@ -5,9 +5,7 @@
     "nomansland:deep_well",
     "nomansland:desert_ruin",
     "nomansland:desert_well",
-    "nomansland:sniffer_monument",
-    "nomansland:meeting_point",
-    "nomansland:dream_meeting_point"
+    "nomansland:sniffer_monument"
   ],
   "spawn_condition": {
     "type": "lithostitched:all_of",

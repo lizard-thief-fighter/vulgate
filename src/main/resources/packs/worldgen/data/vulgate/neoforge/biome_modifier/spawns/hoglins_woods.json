@@ -1,0 +1,17 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:dark_forest",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:old_growth_spruce_taiga"
+  ],
+  "category": "creature",
+  "spawners": [
+    {
+      "type": "minecraft:hoglin",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

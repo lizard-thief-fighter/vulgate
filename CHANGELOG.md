@@ -1,5 +1,104 @@
 # changelog
 
+## 0.5.1
+- no more heaven portals from infernal expansion
+
+## 0.5.0
+- mob spawns depend on the biome a lot more, brought over from caffeinated mobs. boars in the woods, mooshrooms in dark forests, ocelots in savannas, strays in the cold
+- fewer drowned in rivers, no creepers in lush caves, glow squid only in the ocean
+- bats come out at night
+- magma cubes and some wither skeletons at the bottom of the world
+- small slimes in dripstone caves, slimes dont take fall damage anymore
+- no more zombified piglins wandering the nether
+
+## 0.4.68
+- ruined portals are a bit rarer still, 64 chunks apart
+
+## 0.4.67
+- ruined portals are spaced further apart instead of being skipped at random, still half as many
+
+## 0.4.66
+- half as many ruined portals
+
+## 0.4.65
+- vanilla jungle temples stay off when yungs turns them off
+
+## 0.4.64
+- frozen rivers match the grove and snowy taiga greens
+
+## 0.4.63
+- jungle grass is less neon, grove and snowy taiga are greener so they fit the biomes around them
+
+## 0.4.62
+- river leaves are darker, closer to the biomes next to them
+
+## 0.4.61
+- a bit more moss on the menhirs, cobble and stone mix where they meet instead of a straight line
+
+## 0.4.60
+- fixed moss showing up all over the menhirs, nml was adding its own on top
+
+## 0.4.59
+- menhir moss sits at the base, about a quarter of the stone, w/ a clean line to the cobble and the stone
+
+## 0.4.58
+- meeting point altar is 29x29, the 16 menhirs on its edge are gone. easier to fit on flat ground
+- less moss on the menhirs
+
+## 0.4.57
+- moss on the menhirs stays low, the bottoms are always covered
+
+## 0.4.56
+- the meeting point altar and the 8 menhirs right around it are plain stone again
+
+## 0.4.55
+- cleaner lines between the moss, cobble and stone on menhirs
+
+## 0.4.54
+- menhirs and the meeting point fade from mossy cobble to cobble to stone
+
+## 0.4.53
+- the meeting point looks for flat ground now, so it doesnt hang off hills
+
+## 0.4.52
+- the meeting point shows up again, it was picky about flat ground and theres only one per world
+
+## 0.4.51
+- frozen peaks get snowy taiga in the middle instead of snowy tundra, you couldnt tell the tundra apart
+
+## 0.4.50
+- water mosaics in bayous and lush rivers float further out instead of hugging the bank
+
+## 0.4.49
+- the lower biomes stay in the middle of mountain ranges, between the ridges. the edges are all peaks again
+
+## 0.4.48
+- big mountain ranges get the lower biomes in the middle too, not just at the edges
+
+## 0.4.47
+- cliffs around swamps and bayous use the same rocks as the mountains nearby, no more plain stone
+
+## 0.4.46
+- low ground inside mountain ranges is its own biome now. snowy tundra and groves in frozen peaks, forest and taigas in jagged peaks, chaparral and cloud forest in stony peaks
+- no more thickets on the peaks, the biomes do that job
+- sea floors dont cave in over flooded caves anymore, so kelp stops breaking
+- beach grass stays on the sand, not on the cliffs
+
+## 0.4.45
+- meadow and jagged peaks greens are closer to the biomes around them, less of a hard edge
+
+## 0.4.44
+- stony peaks leaves are green again, between savanna and birch. old growth birch and cloud forest leaves are a tiny bit yellower
+
+## 0.4.43
+- stony peaks grass is mossier, leaves are more like the savanna
+
+## 0.4.42
+- stony peaks get grassy bits and little thickets like the jagged ones. acacia by badlands, deserts and savannas, birch by the rest
+
+## 0.4.41
+- caves cut through deepslate and cobbled deepslate
+
 ## 0.4.40
 - mangroves dont wander as far out of the bayou, some were getting cut off at chunk edges
 

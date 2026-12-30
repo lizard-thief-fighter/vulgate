@@ -117,7 +117,7 @@ public final class GolemTests {
         List<EntityType<?>> living = spawnTypes(level, pos);
         remove.run();
         remove = village(level, "village/plains/zombie/town_centers/plains_fountain_01", box);
-        List<EntityType<?>> abandoned = spawnTypes(level, pos), above = spawnTypes(level, pos.above(30));
+        List<EntityType<?>> abandoned = spawnTypes(level, pos), above = spawnTypes(level, pos.above(25));
         remove.run();
 
         helper.assertValueEqual(living, before, "spawns in a living village");

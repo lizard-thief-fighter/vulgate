@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "minecraft:lush_caves",
+  "entity_types": "minecraft:creeper"
+}

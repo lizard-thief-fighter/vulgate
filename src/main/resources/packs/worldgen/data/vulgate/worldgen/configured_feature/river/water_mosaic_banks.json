@@ -34,16 +34,75 @@
                   "blocks": "minecraft:air"
                 },
                 {
-                  "type": "minecraft:not",
-                  "predicate": {
-                    "type": "minecraft:matching_fluids",
-                    "fluids": "minecraft:water",
-                    "offset": [
-                      0,
-                      -4,
-                      0
-                    ]
-                  }
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:all_of",
+                      "predicates": [
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            2,
+                            -1,
+                            0
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            -2,
+                            -1,
+                            0
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            0,
+                            -1,
+                            2
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            0,
+                            -1,
+                            -2
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "lithostitched:random_chance",
+                      "chance": 0.2
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:matching_fluids",
+                        "fluids": "minecraft:water",
+                        "offset": [
+                          0,
+                          -4,
+                          0
+                        ]
+                      }
+                    },
+                    {
+                      "type": "lithostitched:random_chance",
+                      "chance": 0.25
+                    }
+                  ]
                 }
               ]
             }
@@ -73,16 +132,75 @@
                   "blocks": "minecraft:air"
                 },
                 {
-                  "type": "minecraft:not",
-                  "predicate": {
-                    "type": "minecraft:matching_fluids",
-                    "fluids": "minecraft:water",
-                    "offset": [
-                      0,
-                      -4,
-                      0
-                    ]
-                  }
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:all_of",
+                      "predicates": [
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            2,
+                            -1,
+                            0
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            -2,
+                            -1,
+                            0
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            0,
+                            -1,
+                            2
+                          ]
+                        },
+                        {
+                          "type": "minecraft:matching_fluids",
+                          "fluids": "minecraft:water",
+                          "offset": [
+                            0,
+                            -1,
+                            -2
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "lithostitched:random_chance",
+                      "chance": 0.2
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:not",
+                      "predicate": {
+                        "type": "minecraft:matching_fluids",
+                        "fluids": "minecraft:water",
+                        "offset": [
+                          0,
+                          -4,
+                          0
+                        ]
+                      }
+                    },
+                    {
+                      "type": "lithostitched:random_chance",
+                      "chance": 0.25
+                    }
+                  ]
                 }
               ]
             }

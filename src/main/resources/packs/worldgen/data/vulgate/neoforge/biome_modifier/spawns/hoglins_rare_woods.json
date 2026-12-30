@@ -1,0 +1,18 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:grove",
+    "minecraft:taiga",
+    "minecraft:snowy_taiga"
+  ],
+  "category": "creature",
+  "spawners": [
+    {
+      "type": "minecraft:hoglin",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "vulgate:cloud_forest"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:sheep",
+      "weight": 4,
+      "minCount": 2,
+      "maxCount": 3
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:dark_forest",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:old_growth_spruce_taiga"
+  ],
+  "spawners": [
+    {
+      "type": "nomansland:deer",
+      "weight": 5,
+      "minCount": 1,
+      "maxCount": 3
+    }
+  ]
+}

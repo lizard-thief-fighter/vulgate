@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_ocean",
+  "features": "vulgate:ocean/firm_sea_floor",
+  "step": "fluid_springs"
+}

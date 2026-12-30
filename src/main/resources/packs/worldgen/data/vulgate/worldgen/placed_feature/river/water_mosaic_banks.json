@@ -10,7 +10,7 @@
     },
     {
       "type": "minecraft:surface_water_depth_filter",
-      "max_water_depth": 4
+      "max_water_depth": 7
     },
     {
       "type": "minecraft:heightmap",

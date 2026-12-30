@@ -1,0 +1,15 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:jungle",
+    "vulgate:cloud_forest"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:frog",
+      "weight": 10,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

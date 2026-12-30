@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "vulgate:cloud_forest",
+    "minecraft:old_growth_birch_forest"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:ocelot",
+      "weight": 3,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

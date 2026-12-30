@@ -1,0 +1,12 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "#vulgate:spawns/warped_forests",
+  "spawners": [
+    {
+      "type": "minecraft:enderman",
+      "weight": 1,
+      "minCount": 4,
+      "maxCount": 6
+    }
+  ]
+}

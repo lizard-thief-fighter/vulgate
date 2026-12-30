@@ -1,0 +1,16 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:wooded_badlands"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:pig",
+      "weight": 3,
+      "minCount": 2,
+      "maxCount": 3
+    }
+  ]
+}

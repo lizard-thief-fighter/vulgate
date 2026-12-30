@@ -35,6 +35,18 @@
               -1,
               0
             ]
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:magma_block",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
           }
         ]
       }

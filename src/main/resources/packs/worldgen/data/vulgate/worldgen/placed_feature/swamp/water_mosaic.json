@@ -1,5 +1,5 @@
 {
-  "feature": "nomansland:patch_water_mosaic",
+  "feature": "vulgate:swamp/water_mosaic",
   "placement": [
     {
       "type": "minecraft:count",

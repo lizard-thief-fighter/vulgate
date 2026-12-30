@@ -56,6 +56,9 @@
       "minecraft:spring_lava"
     ],
     [
+      "vulgate:trees/stony_dry",
+      "vulgate:trees/stony_wet",
+      "vulgate:cover/peak_grass",
       "minecraft:glow_lichen",
       "vulgate:flower/stony_peaks_mix"
     ],

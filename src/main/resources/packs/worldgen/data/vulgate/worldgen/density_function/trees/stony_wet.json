@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "vulgate:climate/temperature",
+  "min_inclusive": 0.1656,
+  "max_exclusive": 100.0,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": "vulgate:climate/vegetation",
+    "min_inclusive": -0.035,
+    "max_exclusive": 100.0,
+    "when_in_range": 2.0,
+    "when_out_of_range": -1.0
+  },
+  "when_out_of_range": {
+    "type": "minecraft:range_choice",
+    "input": "vulgate:climate/vegetation",
+    "min_inclusive": -0.176,
+    "max_exclusive": 100.0,
+    "when_in_range": 2.0,
+    "when_out_of_range": -1.0
+  }
+}

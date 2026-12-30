@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "minecraft:jungle",
+    "vulgate:cloud_forest",
+    "minecraft:lush_caves"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:bogged",
+      "weight": 20,
+      "minCount": 2,
+      "maxCount": 3
+    }
+  ]
+}
