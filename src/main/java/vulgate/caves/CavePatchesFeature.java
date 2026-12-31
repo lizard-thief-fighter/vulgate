@@ -101,7 +101,7 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
         if (pos.getY() < config.minY || level.isOutsideBuildHeight(pos) || !read(level, chunk, pos).is(config.replaceable)) return false;
         double value = noise.at(pos);
         if (value < config.rimAbove || !config.inBiome(level, chunk, columns, pos)) return false;
-        Skin skin = value < config.coreAbove ? config.rim : config.core;
+        Skin skin = value < config.coreAbove ? config.rim : config.center.isPresent() && value >= config.centerAbove ? config.center.get() : config.core;
         level.setBlock(pos, skin.at(level, pos), Block.UPDATE_CLIENTS);
         return true;
     }
@@ -182,13 +182,16 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
     }
 
     public record Config(HolderSet<Biome> biomes, boolean belowBiome, HolderSet<Block> replaceable,
-                         ResourceKey<NormalNoise.NoiseParameters> patches, Skin core, double coreAbove, Skin rim, double rimAbove,
+                         ResourceKey<NormalNoise.NoiseParameters> patches, Optional<Skin> center, double centerAbove,
+                         Skin core, double coreAbove, Skin rim, double rimAbove,
                          Optional<Icicles> icicles, int cover, int minY) implements FeatureConfiguration {
         private static final Codec<Config> CODEC = RecordCodecBuilder.create(instance -> instance.group(
                 RegistryCodecs.homogeneousList(Registries.BIOME).fieldOf("biomes").forGetter(Config::biomes),
                 Codec.BOOL.optionalFieldOf("below_biome", false).forGetter(Config::belowBiome),
                 RegistryCodecs.homogeneousList(Registries.BLOCK).fieldOf("replaceable").forGetter(Config::replaceable),
                 ResourceKey.codec(Registries.NOISE).fieldOf("patches").forGetter(Config::patches),
+                Skin.CODEC.optionalFieldOf("center").forGetter(Config::center),
+                Codec.DOUBLE.optionalFieldOf("center_above", 0.0).forGetter(Config::centerAbove),
                 Skin.CODEC.fieldOf("core").forGetter(Config::core),
                 Codec.DOUBLE.fieldOf("core_above").forGetter(Config::coreAbove),
                 Skin.CODEC.fieldOf("rim").forGetter(Config::rim),

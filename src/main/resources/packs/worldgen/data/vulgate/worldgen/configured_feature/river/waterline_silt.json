@@ -1,0 +1,18 @@
+{
+  "type": "vulgate:waterline",
+  "config": {
+    "biomes": "vulgate:arid_river",
+    "replaceable": "#vulgate:river_bank_replaceable",
+    "soil": {
+      "Name": "nomansland:silt"
+    },
+    "patch": {
+      "Name": "nomansland:coarse_silt"
+    },
+    "patches": "vulgate:beach/cobble",
+    "gaps": "vulgate:shore/shadow",
+    "gaps_below": -0.25,
+    "min_width": 1.0,
+    "max_width": 4.0
+  }
+}

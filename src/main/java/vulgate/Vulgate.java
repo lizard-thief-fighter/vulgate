@@ -31,6 +31,7 @@ import vulgate.golem.ZombieReplacement;
 import vulgate.mobs.MobSpawns;
 import vulgate.ores.NetherOres;
 import vulgate.ores.RockOres;
+import vulgate.river.WaterlineFeature;
 import vulgate.scenery.SceneryFeature;
 import vulgate.surface.LevelCondition;
 import vulgate.warpedforest.WarpedForestFeature;
@@ -60,14 +61,14 @@ public final class Vulgate {
     private static final ModConfigSpec SPEC = BUILDER.build();
 
     public Vulgate(IEventBus bus, ModContainer container) {
-        TunedConfigs.writeMissing();
-        TunedConfigs.disableBiomes();
+        NmlBiomes.disable();
         container.registerConfig(ModConfig.Type.STARTUP, SPEC, "vulgate.toml");
         container.registerConfig(ModConfig.Type.COMMON, SpawnConfig.SPEC, "vulgate-spawns.toml");
         TRUNK_PLACERS.register(bus);
         LevelCondition.init(bus);
         CavePatchesFeature.init(bus);
         SeaFloorFeature.init(bus);
+        WaterlineFeature.init(bus);
         WarpedForestFeature.init(bus);
         SceneryFeature.init(bus);
         NetherOres.init(bus);
@@ -77,7 +78,7 @@ public final class Vulgate {
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, ZombieReplacement::onFinalizeSpawn);
         if (structures()) NeoForge.EVENT_BUS.addListener(AbandonedVillages::potentialSpawns);
         bus.addListener(EventPriority.LOWEST, this::addPacks);
-        NeoForge.EVENT_BUS.addListener(TunedConfigs::onLogin);
+        NeoForge.EVENT_BUS.addListener(NmlBiomes::onLogin);
     }
 
     public static boolean structures() {

@@ -48,13 +48,13 @@
       "minecraft:spring_lava"
     ],
     [
-      "vulgate:rock/mossy_shore",
       "vulgate:log/driftwood",
       "minecraft:glow_lichen",
       "vulgate:trees/stony_shore/birch",
       "vulgate:trees/stony_shore/bamboo",
       "minecraft:flower_default",
-      "minecraft:patch_grass_badlands",
+      "vulgate:cover/stony_shore_grass",
+      "vulgate:cover/stony_shore_sprouts",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",

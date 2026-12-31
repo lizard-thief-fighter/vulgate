@@ -25,7 +25,9 @@
       "minecraft:lake_lava_underground",
       "minecraft:lake_lava_surface"
     ],
-    [],
+    [
+      "vulgate:river/waterline_cobble"
+    ],
     [
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
@@ -62,7 +64,8 @@
       "minecraft:patch_pumpkin",
       "vulgate:cover/river_tall_grass",
       "minecraft:seagrass_river",
-      "vulgate:river/duckweed_banks"
+      "vulgate:river/duckweed_banks",
+      "vulgate:river/pebbles"
     ],
     [
       "minecraft:freeze_top_layer"

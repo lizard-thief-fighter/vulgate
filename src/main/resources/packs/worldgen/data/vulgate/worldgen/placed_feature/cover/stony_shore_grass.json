@@ -1,0 +1,25 @@
+{
+  "feature": "minecraft:patch_grass",
+  "placement": [
+    {
+      "type": "nomansland:density_function_based_count",
+      "noise_function": "vulgate:climate/temperature",
+      "noise_scale": 1.0,
+      "noise_minimum": -0.0151,
+      "noise_maximum": -0.015,
+      "count_minimum": 0,
+      "count_maximum": 1,
+      "clamped": true
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

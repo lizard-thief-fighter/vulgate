@@ -20,12 +20,12 @@
               "value": 1.0
             },
             {
-              "location": 0.1456,
+              "location": 0.16,
               "derivative": 0,
               "value": 1.0
             },
             {
-              "location": 0.1856,
+              "location": 0.2,
               "derivative": 0,
               "value": 0.0
             }
@@ -38,12 +38,12 @@
           "coordinate": "minecraft:overworld/noise_router/vegetation",
           "points": [
             {
-              "location": -0.196,
+              "location": -0.14,
               "derivative": 0,
               "value": 1.0
             },
             {
-              "location": -0.156,
+              "location": -0.1,
               "derivative": 0,
               "value": 0.0
             }

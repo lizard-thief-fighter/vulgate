@@ -1,5 +1,71 @@
 # changelog
 
+## 0.5.15
+- cleaned up the worldgen files, nothing looks different
+
+## 0.5.14
+- shore cliffs have proper wavy bands now, the bottom layer dips under the water most of the time. cold ones are tuff, shale, andesite, white ones andesite, diorite, calcite
+
+## 0.5.13
+- no boulders on shores and beaches
+
+## 0.5.12
+- tuff only on cold stony shores, white ones go andesite, diorite, calcite
+
+## 0.5.11
+- swamp and bayou cliffs are shale, no more deepslate cliffs there or in old growth birch
+
+## 0.5.10
+- cold stony shores are bare rock on top now, no podzol, grass or trees
+- more tuff along the bottom of them
+- blue ice in the middle of the ice patches in cold caves
+- no more glow lichen in lush caves
+
+## 0.5.9
+- no more cobblestone on cold stony shores, just tuff, shale and andesite
+- podzol and a few pines on top of them instead of grass and birches
+- podzol paths around the coarse dirt in tundras, flowers can grow on them
+
+## 0.5.8
+- beaches are a lot bigger where the coast is low and flat, some coasts still drop right into the sea
+- same for snowy beaches
+
+## 0.5.7
+- beaches only generate on low ground, stony shores take over the cliffs
+- no more sand on beach cliffs, it stays down by the water
+- river banks are only a few blocks wide, less on small rivers
+- no crag rocks on beaches or next to water
+- half as many boulders in tundras and chaparral
+
+## 0.5.6
+- river cobblestone sits along the water, arid rivers have coarse silt there instead of gravel
+- beach cliffs and dark stony shores are only dark in some spots and lower down, like the white ones
+
+## 0.5.5
+- rivers have real banks: gravel and cobblestone, or silt and gravel for arid rivers, with pebbles
+
+## 0.5.4
+- some old growth spruce islands have dark stony shores
+- ocean biome that ends up on land looks like a coast, no more grass and dirt all over the cliffs
+- less moss on beach cliffs
+- white stony shores are only dark in some spots, with more diorite in between
+
+## 0.5.3
+- biome borders make more sense: no more swamps against snowy groves, no jungle rivers through cold swamps, and rivers dont flip from desert to jungle
+- evened out the biomes: forest, jungle, desert, taiga and snowy taiga are about as common as each other, same for plains, meadow, chaparral, tundra and snowy tundra
+- more badlands and bayous, jagged peaks are about as common as stony peaks now
+- islands are simpler, one theme each depending on how warm it is. there are jungle ones now, and the hottest are lush on the shore and desert in the middle
+- warm oceans stick to the shallows in hot climates, milder coasts get normal ocean. its floor goes from gravel in the cold to sand in the warm, in patches
+- less frozen ocean, some snowy coasts have open water now
+- no more snow on snowy beaches, theyre gravel with patches of cobblestone and some dead coral
+- shore cliffs are dark by the water and get lighter going up. stony shores have gravel at the bottom, beach cliffs go from tuff to siltstone to shale
+- islands follow the climate around them, so no more warm ocean right next to frozen ocean
+- more mushroom islands, most worlds have one within 16k of spawn. every other biome shows up in that range too
+- needs a new world, old ones get ugly chunk borders
+
+## 0.5.2
+- leaves the tectonic config alone, no more default one or warnings about it
+
 ## 0.5.1
 - no more heaven portals from infernal expansion
 

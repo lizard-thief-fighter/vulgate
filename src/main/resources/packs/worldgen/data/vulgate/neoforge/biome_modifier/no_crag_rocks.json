@@ -11,7 +11,14 @@
     "vulgate:snowy_tundra",
     "minecraft:snowy_taiga",
     "minecraft:grove",
-    "vulgate:cloud_forest"
+    "vulgate:cloud_forest",
+    "minecraft:beach",
+    "minecraft:snowy_beach",
+    "minecraft:stony_shore",
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "vulgate:arid_river",
+    "vulgate:lush_river"
   ],
   "features": "nomansland:crag_rock",
   "steps": "raw_generation"

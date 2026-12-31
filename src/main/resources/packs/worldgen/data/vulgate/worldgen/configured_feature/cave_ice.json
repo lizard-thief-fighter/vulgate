@@ -4,6 +4,12 @@
     "biomes": "#vulgate:icy_caves",
     "replaceable": "#vulgate:cave_ice_replaceable",
     "patches": "vulgate:cave/ice",
+    "center": {
+      "block": {
+        "Name": "minecraft:blue_ice"
+      }
+    },
+    "center_above": 0.45,
     "core": {
       "block": {
         "Name": "minecraft:packed_ice"

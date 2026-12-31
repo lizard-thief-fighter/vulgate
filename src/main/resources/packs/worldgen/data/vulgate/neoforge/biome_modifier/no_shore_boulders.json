@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": [
+    "minecraft:stony_shore",
+    "minecraft:beach",
+    "minecraft:snowy_beach"
+  ],
+  "features": [
+    "nomansland:tuff_boulder",
+    "nomansland:stone_boulder"
+  ]
+}

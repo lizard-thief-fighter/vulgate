@@ -8,12 +8,12 @@
         "coordinate": "minecraft:overworld/noise_router/temperature",
         "points": [
           {
-            "location": -0.5,
+            "location": -0.3821,
             "derivative": 0,
             "value": 0.0
           },
           {
-            "location": -0.474,
+            "location": -0.3561,
             "derivative": 0,
             "value": {
               "coordinate": "minecraft:overworld/noise_router/vegetation",
@@ -112,7 +112,7 @@
             }
           },
           {
-            "location": 0.166,
+            "location": 0.296,
             "derivative": 0,
             "value": {
               "coordinate": "minecraft:overworld/noise_router/vegetation",
@@ -145,7 +145,7 @@
             }
           },
           {
-            "location": 0.19,
+            "location": 0.32,
             "derivative": 0,
             "value": {
               "coordinate": "minecraft:overworld/noise_router/vegetation",

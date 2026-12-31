@@ -1,7 +1,8 @@
 {
   "values": [
     "minecraft:dirt_path",
-    "nomansland:dirt_path"
+    "nomansland:dirt_path",
+    "nomansland:podzol_path"
   ],
   "remove": [
     "minecraft:mycelium"

@@ -1,0 +1,20 @@
+[biomes]
+biomes = false
+genericCavesBiomes = false
+mapleBiomes = false
+oldGrowthForest = false
+autumnal = false
+borealForest = false
+darkTaiga = false
+darkSwamp = false
+frozenWoods = false
+bayou = false
+bog = false
+prairie = false
+lavenderField = false
+blackwaterRiver = false
+lushRiver = false
+desertRiver = false
+frozenShore = false
+mudBeach = false
+tropicalBeach = false
