@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:add_processor_list_processors",
+  "processor_lists": [
+    "minecraft:trail_ruins_houses_archaeology",
+    "minecraft:trail_ruins_roads_archaeology",
+    "minecraft:trail_ruins_tower_top_archaeology"
+  ],
+  "processors": [
+    {
+      "processor_type": "lithostitched:block_swap",
+      "blocks": {
+        "minecraft:smithing_table": "minecraft:gravel",
+        "minecraft:blast_furnace": "minecraft:gravel",
+        "minecraft:damaged_anvil": "minecraft:gravel",
+        "minecraft:cartography_table": "minecraft:gravel"
+      }
+    }
+  ]
+}

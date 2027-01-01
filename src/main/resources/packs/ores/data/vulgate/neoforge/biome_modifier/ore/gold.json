@@ -1,8 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#vulgate:has_ore/gold",
-  "features": [
-    "vulgate:ore/gold_nether"
-  ],
-  "step": "underground_ores"
-}

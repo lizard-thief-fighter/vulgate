@@ -7,6 +7,6 @@ public final class FortressFeature {
 
     public static void init() {
         NeoForge.EVENT_BUS.addListener(FortressFronts::onPotentialSpawns);
-        NeoForge.EVENT_BUS.addListener(AshPhantomSpawner::onLevelTick);
+        NeoForge.EVENT_BUS.addListener(AshPhantomSpawner::onCustomSpawners);
     }
 }

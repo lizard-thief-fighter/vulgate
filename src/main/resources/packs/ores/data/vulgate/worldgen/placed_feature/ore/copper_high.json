@@ -7,12 +7,12 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 22,
-            "weight": 65
+            "data": 4,
+            "weight": 50
           },
           {
-            "data": 23,
-            "weight": 35
+            "data": 5,
+            "weight": 50
           }
         ]
       }
@@ -37,22 +37,6 @@
       "type": "minecraft:surface_relative_threshold_filter",
       "heightmap": "OCEAN_FLOOR_WG",
       "max_inclusive": -10
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:any_of",
-        "predicates": [
-          {
-            "type": "lithostitched:matching_biomes",
-            "biomes": "#vulgate:has_ore/copper"
-          },
-          {
-            "type": "lithostitched:random_chance",
-            "chance": 0.3333
-          }
-        ]
-      }
     },
     {
       "type": "minecraft:biome"

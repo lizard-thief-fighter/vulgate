@@ -3,19 +3,7 @@
   "placement": [
     {
       "type": "minecraft:count",
-      "count": {
-        "type": "minecraft:weighted_list",
-        "distribution": [
-          {
-            "data": 12,
-            "weight": 50
-          },
-          {
-            "data": 13,
-            "weight": 50
-          }
-        ]
-      }
+      "count": 3
     },
     {
       "type": "minecraft:in_square"
@@ -31,22 +19,6 @@
           "absolute": 20
         },
         "plateau": 0
-      }
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:any_of",
-        "predicates": [
-          {
-            "type": "lithostitched:matching_biomes",
-            "biomes": "#vulgate:has_ore/redstone"
-          },
-          {
-            "type": "lithostitched:random_chance",
-            "chance": 0.3333
-          }
-        ]
       }
     },
     {

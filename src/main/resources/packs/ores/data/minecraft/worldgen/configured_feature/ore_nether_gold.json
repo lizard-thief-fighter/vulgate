@@ -9,8 +9,35 @@
           "Name": "minecraft:nether_gold_ore"
         },
         "target": {
-          "block": "minecraft:netherrack",
-          "predicate_type": "minecraft:block_match"
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:netherrack"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:soul_sand_gold_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:soul_sand"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:soul_soil_gold_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:soul_soil"
+        }
+      },
+      {
+        "state": {
+          "Name": "vulgate:dullstone_gold_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "vulgate:dullstone"
         }
       }
     ]

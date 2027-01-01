@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "infernalexp"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_spikes/common",
+  "features": [
+    "vulgate:spike/common"
+  ],
+  "step": "underground_ores"
+}

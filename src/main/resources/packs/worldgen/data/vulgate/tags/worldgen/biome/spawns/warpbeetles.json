@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "abyssaline:twisting_thicket",
+      "required": false
+    },
+    {
+      "id": "abyssaline:nether_jungle",
+      "required": false
+    },
+    {
+      "id": "abyssaline:distorted_wastes",
+      "required": false
+    }
+  ]
+}

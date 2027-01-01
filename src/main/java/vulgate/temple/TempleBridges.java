@@ -1,71 +1,72 @@
 package vulgate.temple;
 
-import java.util.HashSet;
-import java.util.Set;
+import com.mojang.serialization.MapCodec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.core.HolderGetter;
-import net.minecraft.nbt.CompoundTag;
-import net.minecraft.nbt.ListTag;
-import net.minecraft.nbt.Tag;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.ServerLevelAccessor;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CampfireBlock;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessor;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorType;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate.StructureBlockInfo;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import vulgate.Vulgate;
 
-public final class TempleBridges {
-    private TempleBridges() {}
+import java.util.List;
+import java.util.Set;
+import java.util.function.Supplier;
+import java.util.stream.Collectors;
 
-    public static StructureTemplate rebuild(ResourceLocation id, StructureTemplate template, HolderGetter<Block> blocks) {
-        if (!id.getNamespace().equals("betterjungletemples")) return template;
-        CompoundTag tag = template.save(new CompoundTag());
-        if (!tag.contains("palette", Tag.TAG_LIST) || !swap(tag)) return template;
-        StructureTemplate out = new StructureTemplate();
-        out.load(blocks, tag);
-        return out;
+public final class TempleBridges extends StructureProcessor {
+    private static final MapCodec<TempleBridges> CODEC = RecordCodecBuilder.mapCodec(i -> i.group(
+            BlockState.CODEC.fieldOf("along_x").forGetter(p -> p.alongX),
+            BlockState.CODEC.fieldOf("along_z").forGetter(p -> p.alongZ)
+    ).apply(i, TempleBridges::new));
+    private static final DeferredRegister<StructureProcessorType<?>> TYPES =
+            DeferredRegister.create(Registries.STRUCTURE_PROCESSOR, Vulgate.MOD_ID);
+    private static final Supplier<StructureProcessorType<TempleBridges>> TYPE = TYPES.register("temple_bridges", () -> () -> CODEC);
+
+    private final BlockState alongX;
+    private final BlockState alongZ;
+
+    private TempleBridges(BlockState alongX, BlockState alongZ) {
+        this.alongX = alongX;
+        this.alongZ = alongZ;
     }
 
-    private static boolean swap(CompoundTag tag) {
-        ListTag palette = tag.getList("palette", Tag.TAG_COMPOUND);
-        ListTag placed = tag.getList("blocks", Tag.TAG_COMPOUND);
-        Set<BlockPos> campfires = new HashSet<>();
-        for (int i = 0; i < placed.size(); i++) {
-            CompoundTag block = placed.getCompound(i);
-            if (unlitCampfire(palette.getCompound(block.getInt("state")))) campfires.add(pos(block));
-        }
-        int[] platforms = new int[palette.size()];
-        boolean changed = false;
-        for (int i = 0; i < placed.size(); i++) {
-            CompoundTag block = placed.getCompound(i);
-            BlockPos pos = pos(block);
-            if (!campfires.contains(pos) || Direction.Plane.HORIZONTAL.stream().noneMatch(d -> campfires.contains(pos.relative(d)))) continue;
-            int state = block.getInt("state");
-            if (platforms[state] == 0) {
-                platforms[state] = palette.size();
-                palette.add(platform(palette.getCompound(state).getCompound("Properties").getString("facing")));
-            }
-            block.putInt("state", platforms[state]);
-            block.remove("nbt");
-            changed = true;
-        }
-        return changed;
+    public static void init(IEventBus bus) {
+        TYPES.register(bus);
     }
 
-    private static boolean unlitCampfire(CompoundTag state) {
-        return state.getString("Name").equals("minecraft:campfire") && state.getCompound("Properties").getString("lit").equals("false");
+    @Override
+    public List<StructureBlockInfo> finalizeProcessing(ServerLevelAccessor level, BlockPos offset, BlockPos pos, List<StructureBlockInfo> original,
+                                                       List<StructureBlockInfo> placed, StructurePlaceSettings settings) {
+        Set<BlockPos> campfires = placed.stream().filter(b -> isUnlitCampfire(b.state())).map(StructureBlockInfo::pos).collect(Collectors.toSet());
+        if (campfires.size() < 2) return placed;
+        return placed.stream().map(b -> campfires.contains(b.pos()) && hasNeighbour(campfires, b.pos()) ? platform(b) : b)
+                .collect(Collectors.toList());
     }
 
-    private static CompoundTag platform(String facing) {
-        CompoundTag properties = new CompoundTag();
-        properties.putString("axis", facing.equals("east") || facing.equals("west") ? "x" : "z");
-        properties.putString("up", "false");
-        CompoundTag state = new CompoundTag();
-        state.putString("Name", "nomansland:wooden_platform");
-        state.put("Properties", properties);
-        return state;
+    private static boolean isUnlitCampfire(BlockState state) {
+        return state.is(Blocks.CAMPFIRE) && !state.getValue(CampfireBlock.LIT);
     }
 
-    private static BlockPos pos(CompoundTag block) {
-        ListTag pos = block.getList("pos", Tag.TAG_INT);
-        return new BlockPos(pos.getInt(0), pos.getInt(1), pos.getInt(2));
+    private static boolean hasNeighbour(Set<BlockPos> campfires, BlockPos pos) {
+        return Direction.Plane.HORIZONTAL.stream().anyMatch(d -> campfires.contains(pos.relative(d)));
+    }
+
+    private StructureBlockInfo platform(StructureBlockInfo campfire) {
+        boolean x = campfire.state().getValue(CampfireBlock.FACING).getAxis() == Direction.Axis.X;
+        return new StructureBlockInfo(campfire.pos(), x ? alongX : alongZ, null);
+    }
+
+    @Override
+    protected StructureProcessorType<?> getType() {
+        return TYPE.get();
     }
 }

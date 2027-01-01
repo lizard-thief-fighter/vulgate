@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:has_ore/zinc_nether_many",
+  "features": [
+    "vulgate:ore/zinc_nether_low_many",
+    "vulgate:ore/zinc_nether_high_many"
+  ],
+  "step": "underground_ores"
+}

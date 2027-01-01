@@ -1,0 +1,16 @@
+{
+  "type": "lithostitched:set_pool_element_processors",
+  "template_pools": "minecraft:bastion/blocks/gold",
+  "locations": "minecraft:bastion/blocks/gold",
+  "processor_list": {
+    "processors": [
+      {
+        "processor_type": "lithostitched:block_swap",
+        "blocks": {
+          "minecraft:gold_block": "minecraft:raw_gold_block"
+        }
+      }
+    ]
+  },
+  "append": true
+}

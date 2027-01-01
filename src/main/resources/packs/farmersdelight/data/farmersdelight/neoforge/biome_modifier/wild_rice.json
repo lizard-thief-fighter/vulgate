@@ -1,6 +1,15 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#vulgate:crop/rice",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#vulgate:crop/rice",
+      {
+        "type": "neoforge:not",
+        "value": "#vulgate:bare_peaks"
+      }
+    ]
+  },
   "features": "farmersdelight:patch_wild_rice",
   "step": "vegetal_decoration"
 }

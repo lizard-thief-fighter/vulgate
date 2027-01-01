@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "blueprint"
+    }
+  ],
+  "structures": "#minecraft:village",
+  "priority": -100,
+  "repaletter": {
+    "type": "blueprint:simple",
+    "replaces_block": "minecraft:chest",
+    "replaces_with": "minecraft:air"
+  }
+}

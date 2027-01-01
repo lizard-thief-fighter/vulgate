@@ -4858,7 +4858,7 @@
                               "if_true": {
                                 "type": "minecraft:noise_threshold",
                                 "noise": "vulgate:chaparral/bare",
-                                "min_threshold": -0.015,
+                                "min_threshold": 0.045,
                                 "max_threshold": 1e+308
                               },
                               "then_run": {
@@ -4885,7 +4885,7 @@
                                         "if_true": {
                                           "type": "minecraft:noise_threshold",
                                           "noise": "vulgate:chaparral/bare",
-                                          "min_threshold": 0.02,
+                                          "min_threshold": 0.08,
                                           "max_threshold": 1e+308
                                         },
                                         "then_run": {
@@ -4909,7 +4909,7 @@
                                         "if_true": {
                                           "type": "minecraft:noise_threshold",
                                           "noise": "vulgate:chaparral/bare",
-                                          "min_threshold": 0.14,
+                                          "min_threshold": 0.2,
                                           "max_threshold": 1e+308
                                         },
                                         "then_run": {
@@ -4933,7 +4933,7 @@
                                         "if_true": {
                                           "type": "minecraft:noise_threshold",
                                           "noise": "vulgate:chaparral/bare",
-                                          "min_threshold": 0.26,
+                                          "min_threshold": 0.32,
                                           "max_threshold": 1e+308
                                         },
                                         "then_run": {
@@ -4957,7 +4957,7 @@
                                         "if_true": {
                                           "type": "minecraft:noise_threshold",
                                           "noise": "vulgate:chaparral/bare",
-                                          "min_threshold": 0.38,
+                                          "min_threshold": 0.44,
                                           "max_threshold": 1e+308
                                         },
                                         "then_run": {
@@ -4981,7 +4981,7 @@
                                         "if_true": {
                                           "type": "minecraft:noise_threshold",
                                           "noise": "vulgate:chaparral/bare",
-                                          "min_threshold": 0.5,
+                                          "min_threshold": 0.56,
                                           "max_threshold": 1e+308
                                         },
                                         "then_run": {
@@ -5016,7 +5016,7 @@
                                               "if_true": {
                                                 "type": "minecraft:noise_threshold",
                                                 "noise": "vulgate:chaparral/bare",
-                                                "min_threshold": -0.015,
+                                                "min_threshold": 0.045,
                                                 "max_threshold": 1e+308
                                               },
                                               "then_run": {
@@ -5040,7 +5040,7 @@
                                               "if_true": {
                                                 "type": "minecraft:noise_threshold",
                                                 "noise": "vulgate:chaparral/bare",
-                                                "min_threshold": 0.105,
+                                                "min_threshold": 0.165,
                                                 "max_threshold": 1e+308
                                               },
                                               "then_run": {
@@ -5064,7 +5064,7 @@
                                               "if_true": {
                                                 "type": "minecraft:noise_threshold",
                                                 "noise": "vulgate:chaparral/bare",
-                                                "min_threshold": 0.225,
+                                                "min_threshold": 0.285,
                                                 "max_threshold": 1e+308
                                               },
                                               "then_run": {
@@ -5088,7 +5088,7 @@
                                               "if_true": {
                                                 "type": "minecraft:noise_threshold",
                                                 "noise": "vulgate:chaparral/bare",
-                                                "min_threshold": 0.345,
+                                                "min_threshold": 0.405,
                                                 "max_threshold": 1e+308
                                               },
                                               "then_run": {
@@ -5112,7 +5112,7 @@
                                               "if_true": {
                                                 "type": "minecraft:noise_threshold",
                                                 "noise": "vulgate:chaparral/bare",
-                                                "min_threshold": 0.465,
+                                                "min_threshold": 0.525,
                                                 "max_threshold": 1e+308
                                               },
                                               "then_run": {

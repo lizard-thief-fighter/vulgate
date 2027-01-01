@@ -1,0 +1,104 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oreganized_plumbum"
+    }
+  ],
+  "biomes": "#vulgate:has_ore/lead",
+  "sample_biome_at_surface": false,
+  "probability": 0.21,
+  "generation_order": 10,
+  "spacing": 32,
+  "separation": 16,
+  "radius": 3,
+  "min_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 28
+    }
+  },
+  "max_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 37
+    }
+  },
+  "vein_radius": {
+    "type": "constant",
+    "value": 70.0
+  },
+  "inverted": false,
+  "target_condition": {
+    "type": "matching_blocks",
+    "blocks": [
+      "minecraft:stone",
+      "minecraft:deepslate",
+      "minecraft:granite",
+      "minecraft:diorite",
+      "minecraft:andesite",
+      "minecraft:tuff",
+      "minecraft:calcite",
+      "minecraft:dripstone_block",
+      "minecraft:smooth_sandstone",
+      "minecraft:smooth_red_sandstone"
+    ]
+  },
+  "filler": {
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "oreganized:lead_ore"
+          },
+          "weight": 30
+        },
+        {
+          "data": {
+            "Name": "minecraft:stone"
+          },
+          "weight": 70
+        }
+      ]
+    },
+    "probability": 1.0,
+    "incoherence": 4.0,
+    "replacements": {
+      "oreganized:lead_ore": {
+        "minecraft:stone": "oreganized:lead_ore",
+        "minecraft:deepslate": "oreganized:deepslate_lead_ore",
+        "minecraft:granite": "vulgate:granite_lead_ore",
+        "minecraft:diorite": "vulgate:diorite_lead_ore",
+        "minecraft:andesite": "vulgate:andesite_lead_ore",
+        "minecraft:tuff": "vulgate:tuff_lead_ore",
+        "minecraft:calcite": "vulgate:calcite_lead_ore",
+        "minecraft:dripstone_block": "vulgate:dripstone_lead_ore",
+        "minecraft:smooth_sandstone": "vulgate:smooth_sandstone_lead_ore",
+        "minecraft:smooth_red_sandstone": "vulgate:smooth_red_sandstone_lead_ore"
+      },
+      "minecraft:stone": {
+        "minecraft:stone": "minecraft:stone",
+        "minecraft:deepslate": "minecraft:deepslate",
+        "minecraft:granite": "minecraft:granite",
+        "minecraft:diorite": "minecraft:diorite",
+        "minecraft:andesite": "minecraft:andesite",
+        "minecraft:tuff": "minecraft:tuff",
+        "minecraft:calcite": "minecraft:calcite",
+        "minecraft:dripstone_block": "minecraft:dripstone_block",
+        "minecraft:smooth_sandstone": "minecraft:smooth_sandstone",
+        "minecraft:smooth_red_sandstone": "minecraft:smooth_red_sandstone"
+      }
+    }
+  },
+  "core": {
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "oreganized:raw_lead_block"
+      }
+    },
+    "probability": 0.12,
+    "incoherence": 0.2
+  }
+}

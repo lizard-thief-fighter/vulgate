@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "blueprint"
+    }
+  ],
+  "structures": "minecraft:pillager_outpost",
+  "repaletter": {
+    "type": "blueprint:simple",
+    "replaces_block": "minecraft:cartography_table",
+    "replaces_with": "minecraft:dark_oak_planks"
+  }
+}

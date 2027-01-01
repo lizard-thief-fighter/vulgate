@@ -1,6 +1,10 @@
 {
   "replace": false,
   "values": [
-    "#vulgate:end_stone_forest"
+    "#vulgate:end_stone_forest",
+    {
+      "id": "abyssaline:nether_jungle",
+      "required": false
+    }
   ]
 }

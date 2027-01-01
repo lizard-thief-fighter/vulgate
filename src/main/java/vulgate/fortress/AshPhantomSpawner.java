@@ -10,14 +10,13 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.Difficulty;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.ClipContext;
-import net.minecraft.world.level.GameRules;
+import net.minecraft.world.level.CustomSpawner;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.level.levelgen.structure.BuiltinStructures;
 import net.minecraft.world.level.levelgen.structure.Structure;
@@ -27,28 +26,36 @@ import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.event.EventHooks;
-import net.neoforged.neoforge.event.tick.LevelTickEvent;
+import net.neoforged.neoforge.event.level.ModifyCustomSpawnersEvent;
 
-public final class AshPhantomSpawner {
+public final class AshPhantomSpawner implements CustomSpawner {
     private AshPhantomSpawner() {}
 
     public static final int CAP = 4;
     private static final int RANGE = 64;
     private static final int INTERVAL = 100;
     private static final int COOLDOWN = 1200;
-    private static final Map<UUID, Long> LAST_SPAWN = new HashMap<>();
+    private final Map<UUID, Long> lastSpawn = new HashMap<>();
 
-    static void onLevelTick(LevelTickEvent.Post event) {
-        if (!(event.getLevel() instanceof ServerLevel level) || level.getGameTime() % INTERVAL != 0 || WarpstoneMobs.ashPhantom().isEmpty()) return;
-        if (level.getDifficulty() == Difficulty.PEACEFUL || !level.getGameRules().getBoolean(GameRules.RULE_DOMOBSPAWNING)) return;
+    static void onCustomSpawners(ModifyCustomSpawnersEvent event) {
+        event.addCustomSpawner(new AshPhantomSpawner());
+    }
+
+    @Override
+    public int tick(ServerLevel level, boolean enemies, boolean friendlies) {
+        if (!enemies || level.getGameTime() % INTERVAL != 0 || WarpstoneMobs.ashPhantom().isEmpty()) return 0;
         long now = level.getGameTime();
+        int total = 0;
         for (ServerPlayer player : level.players()) {
             if (player.isSpectator() || player.isCreative()) continue;
-            Long last = LAST_SPAWN.get(player.getUUID());
+            Long last = lastSpawn.get(player.getUUID());
             if (last != null && now >= last && now - last < COOLDOWN) continue;
             if (isRoofed(player) || !nearFortress(level, player.blockPosition())) continue;
-            if (spawnAround(level, player, level.getRandom()) > 0) LAST_SPAWN.put(player.getUUID(), now);
+            int spawned = spawnAround(level, player, level.getRandom());
+            if (spawned > 0) lastSpawn.put(player.getUUID(), now);
+            total += spawned;
         }
+        return total;
     }
 
     private static boolean isRoofed(Player player) {

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "clayworks"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:has_structure/ocean_ruin_warm",
+  "features": "vulgate:pots/warm_ruin",
+  "step": "underground_decoration"
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bettermineshafts"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "clayworks"
+    }
+  ],
+  "type": "lithostitched:structure_template",
+  "config": {
+    "template": "vulgate:mineshaft_pot",
+    "processors": "vulgate:mineshaft_pot",
+    "liquid_settings": "ignore_waterlogging"
+  }
+}

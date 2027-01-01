@@ -1,0 +1,107 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "biomes": "#vulgate:has_ore/copper",
+  "sample_biome_at_surface": false,
+  "probability": 0.54,
+  "generation_order": 10,
+  "spacing": 32,
+  "separation": 16,
+  "radius": 3,
+  "min_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 4
+    }
+  },
+  "max_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 13
+    }
+  },
+  "vein_radius": {
+    "type": "constant",
+    "value": 70.0
+  },
+  "inverted": false,
+  "target_condition": {
+    "type": "matching_blocks",
+    "blocks": [
+      "minecraft:stone",
+      "minecraft:deepslate",
+      "minecraft:granite",
+      "minecraft:diorite",
+      "minecraft:andesite",
+      "minecraft:tuff",
+      "minecraft:calcite",
+      "minecraft:dripstone_block",
+      "minecraft:smooth_sandstone",
+      "minecraft:smooth_red_sandstone",
+      "create:limestone"
+    ]
+  },
+  "filler": {
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:copper_ore"
+          },
+          "weight": 30
+        },
+        {
+          "data": {
+            "Name": "minecraft:stone"
+          },
+          "weight": 70
+        }
+      ]
+    },
+    "probability": 1.0,
+    "incoherence": 4.0,
+    "replacements": {
+      "minecraft:copper_ore": {
+        "minecraft:stone": "minecraft:copper_ore",
+        "minecraft:deepslate": "minecraft:deepslate_copper_ore",
+        "minecraft:granite": "vulgate:granite_copper_ore",
+        "minecraft:diorite": "vulgate:diorite_copper_ore",
+        "minecraft:andesite": "vulgate:andesite_copper_ore",
+        "minecraft:tuff": "vulgate:tuff_copper_ore",
+        "minecraft:calcite": "vulgate:calcite_copper_ore",
+        "minecraft:dripstone_block": "vulgate:dripstone_copper_ore",
+        "minecraft:smooth_sandstone": "vulgate:smooth_sandstone_copper_ore",
+        "minecraft:smooth_red_sandstone": "vulgate:smooth_red_sandstone_copper_ore",
+        "create:limestone": "vulgate:limestone_copper_ore"
+      },
+      "minecraft:stone": {
+        "minecraft:stone": "minecraft:stone",
+        "minecraft:deepslate": "minecraft:deepslate",
+        "minecraft:granite": "minecraft:granite",
+        "minecraft:diorite": "minecraft:diorite",
+        "minecraft:andesite": "minecraft:andesite",
+        "minecraft:tuff": "minecraft:tuff",
+        "minecraft:calcite": "minecraft:calcite",
+        "minecraft:dripstone_block": "minecraft:dripstone_block",
+        "minecraft:smooth_sandstone": "minecraft:smooth_sandstone",
+        "minecraft:smooth_red_sandstone": "minecraft:smooth_red_sandstone",
+        "create:limestone": "create:limestone"
+      }
+    }
+  },
+  "core": {
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:raw_copper_block"
+      }
+    },
+    "probability": 0.12,
+    "incoherence": 0.2
+  }
+}

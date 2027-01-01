@@ -15,7 +15,6 @@
     "NyliumBlockMixin",
     "OceanRuinPieceMixin",
     "SampleDensityConditionMixin",
-    "StructureTemplateManagerMixin",
     "WorldGenRegionMixin"
   ],
   "injectors": {

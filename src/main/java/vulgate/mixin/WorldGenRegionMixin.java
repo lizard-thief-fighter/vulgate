@@ -25,10 +25,12 @@ public abstract class WorldGenRegionMixin {
 
     @ModifyVariable(method = "setBlock(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;II)Z",
             at = @At("HEAD"), argsOnly = true)
-    private BlockState vulgate$endStoneInsteadOfNetherrack(BlockState state, BlockPos pos) {
-        if (state.is(Blocks.NETHERRACK) && EndStoneBiomes.contains((WorldGenRegion) (Object) this, pos)) {
+    private BlockState vulgate$netherGround(BlockState state, BlockPos pos) {
+        WorldGenRegion region = (WorldGenRegion) (Object) this;
+        if (state.is(Blocks.NETHERRACK) && EndStoneBiomes.contains(region, pos)) {
             return Blocks.END_STONE.defaultBlockState();
         }
+        if (state.is(Blocks.ROOTED_DIRT) && region.dimensionType().ultraWarm()) return region.getBlockState(pos);
         return state;
     }
 }

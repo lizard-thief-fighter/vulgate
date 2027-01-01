@@ -1,0 +1,71 @@
+{
+  "biomes": "#vulgate:has_vein/gold_nether",
+  "sample_biome_at_surface": false,
+  "probability": 0.54,
+  "generation_order": 10,
+  "spacing": 32,
+  "separation": 16,
+  "radius": 3,
+  "min_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 96
+    }
+  },
+  "max_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 105
+    }
+  },
+  "vein_radius": {
+    "type": "constant",
+    "value": 70.0
+  },
+  "inverted": false,
+  "target_condition": {
+    "type": "matching_blocks",
+    "blocks": [
+      "minecraft:netherrack"
+    ]
+  },
+  "filler": {
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:nether_gold_ore"
+          },
+          "weight": 30
+        },
+        {
+          "data": {
+            "Name": "minecraft:netherrack"
+          },
+          "weight": 70
+        }
+      ]
+    },
+    "probability": 1.0,
+    "incoherence": 4.0,
+    "replacements": {
+      "minecraft:nether_gold_ore": {
+        "minecraft:netherrack": "minecraft:nether_gold_ore"
+      },
+      "minecraft:netherrack": {
+        "minecraft:netherrack": "minecraft:netherrack"
+      }
+    }
+  },
+  "core": {
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:raw_gold_block"
+      }
+    },
+    "probability": 0.12,
+    "incoherence": 0.2
+  }
+}

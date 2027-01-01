@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "infernalexp"
+    }
+  ],
+  "type": "vulgate:roof_spike",
+  "config": {
+    "replaceable": "#vulgate:spike_ceiling",
+    "base": {
+      "Name": "infernalexp:dullstone"
+    },
+    "middle": {
+      "Name": "infernalexp:dimstone"
+    },
+    "tip": {
+      "Name": "minecraft:glowstone"
+    }
+  }
+}

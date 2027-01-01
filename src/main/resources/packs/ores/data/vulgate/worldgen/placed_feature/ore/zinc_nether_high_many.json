@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "feature": "vulgate:ore/zinc_nether",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 2,
+            "weight": 14
+          },
+          {
+            "data": 3,
+            "weight": 86
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 144
+        },
+        "max_inclusive": {
+          "absolute": 207
+        }
+      }
+    },
+    {
+      "type": "create:config_filter"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "betterjungletemples"
+    }
+  ],
+  "type": "lithostitched:add_processor_list_processors",
+  "processor_lists": [
+    "betterjungletemples:main",
+    "betterjungletemples:main_waterlog"
+  ],
+  "processors": [
+    {
+      "processor_type": "vulgate:temple_bridges",
+      "along_x": {
+        "Name": "nomansland:wooden_platform",
+        "Properties": {
+          "axis": "x",
+          "up": "false"
+        }
+      },
+      "along_z": {
+        "Name": "nomansland:wooden_platform",
+        "Properties": {
+          "axis": "z",
+          "up": "false"
+        }
+      }
+    }
+  ]
+}

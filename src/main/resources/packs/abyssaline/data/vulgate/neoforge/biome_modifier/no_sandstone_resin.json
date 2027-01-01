@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "infernalexp"
+    }
+  ],
+  "type": "neoforge:remove_features",
+  "biomes": "abyssaline:nether_jungle",
+  "features": [
+    "abyssaline:pf_other/ceiling/hanging_resin"
+  ]
+}

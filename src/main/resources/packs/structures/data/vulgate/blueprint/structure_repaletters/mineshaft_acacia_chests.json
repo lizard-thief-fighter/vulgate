@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "woodworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bettermineshafts"
+    }
+  ],
+  "structures": [
+    "bettermineshafts:mineshaft_acacia",
+    "bettermineshafts:mineshaft_red_desert"
+  ],
+  "repaletter": {
+    "type": "blueprint:simple",
+    "replaces_block": "minecraft:chest",
+    "replaces_with": "woodworks:acacia_chest"
+  }
+}

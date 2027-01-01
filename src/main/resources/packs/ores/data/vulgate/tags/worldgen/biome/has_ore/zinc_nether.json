@@ -1,6 +1,36 @@
 {
   "replace": false,
   "values": [
-    "#vulgate:reference/nether/soul"
+    "minecraft:soul_sand_valley",
+    {
+      "id": "abyssaline:infected_valley",
+      "required": false
+    },
+    "minecraft:nether_wastes",
+    {
+      "id": "abyssaline:overgrown_wastes",
+      "required": false
+    },
+    {
+      "id": "abyssaline:crimson_steppe",
+      "required": false
+    },
+    {
+      "id": "abyssaline:distorted_wastes",
+      "required": false
+    },
+    {
+      "id": "abyssaline:nether_jungle",
+      "required": false
+    },
+    "minecraft:crimson_forest",
+    {
+      "id": "abyssaline:scarlet_undergrowth",
+      "required": false
+    },
+    {
+      "id": "infernalexp:glowstone_canyon",
+      "required": false
+    }
   ]
 }

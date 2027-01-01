@@ -1,0 +1,86 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "biomes": "#vulgate:has_vein/zinc_nether",
+  "sample_biome_at_surface": false,
+  "probability": 0.55,
+  "generation_order": 10,
+  "spacing": 32,
+  "separation": 16,
+  "radius": 3,
+  "min_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 176
+    }
+  },
+  "max_height": {
+    "type": "constant",
+    "value": {
+      "absolute": 185
+    }
+  },
+  "vein_radius": {
+    "type": "constant",
+    "value": 70.0
+  },
+  "inverted": false,
+  "target_condition": {
+    "type": "matching_blocks",
+    "blocks": [
+      "minecraft:netherrack",
+      "minecraft:blackstone",
+      "minecraft:soul_sand",
+      "minecraft:soul_soil"
+    ]
+  },
+  "filler": {
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "vulgate:netherrack_zinc_ore"
+          },
+          "weight": 60
+        },
+        {
+          "data": {
+            "Name": "minecraft:netherrack"
+          },
+          "weight": 40
+        }
+      ]
+    },
+    "probability": 1.0,
+    "incoherence": 4.0,
+    "replacements": {
+      "vulgate:netherrack_zinc_ore": {
+        "minecraft:netherrack": "vulgate:netherrack_zinc_ore",
+        "minecraft:blackstone": "vulgate:blackstone_zinc_ore",
+        "minecraft:soul_sand": "vulgate:soul_sand_zinc_ore",
+        "minecraft:soul_soil": "vulgate:soul_soil_zinc_ore"
+      },
+      "minecraft:netherrack": {
+        "minecraft:netherrack": "minecraft:netherrack",
+        "minecraft:blackstone": "minecraft:blackstone",
+        "minecraft:soul_sand": "minecraft:soul_sand",
+        "minecraft:soul_soil": "minecraft:soul_soil"
+      }
+    }
+  },
+  "core": {
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "create:raw_zinc_block"
+      }
+    },
+    "probability": 0.12,
+    "incoherence": 0.2
+  }
+}

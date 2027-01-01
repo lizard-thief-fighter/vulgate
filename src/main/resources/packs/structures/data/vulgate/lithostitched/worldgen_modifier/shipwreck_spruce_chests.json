@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "woodworks"
+    }
+  ],
+  "type": "lithostitched:add_processor_list_processors",
+  "processor_lists": [
+    "lithostitched:shipwreck_palette/spruce_and_dark_oak",
+    "lithostitched:shipwreck_palette/spruce_and_jungle",
+    "lithostitched:shipwreck_palette/spruce_and_oak"
+  ],
+  "processors": [
+    {
+      "processor_type": "lithostitched:block_swap",
+      "blocks": {
+        "minecraft:chest": "woodworks:spruce_chest"
+      }
+    }
+  ]
+}

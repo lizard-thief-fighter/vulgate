@@ -13,12 +13,12 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 3,
-            "weight": 47
+            "data": 0,
+            "weight": 62
           },
           {
-            "data": 4,
-            "weight": 53
+            "data": 1,
+            "weight": 38
           }
         ]
       }
@@ -37,22 +37,6 @@
           "absolute": 60
         },
         "plateau": 0
-      }
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:any_of",
-        "predicates": [
-          {
-            "type": "lithostitched:matching_biomes",
-            "biomes": "#vulgate:has_ore/lead"
-          },
-          {
-            "type": "lithostitched:random_chance",
-            "chance": 0.3333
-          }
-        ]
       }
     },
     {

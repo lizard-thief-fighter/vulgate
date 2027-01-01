@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vulgate:raw_cinnabar_block"
+    }
+  ],
+  "result": {
+    "id": "vulgate:cinnabar",
+    "count": 9
+  }
+}

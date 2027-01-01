@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "abyssaline:crimson_steppe",
+      "required": false
+    },
+    {
+      "id": "abyssaline:overgrown_wastes",
+      "required": false
+    },
+    {
+      "id": "abyssaline:basalt_garden",
+      "required": false
+    },
+    "minecraft:crimson_forest",
+    {
+      "id": "abyssaline:scarlet_undergrowth",
+      "required": false
+    }
+  ]
+}

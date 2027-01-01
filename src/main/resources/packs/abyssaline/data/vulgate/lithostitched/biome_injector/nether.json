@@ -1,0 +1,463 @@
+{
+  "type": "lithostitched:dispatch_alternate_layout",
+  "dimension": "minecraft:the_nether",
+  "priority": 500,
+  "parameters": {
+    "temperature": [
+      -2.0,
+      2.0
+    ]
+  },
+  "points": [
+    {
+      "biome": "minecraft:crimson_forest",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          0.065,
+          0.18
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "minecraft:crimson_forest",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          0.18,
+          2
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          0.5
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "abyssaline:scarlet_undergrowth",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          0.18,
+          2
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          0.5,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "abyssaline:nether_jungle",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          -0.065,
+          0.065
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "minecraft:warped_forest",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          -0.18,
+          -0.065
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "minecraft:warped_forest",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          -2,
+          -0.18
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          0.5
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "abyssaline:twisting_thicket",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          -2,
+          -0.18
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          0.5,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "minecraft:soul_sand_valley",
+      "parameters": {
+        "temperature": [
+          -2,
+          -0.14
+        ],
+        "humidity": [
+          -2,
+          2
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          -2,
+          0.5
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "minecraft:soul_sand_valley",
+      "parameters": {
+        "temperature": [
+          -0.14,
+          0.075
+        ],
+        "humidity": [
+          -2,
+          2
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          -2,
+          1.5
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "abyssaline:crimson_steppe",
+      "parameters": {
+        "temperature": [
+          -0.14,
+          0.075
+        ],
+        "humidity": [
+          0,
+          2
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          1.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "abyssaline:distorted_wastes",
+      "parameters": {
+        "temperature": [
+          -0.14,
+          0.075
+        ],
+        "humidity": [
+          -2,
+          0
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          1.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "abyssaline:infected_valley",
+      "parameters": {
+        "temperature": [
+          0.075,
+          2
+        ],
+        "humidity": [
+          -2,
+          2
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          -2,
+          0.5
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "minecraft:nether_wastes",
+      "parameters": {
+        "temperature": [
+          0.075,
+          2
+        ],
+        "humidity": [
+          0.075,
+          2
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "abyssaline:basalt_garden",
+      "parameters": {
+        "temperature": [
+          0.075,
+          2
+        ],
+        "humidity": [
+          -0.075,
+          0.075
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    },
+    {
+      "biome": "minecraft:basalt_deltas",
+      "parameters": {
+        "temperature": [
+          0.075,
+          2
+        ],
+        "humidity": [
+          -2,
+          -0.075
+        ],
+        "continentalness": [
+          -2,
+          2
+        ],
+        "erosion": [
+          -2,
+          2
+        ],
+        "weirdness": [
+          0.5,
+          2
+        ],
+        "depth": [
+          -2,
+          2
+        ],
+        "offset": 0
+      }
+    }
+  ]
+}

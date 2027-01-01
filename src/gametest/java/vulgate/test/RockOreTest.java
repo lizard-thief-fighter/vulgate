@@ -17,6 +17,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
+import vulgate.ores.Cinnabar;
 import vulgate.ores.RockOres;
 
 import java.util.HashSet;
@@ -28,8 +29,8 @@ import java.util.Set;
 @PrefixGameTestTemplate(false)
 public final class RockOreTest {
     private static final Map<String, String> DROPS = Map.of("coal", "minecraft:coal", "copper", "minecraft:raw_copper",
-            "iron", "minecraft:raw_iron", "redstone", "minecraft:redstone", "emerald", "minecraft:emerald",
-            "diamond", "minecraft:diamond", "zinc", "create:raw_zinc", "lead", "oreganized:raw_lead");
+            "iron", "minecraft:raw_iron", "redstone", "vulgate:cinnabar", "emerald", "minecraft:emerald",
+            "diamond", "minecraft:diamond", "zinc", "create:raw_zinc", "lead", "oreganized:raw_lead", "gold", "minecraft:raw_gold");
 
     @GameTest(template = "empty")
     public static void rockOresDropLikeTheirOre(GameTestHelper helper) {
@@ -44,7 +45,7 @@ public final class RockOreTest {
             BlockState state = entry.block().get().defaultBlockState();
             String id = entry.block().getId().toString();
             helper.assertTrue(new ItemStack(Items.IRON_PICKAXE).isCorrectToolForDrops(state), id + " can't be mined with iron");
-            helper.assertTrue(!new ItemStack(Items.WOODEN_PICKAXE).isCorrectToolForDrops(state) || entry.ore() == RockOres.Ore.COAL,
+            helper.assertTrue(!new ItemStack(Items.WOODEN_PICKAXE).isCorrectToolForDrops(state) || entry.ore() == RockOres.Ore.COAL || entry.ore() == RockOres.Ore.GOLD,
                     id + " can be mined with wood");
             List<ItemStack> drops = Block.getDrops(state, level, pos, null, null, new ItemStack(Items.IRON_PICKAXE));
             helper.assertTrue(drops.size() == 1 && drops.getFirst().is(item(DROPS.get(entry.ore().id()))), id + " dropped " + drops);
@@ -53,6 +54,22 @@ public final class RockOreTest {
         }
         System.out.println("rock ores with the right drops: " + checked + " of " + RockOres.ALL.size());
         helper.assertTrue(checked >= 48, "only " + checked + " rock ores checked");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void rawCinnabarUnpacks(GameTestHelper helper) {
+        ServerLevel level = helper.getLevel();
+        BlockState state = Cinnabar.RAW_BLOCK.get().defaultBlockState();
+        helper.assertTrue(!new ItemStack(Items.STONE_PICKAXE).isCorrectToolForDrops(state), "raw cinnabar can be mined with stone");
+        List<ItemStack> drops = Block.getDrops(state, level, helper.absolutePos(BlockPos.ZERO), null, null, new ItemStack(Items.IRON_PICKAXE));
+        helper.assertTrue(drops.stream().allMatch(stack -> stack.is(Cinnabar.ITEM.get())) && drops.stream().mapToInt(ItemStack::getCount).sum() == 9, "raw cinnabar dropped " + drops);
+        var input = net.minecraft.world.item.crafting.CraftingInput.of(1, 1, List.of(new ItemStack(state.getBlock())));
+        ItemStack result = level.getRecipeManager().getRecipeFor(net.minecraft.world.item.crafting.RecipeType.CRAFTING, input, level)
+                .map(recipe -> recipe.value().assemble(input, level.registryAccess())).orElse(ItemStack.EMPTY);
+        helper.assertTrue(result.getCount() == 9 && result.is(Cinnabar.ITEM.get()),
+                "raw cinnabar unpacked into " + result);
+        helper.assertTrue(BuiltInRegistries.ITEM.get(ResourceLocation.parse("lizardcore:cinnabar")) == Cinnabar.ITEM.get(), "old cinnabar is gone");
         helper.succeed();
     }
 

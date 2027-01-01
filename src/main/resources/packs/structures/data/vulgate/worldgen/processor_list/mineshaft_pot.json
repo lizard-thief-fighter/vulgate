@@ -1,0 +1,320 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bettermineshafts"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "clayworks"
+    }
+  ],
+  "processors": [
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:snowy_taiga",
+          "minecraft:grove",
+          "minecraft:snowy_beach",
+          "vulgate:snowy_tundra"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:white_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:frozen_peaks",
+          "minecraft:frozen_ocean",
+          "minecraft:frozen_river"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:light_blue_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:jagged_peaks",
+          "minecraft:stony_peaks",
+          "minecraft:stony_shore"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:light_gray_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:deep_dark"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:gray_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:taiga",
+          "minecraft:old_growth_spruce_taiga",
+          "minecraft:dripstone_caves",
+          "vulgate:tundra"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:brown_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:forest",
+          "minecraft:dark_forest",
+          "minecraft:swamp",
+          "minecraft:lush_caves",
+          "vulgate:bayou"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:green_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:plains",
+          "minecraft:meadow",
+          "minecraft:jungle",
+          "minecraft:old_growth_birch_forest",
+          "vulgate:cloud_forest",
+          "vulgate:lush_river"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:lime_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:cherry_grove"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:pink_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:desert",
+          "minecraft:beach",
+          "vulgate:lush_desert",
+          "vulgate:arid_river"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:yellow_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:savanna",
+          "minecraft:savanna_plateau",
+          "vulgate:chaparral"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:orange_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:badlands",
+          "minecraft:wooded_badlands"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:red_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:mushroom_fields"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:purple_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:river",
+          "minecraft:ocean"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:blue_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    },
+    {
+      "processor_type": "lithostitched:condition",
+      "random_mode": "per_block",
+      "if_true": {
+        "type": "lithostitched:matching_biomes",
+        "biomes": [
+          "minecraft:warm_ocean"
+        ],
+        "position": "block"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:block_swap",
+          "blocks": {
+            "minecraft:decorated_pot": "clayworks:cyan_decorated_pot"
+          }
+        }
+      ],
+      "else": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "betterjungletemples"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#betterjungletemples:has_structure/better_jungle_temple",
+  "features": "vulgate:pots/jungle_temple",
+  "step": "underground_decoration"
+}

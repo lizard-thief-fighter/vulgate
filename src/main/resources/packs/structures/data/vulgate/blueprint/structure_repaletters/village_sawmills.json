@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "woodworks"
+    }
+  ],
+  "structures": "#minecraft:village",
+  "repaletter": {
+    "type": "blueprint:simple",
+    "replaces_block": "minecraft:fletching_table",
+    "replaces_with": "woodworks:sawmill"
+  }
+}

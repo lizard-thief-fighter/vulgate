@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "betterjungletemples"
+    }
+  ],
+  "type": "nomansland:pot_patch",
+  "config": {
+    "variants": [
+      {
+        "variant": "nomansland:ancient_pot_small_1",
+        "weight": 5
+      },
+      {
+        "variant": "nomansland:ancient_pot_small_1alt",
+        "weight": 5
+      },
+      {
+        "variant": "nomansland:ancient_pot_small_2",
+        "weight": 5
+      },
+      {
+        "variant": "nomansland:ancient_pot_small_3",
+        "weight": 5
+      },
+      {
+        "variant": "nomansland:ancient_pot_small_4",
+        "weight": 5
+      },
+      {
+        "variant": "nomansland:ancient_pot_small_5",
+        "weight": 5
+      },
+      {
+        "variant": "nomansland:ancient_pot_small_6",
+        "weight": 5
+      },
+      {
+        "variant": "nomansland:ancient_pot_large_1",
+        "weight": 10
+      }
+    ],
+    "tries": 6,
+    "xz_spread": 2,
+    "y_spread": 1,
+    "loot_table": "nomansland:chests/ancient_pot_cave",
+    "potion_table": "nomansland:cave_potions",
+    "potion_chance": 0.033
+  }
+}

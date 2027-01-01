@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "woodworks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bettermineshafts"
+    }
+  ],
+  "structures": [
+    "bettermineshafts:mineshaft_spruce",
+    "bettermineshafts:mineshaft_spruce_snowy",
+    "bettermineshafts:mineshaft_overgrown",
+    "bettermineshafts:mineshaft_ice"
+  ],
+  "repaletter": {
+    "type": "blueprint:simple",
+    "replaces_block": "minecraft:chest",
+    "replaces_with": "woodworks:spruce_chest"
+  }
+}

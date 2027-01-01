@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "abyssaline:distorted_wastes",
+      "required": false
+    },
+    "minecraft:basalt_deltas",
+    {
+      "id": "infernalexp:delta_shores",
+      "required": false
+    }
+  ]
+}

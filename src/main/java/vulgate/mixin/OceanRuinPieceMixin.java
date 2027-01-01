@@ -1,30 +1,30 @@
 package vulgate.mixin;
 
-import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import vulgate.WarpstoneMobs;
-import vulgate.golem.SpawnConfig;
-import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.level.ServerLevelAccessor;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.structure.structures.OceanRuinPieces;
+import net.minecraft.world.level.levelgen.structure.structures.OceanRuinStructure;
+import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
+import vulgate.Vulgate;
 
 @Mixin(OceanRuinPieces.OceanRuinPiece.class)
 abstract class OceanRuinPieceMixin {
-    @WrapOperation(method = "handleDataMarker", at = @At(value = "INVOKE",
-            target = "Lnet/minecraft/world/level/ServerLevelAccessor;addFreshEntityWithPassengers(Lnet/minecraft/world/entity/Entity;)V"))
-    private void vulgate$golem(ServerLevelAccessor level, Entity drowned, Operation<Void> original) {
-        EntityType<? extends Mob> type = WarpstoneMobs.stoneGolem().orElse(null);
-        if (type == null || !SpawnConfig.REPLACE_ZOMBIES.get()) {
-            original.call(level, drowned);
-            return;
-        }
-        Mob golem = WarpstoneMobs.createGolem(level.getLevel(), type, "prismarine");
-        golem.setPersistenceRequired();
-        golem.moveTo(drowned.getX(), drowned.getY(), drowned.getZ(), drowned.getYRot(), 0.0F);
-        original.call(level, golem);
+    @Shadow
+    @Final
+    private OceanRuinStructure.Type biomeType;
+
+    @ModifyArg(method = "handleDataMarker", at = @At(value = "INVOKE",
+            target = "Lnet/minecraft/world/level/ServerLevelAccessor;setBlock(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;I)Z"))
+    private BlockState vulgate$ruinChest(BlockState state) {
+        if (!state.is(Blocks.CHEST) || !Vulgate.structures()) return state;
+        if (biomeType == OceanRuinStructure.Type.WARM) return state.getFluidState().createLegacyBlock();
+        return BuiltInRegistries.BLOCK.getOptional(ResourceLocation.parse("woodworks:dark_oak_chest"))
+                .map(chest -> chest.withPropertiesOf(state)).orElse(state);
     }
 }

@@ -61,18 +61,19 @@ public final class NetherOreTest {
 
     @GameTest(template = "empty")
     public static void netherOresFollowBiomes(GameTestHelper helper) {
-        check(helper, "minecraft:nether_wastes", "ore/gold_nether", "ore/iron_nether_sparse", "ore/zinc_nether_low_sparse", "ore/zinc_nether_high_sparse");
-        check(helper, "minecraft:basalt_deltas", "ore/gold_nether_sparse", "ore/iron_nether", "ore/zinc_nether_low_sparse", "ore/zinc_nether_high_sparse");
-        check(helper, "minecraft:soul_sand_valley", "ore/gold_nether_sparse", "ore/iron_nether_sparse", "ore/zinc_nether_low", "ore/zinc_nether_high");
-        check(helper, "minecraft:crimson_forest", "ore/gold_nether_sparse", "geode/quartz");
+        check(helper, "minecraft:nether_wastes", "ore/gold_nether_few", "ore/iron_nether_scarce", "ore/zinc_nether_low", "ore/zinc_nether_high");
+        check(helper, "minecraft:basalt_deltas", "ore/gold_nether_many", "ore/iron_nether", "ore/zinc_nether_low_many", "ore/zinc_nether_high_many");
+        check(helper, "minecraft:soul_sand_valley", "ore/gold_nether", "ore/iron_nether_scarce", "ore/zinc_nether_low", "ore/zinc_nether_high");
+        check(helper, "minecraft:crimson_forest", "ore/gold_nether", "ore/zinc_nether_low", "ore/zinc_nether_high", "geode/quartz");
         check(helper, "minecraft:warped_forest", "geode/quartz");
         if (ModList.get().isLoaded("mr_abyssaline_nether")) {
-            check(helper, "abyssaline:crimson_steppe", "ore/gold_nether", "ore/iron_nether_sparse", "ore/zinc_nether_low_sparse", "ore/zinc_nether_high_sparse");
+            check(helper, "abyssaline:crimson_steppe", "ore/gold_nether_few", "ore/iron_nether_scarce", "ore/zinc_nether_low", "ore/zinc_nether_high");
+            check(helper, "abyssaline:infected_valley", "ore/gold_nether", "ore/iron_nether_scarce", "ore/zinc_nether_low", "ore/zinc_nether_high");
             check(helper, "abyssaline:twisting_thicket", "geode/quartz");
         }
         if (ModList.get().isLoaded("infernalexp")) {
-            check(helper, "infernalexp:glowstone_canyon");
-            check(helper, "infernalexp:delta_shores", "ore/gold_nether_sparse", "ore/iron_nether", "ore/zinc_nether_low_sparse", "ore/zinc_nether_high_sparse");
+            check(helper, "infernalexp:glowstone_canyon", "ore/gold_nether", "ore/zinc_nether_low", "ore/zinc_nether_high");
+            check(helper, "infernalexp:delta_shores", "ore/gold_nether", "ore/iron_nether", "ore/zinc_nether_low_many", "ore/zinc_nether_high_many");
         }
         helper.succeed();
     }
@@ -89,11 +90,21 @@ public final class NetherOreTest {
     @GameTest(template = "empty")
     public static void netherOresDropRawItems(GameTestHelper helper) {
         drops(helper, "minecraft:nether_gold_ore", "minecraft:raw_gold");
+        drops(helper, "vulgate:soul_sand_gold_ore", "minecraft:raw_gold");
+        drops(helper, "vulgate:soul_soil_gold_ore", "minecraft:raw_gold");
         if (ModList.get().isLoaded("infernalexp")) drops(helper, "infernalexp:basalt_iron_ore", "minecraft:raw_iron");
         if (ModList.get().isLoaded("create")) {
             drops(helper, "vulgate:soul_sand_zinc_ore", "create:raw_zinc");
             drops(helper, "vulgate:soul_soil_zinc_ore", "create:raw_zinc");
         }
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void netherIsHalfScale(GameTestHelper helper) {
+        var type = helper.getLevel().getServer().getLevel(net.minecraft.world.level.Level.NETHER).dimensionType();
+        helper.assertValueEqual(type.coordinateScale(), 2.0, "nether scale");
+        helper.assertValueEqual(type.logicalHeight(), ModList.get().isLoaded("mr_abyssaline_nether") ? 256 : 128, "nether height");
         helper.succeed();
     }
 

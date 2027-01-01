@@ -13,11 +13,11 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 17,
+            "data": 1,
             "weight": 10
           },
           {
-            "data": 18,
+            "data": 2,
             "weight": 90
           }
         ]
@@ -42,22 +42,6 @@
       "type": "minecraft:surface_relative_threshold_filter",
       "heightmap": "OCEAN_FLOOR_WG",
       "max_inclusive": -20
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:any_of",
-        "predicates": [
-          {
-            "type": "lithostitched:matching_biomes",
-            "biomes": "#vulgate:has_ore/lead"
-          },
-          {
-            "type": "lithostitched:random_chance",
-            "chance": 0.3333
-          }
-        ]
-      }
     },
     {
       "type": "minecraft:biome"

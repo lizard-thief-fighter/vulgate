@@ -1,0 +1,7 @@
+{
+  "type": "lithostitched:wrap_noise_router",
+  "priority": 1500,
+  "dimension": "minecraft:the_nether",
+  "target": "vegetation",
+  "wrapper_function": "vulgate:nether/vegetation"
+}

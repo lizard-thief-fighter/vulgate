@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "blueprint"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bettermineshafts"
+    }
+  ],
+  "structures": [
+    "bettermineshafts:mineshaft_acacia",
+    "bettermineshafts:mineshaft_dripstone",
+    "bettermineshafts:mineshaft_ice",
+    "bettermineshafts:mineshaft_jungle",
+    "bettermineshafts:mineshaft_lush",
+    "bettermineshafts:mineshaft_mushroom",
+    "bettermineshafts:mineshaft_oak",
+    "bettermineshafts:mineshaft_overgrown",
+    "bettermineshafts:mineshaft_spruce",
+    "bettermineshafts:mineshaft_spruce_snowy"
+  ],
+  "repaletter": {
+    "type": "blueprint:simple",
+    "replaces_block": "minecraft:blast_furnace",
+    "replaces_with": "minecraft:air"
+  }
+}

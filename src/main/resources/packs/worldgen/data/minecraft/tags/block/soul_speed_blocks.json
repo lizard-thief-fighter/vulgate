@@ -2,6 +2,8 @@
   "values": [
     "vulgate:suspicious_soul_sand",
     "vulgate:soul_sand_zinc_ore",
-    "vulgate:soul_soil_zinc_ore"
+    "vulgate:soul_soil_zinc_ore",
+    "vulgate:soul_sand_gold_ore",
+    "vulgate:soul_soil_gold_ore"
   ]
 }

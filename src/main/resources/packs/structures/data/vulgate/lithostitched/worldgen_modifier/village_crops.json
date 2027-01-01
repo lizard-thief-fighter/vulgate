@@ -1,0 +1,22 @@
+{
+  "type": "lithostitched:add_processor_list_processors",
+  "processor_lists": [
+    "minecraft:farm_desert",
+    "minecraft:zombie_desert",
+    "minecraft:farm_plains",
+    "minecraft:zombie_plains",
+    "minecraft:farm_savanna",
+    "minecraft:zombie_savanna",
+    "minecraft:farm_snowy",
+    "minecraft:zombie_snowy",
+    "minecraft:farm_taiga",
+    "minecraft:zombie_taiga",
+    "minecraft:mossify_10_percent",
+    "minecraft:street_savanna"
+  ],
+  "processors": [
+    {
+      "processor_type": "vulgate:village_crops"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "lithostitched:add_processor_list_processors",
+  "processor_lists": [
+    "minecraft:bridge",
+    "minecraft:entrance_replacement",
+    "minecraft:rampart_degradation",
+    "minecraft:stable_degradation",
+    "minecraft:side_wall_degradation",
+    "minecraft:bastion_generic_degradation",
+    "minecraft:treasure_rooms",
+    "minecraft:high_rampart",
+    "minecraft:housing"
+  ],
+  "processors": [
+    {
+      "processor_type": "lithostitched:block_swap",
+      "blocks": {
+        "minecraft:gold_block": "minecraft:raw_gold_block"
+      }
+    }
+  ]
+}

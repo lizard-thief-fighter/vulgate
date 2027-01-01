@@ -13,11 +13,11 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 5,
+            "data": 1,
             "weight": 88
           },
           {
-            "data": 6,
+            "data": 2,
             "weight": 12
           }
         ]
@@ -37,22 +37,6 @@
           "absolute": 50
         },
         "plateau": 0
-      }
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:any_of",
-        "predicates": [
-          {
-            "type": "lithostitched:matching_biomes",
-            "biomes": "#vulgate:has_ore/zinc"
-          },
-          {
-            "type": "lithostitched:random_chance",
-            "chance": 0.3333
-          }
-        ]
       }
     },
     {

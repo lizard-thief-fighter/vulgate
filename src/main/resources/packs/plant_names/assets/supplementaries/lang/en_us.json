@@ -1,11 +1,13 @@
 {
+  "block.supplementaries.end_stone_lamp": "Warpstone Lamp",
   "block.supplementaries.flax": "Cotton",
   "block.supplementaries.flax_block": "Cotton Bale",
   "block.supplementaries.potted_flax": "Potted Cotton",
   "block.supplementaries.wild_flax": "Wild Cotton",
   "item.supplementaries.flax": "Cotton",
   "item.supplementaries.flax_seeds": "Cotton Seeds",
-  "tag.worldgen.supplementaries.biome.has_wild_flax": "Has Wild Cotton",
+  "supplementaries.configuration.building.end_stone_lamp": "Warpstone Lamp",
   "supplementaries.configuration.flax": "Cotton",
-  "supplementaries.configuration.flax.wild_flax": "Wild Cotton"
+  "supplementaries.configuration.flax.wild_flax": "Wild Cotton",
+  "tag.worldgen.supplementaries.biome.has_wild_flax": "Has Wild Cotton"
 }

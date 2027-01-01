@@ -3,6 +3,7 @@
     "#vulgate:ores/redstone",
     "#vulgate:ores/emerald",
     "#vulgate:ores/diamond",
-    "#vulgate:ores/zinc"
+    "#vulgate:ores/zinc",
+    "vulgate:raw_cinnabar_block"
   ]
 }

@@ -1,0 +1,179 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bettermineshafts"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "clayworks"
+    }
+  ],
+  "feature": "vulgate:pots/mineshaft",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 14
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": -60
+        },
+        "max_inclusive": {
+          "absolute": 60
+        }
+      }
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "direction_of_search": "down",
+      "max_steps": 6,
+      "target_condition": {
+        "type": "minecraft:has_sturdy_face",
+        "direction": "up"
+      },
+      "allowed_search_condition": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air",
+          "minecraft:cave_air"
+        ]
+      }
+    },
+    {
+      "type": "minecraft:random_offset",
+      "xz_spread": 0,
+      "y_spread": 1
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_acacia",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_desert",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_dripstone",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_ice",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_jungle",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_lush",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_mesa",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_mushroom",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_oak",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_overgrown",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_red_desert",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_spruce",
+            "search_range": 0
+          },
+          {
+            "type": "lithostitched:in_structure",
+            "structure": "bettermineshafts:mineshaft_spruce_snowy",
+            "search_range": 0
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 6
+      }
+    },
+    {
+      "type": "minecraft:random_offset",
+      "xz_spread": {
+        "type": "minecraft:uniform",
+        "min_inclusive": -2,
+        "max_inclusive": 2
+      },
+      "y_spread": 0
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "direction_of_search": "down",
+      "max_steps": 2,
+      "target_condition": {
+        "type": "minecraft:has_sturdy_face",
+        "direction": "up"
+      },
+      "allowed_search_condition": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air",
+          "minecraft:cave_air"
+        ]
+      }
+    },
+    {
+      "type": "minecraft:random_offset",
+      "xz_spread": 0,
+      "y_spread": 1
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air",
+          "minecraft:cave_air"
+        ]
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

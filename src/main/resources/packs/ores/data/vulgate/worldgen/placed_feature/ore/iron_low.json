@@ -7,12 +7,12 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 6,
-            "weight": 5
+            "data": 1,
+            "weight": 57
           },
           {
-            "data": 7,
-            "weight": 95
+            "data": 2,
+            "weight": 43
           }
         ]
       }
@@ -31,22 +31,6 @@
           "absolute": 30
         },
         "plateau": 64
-      }
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:any_of",
-        "predicates": [
-          {
-            "type": "lithostitched:matching_biomes",
-            "biomes": "#vulgate:has_ore/iron"
-          },
-          {
-            "type": "lithostitched:random_chance",
-            "chance": 0.3333
-          }
-        ]
       }
     },
     {

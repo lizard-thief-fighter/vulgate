@@ -7,6 +7,8 @@
     "#vulgate:ores/emerald",
     "#vulgate:ores/diamond",
     "#vulgate:ores/zinc",
-    "#vulgate:ores/lead"
+    "#vulgate:ores/lead",
+    "#vulgate:ores/gold",
+    "vulgate:raw_cinnabar_block"
   ]
 }

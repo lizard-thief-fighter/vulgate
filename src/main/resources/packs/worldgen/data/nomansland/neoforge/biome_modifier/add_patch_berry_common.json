@@ -2,9 +2,7 @@
   "type": "neoforge:add_features",
   "biomes": [
     "minecraft:snowy_taiga",
-    "minecraft:grove",
-    "vulgate:snowy_tundra",
-    "vulgate:tundra"
+    "minecraft:grove"
   ],
   "features": "minecraft:patch_berry_common",
   "step": "top_layer_modification"

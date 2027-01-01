@@ -34,7 +34,8 @@ public final class RockOres {
         SMOOTH_RED_SANDSTONE(Blocks.SMOOTH_RED_SANDSTONE),
         NETHERRACK(Blocks.NETHERRACK),
         BLACKSTONE(Blocks.BLACKSTONE),
-        SMOOTH_BASALT(Blocks.SMOOTH_BASALT);
+        SMOOTH_BASALT(Blocks.SMOOTH_BASALT),
+        DULLSTONE(Blocks.NETHERRACK, "infernalexp");
 
         private final Block like;
         private final String mod;
@@ -57,10 +58,11 @@ public final class RockOres {
         COAL(UniformInt.of(0, 2), "minecraft"),
         COPPER(ConstantInt.ZERO, "minecraft"),
         IRON(ConstantInt.ZERO, "minecraft", Rock.NETHERRACK, Rock.BLACKSTONE, Rock.SMOOTH_BASALT),
+        GOLD(ConstantInt.ZERO, "minecraft", Rock.DULLSTONE),
         REDSTONE(ConstantInt.ZERO, "minecraft"),
         EMERALD(UniformInt.of(3, 7), "minecraft"),
         DIAMOND(UniformInt.of(3, 7), "minecraft"),
-        ZINC(ConstantInt.ZERO, "create", Rock.NETHERRACK, Rock.BLACKSTONE),
+        ZINC(ConstantInt.ZERO, "create", Rock.NETHERRACK, Rock.BLACKSTONE, Rock.DULLSTONE),
         LEAD(ConstantInt.ZERO, "oreganized_plumbum");
 
         private static final List<Rock> OVERWORLD = List.of(Rock.GRANITE, Rock.DIORITE, Rock.ANDESITE, Rock.TUFF, Rock.CALCITE,
@@ -94,7 +96,7 @@ public final class RockOres {
 
     static {
         for (Ore ore : Ore.values()) {
-            for (Rock rock : Ore.OVERWORLD) register(rock, ore);
+            if (ore != Ore.GOLD) for (Rock rock : Ore.OVERWORLD) register(rock, ore);
             for (Rock rock : ore.nether) register(rock, ore);
         }
     }

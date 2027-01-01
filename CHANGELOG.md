@@ -1,5 +1,15 @@
 # changelog
 
+## 0.8.12
+- ore veins are what makes a biome good for an ore now, everything else has the same amount
+- cinnabar lives here now, redstone ore drops it
+- gold and zinc in more nether rocks
+- village fields grow what fits the biome
+- pots instead of chests in ancient cities and nether fortresses, chests match the wood around them
+- a portal and an altar in ancient cities
+- no chests in villages
+- ice spikes in frozen caves
+
 ## 0.6.0
 - no rabbits in bayous
 - beaches don't fill up with turtles, peaks not with goats and frozen rivers not with polar bears

@@ -13,12 +13,12 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 8,
-            "weight": 75
+            "data": 0,
+            "weight": 2
           },
           {
-            "data": 9,
-            "weight": 25
+            "data": 1,
+            "weight": 98
           }
         ]
       }
@@ -36,16 +36,6 @@
         "max_inclusive": {
           "absolute": 111
         }
-      }
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:matching_blocks",
-        "blocks": [
-          "minecraft:soul_sand",
-          "minecraft:soul_soil"
-        ]
       }
     },
     {

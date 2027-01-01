@@ -9,13 +9,18 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.Difficulty;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.animal.Animal;
+import net.minecraft.world.entity.monster.AbstractSkeleton;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.monster.hoglin.Hoglin;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.biome.Biome;
@@ -64,6 +69,15 @@ public final class MobSpawns {
                 && !event.getLevel().dimensionType().piglinSafe()) {
             hoglin.setImmuneToZombification(true);
         }
+        if (!event.getLevel().isClientSide() && !event.loadedFromDisk() && event.getEntity() instanceof AbstractSkeleton skeleton
+                && !skeleton.getMainHandItem().isEmpty() && skeleton.getMainHandItem().is(oldWeapon(skeleton))) {
+            skeleton.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(Items.IRON_SWORD));
+        }
+    }
+
+    private static Item oldWeapon(AbstractSkeleton skeleton) {
+        if (skeleton.getType() == EntityType.WITHER_SKELETON) return Items.STONE_SWORD;
+        return skeleton.getType() == EntityType.SKELETON && skeleton.level().dimension() == Level.NETHER ? Items.BOW : Items.AIR;
     }
 
     private static void onPotentialSpawns(LevelEvent.PotentialSpawns event) {
