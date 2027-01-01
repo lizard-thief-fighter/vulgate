@@ -64,7 +64,12 @@
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {},
+  "spawn_costs": {
+    "minecraft:polar_bear": {
+      "energy_budget": 0.015,
+      "charge": 1.0
+    }
+  },
   "spawners": {
     "ambient": [
       {
@@ -158,5 +163,6 @@
       }
     ]
   },
-  "temperature": 0
+  "temperature": 0,
+  "creature_spawn_probability": 0.02
 }

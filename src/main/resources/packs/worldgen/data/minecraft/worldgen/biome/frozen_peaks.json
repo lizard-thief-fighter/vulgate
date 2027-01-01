@@ -69,7 +69,16 @@
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {},
+  "spawn_costs": {
+    "minecraft:goat": {
+      "energy_budget": 0.03,
+      "charge": 1.0
+    },
+    "minecraft:polar_bear": {
+      "energy_budget": 0.015,
+      "charge": 1.0
+    }
+  },
   "spawners": {
     "ambient": [
       {
@@ -150,5 +159,6 @@
     "water_ambient": [],
     "water_creature": []
   },
-  "temperature": -0.7
+  "temperature": -0.7,
+  "creature_spawn_probability": 0.04
 }

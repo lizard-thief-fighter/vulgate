@@ -1,5 +1,9 @@
 # changelog
 
+## 0.6.0
+- no rabbits in bayous
+- beaches don't fill up with turtles, peaks not with goats and frozen rivers not with polar bears
+
 ## 0.5.36
 - no sugar cane in swamps, bayous have it
 - beetroots and sweet berries on frozen peaks, no cocoa on stony peaks

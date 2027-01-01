@@ -32,7 +32,7 @@ public final class SpawnTest {
         none(helper, "minecraft:savanna", MobCategory.CREATURE, EntityType.SHEEP);
         only(helper, "minecraft:plains", MobCategory.CREATURE, EntityType.RABBIT, 8);
         none(helper, "minecraft:jungle", MobCategory.CREATURE, EntityType.RABBIT);
-        only(helper, "vulgate:bayou", MobCategory.CREATURE, EntityType.RABBIT, 4);
+        none(helper, "vulgate:bayou", MobCategory.CREATURE, EntityType.RABBIT);
         only(helper, "vulgate:snowy_tundra", MobCategory.CREATURE, EntityType.FOX, 6);
         only(helper, "minecraft:savanna", MobCategory.CREATURE, EntityType.WOLF, 8);
         none(helper, "vulgate:snowy_tundra", MobCategory.CREATURE, EntityType.GOAT);

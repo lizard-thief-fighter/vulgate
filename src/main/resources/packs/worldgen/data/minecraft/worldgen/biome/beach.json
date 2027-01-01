@@ -68,7 +68,12 @@
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {},
+  "spawn_costs": {
+    "minecraft:turtle": {
+      "energy_budget": 0.015,
+      "charge": 1.0
+    }
+  },
   "spawners": {
     "ambient": [
       {
@@ -149,5 +154,6 @@
     "water_ambient": [],
     "water_creature": []
   },
-  "temperature": 0.8
+  "temperature": 0.8,
+  "creature_spawn_probability": 0.04
 }

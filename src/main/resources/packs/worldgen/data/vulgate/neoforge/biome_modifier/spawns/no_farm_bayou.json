@@ -4,6 +4,7 @@
   "entity_types": [
     "minecraft:sheep",
     "minecraft:cow",
-    "minecraft:pig"
+    "minecraft:pig",
+    "minecraft:rabbit"
   ]
 }
