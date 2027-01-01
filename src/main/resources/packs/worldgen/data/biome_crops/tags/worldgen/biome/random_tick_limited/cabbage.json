@@ -1,11 +1,6 @@
 {
   "replace": false,
   "values": [
-    "minecraft:frozen_river",
-    "minecraft:grove",
-    "minecraft:old_growth_spruce_taiga",
-    "minecraft:snowy_beach",
-    "minecraft:snowy_taiga",
-    "minecraft:taiga"
+    "#vulgate:crop/cabbage"
   ]
 }

@@ -1,10 +1,6 @@
 {
   "replace": false,
   "values": [
-    "minecraft:meadow",
-    "minecraft:plains",
-    "minecraft:river",
-    "vulgate:tundra",
-    "minecraft:taiga"
+    "#vulgate:crop/potato"
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "vulgate:bayou",
+  "spawners": [
+    {
+      "type": "minecraft:frog",
+      "weight": 20,
+      "minCount": 2,
+      "maxCount": 5
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": [
+    "minecraft:swamp_hut"
+  ],
+  "spawn_condition": {
+    "type": "lithostitched:all_of",
+    "conditions": [
+      {
+        "type": "lithostitched:height_filter",
+        "range_type": "heightmap_relative",
+        "heightmap": "OCEAN_FLOOR_WG",
+        "permitted_range": {
+          "min_inclusive": -16,
+          "max_inclusive": 0
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 24,
+        "distance_between_points": 8,
+        "condition": {
+          "type": "lithostitched:not",
+          "condition": {
+            "type": "lithostitched:height_filter",
+            "range_type": "heightmap_relative",
+            "heightmap": "WORLD_SURFACE_WG",
+            "permitted_range": {
+              "min_inclusive": -4,
+              "max_inclusive": 4
+            }
+          }
+        },
+        "allowed_count": {
+          "min_inclusive": 0,
+          "max_inclusive": 0
+        }
+      }
+    ]
+  },
+  "append": false
+}

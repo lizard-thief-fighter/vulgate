@@ -1,5 +1,5 @@
 {
-  "feature": "vulgate:tree/walnut_small",
+  "feature": "vulgate:trees/plains/wet",
   "placement": [
     {
       "type": "nomansland:density_function_based_count",
@@ -13,7 +13,7 @@
     },
     {
       "type": "minecraft:rarity_filter",
-      "chance": 80
+      "chance": 40
     },
     {
       "type": "minecraft:in_square"

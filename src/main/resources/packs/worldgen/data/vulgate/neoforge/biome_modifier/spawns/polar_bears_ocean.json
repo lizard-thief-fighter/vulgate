@@ -1,0 +1,12 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "minecraft:frozen_ocean",
+  "spawners": [
+    {
+      "type": "minecraft:polar_bear",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:crop/rice",
+  "features": "farmersdelight:patch_wild_rice",
+  "step": "vegetal_decoration"
+}

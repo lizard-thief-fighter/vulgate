@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:snowy_taiga",
+    "minecraft:grove",
+    "vulgate:snowy_tundra"
+  ],
+  "entity_types": [
+    "minecraft:cow",
+    "minecraft:pig",
+    "minecraft:chicken"
+  ]
+}

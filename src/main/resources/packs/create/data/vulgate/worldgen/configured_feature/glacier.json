@@ -1,0 +1,21 @@
+{
+  "type": "vulgate:glacier",
+  "config": {
+    "top": "vulgate:glacier/top",
+    "keel": "vulgate:glacier/keel",
+    "waves": "vulgate:shore/wave",
+    "wave_height": 24.0,
+    "blue_height": 8.0,
+    "blend": 8.0,
+    "core": {
+      "block": {
+        "Name": "create:asurine"
+      },
+      "shell": 3,
+      "areas": "vulgate:glacier/asurine",
+      "areas_above": 0.535,
+      "windows": "vulgate:glacier/windows",
+      "windows_above": 0.35
+    }
+  }
+}

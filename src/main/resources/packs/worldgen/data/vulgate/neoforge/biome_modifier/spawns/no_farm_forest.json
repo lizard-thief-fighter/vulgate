@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:dark_forest"
+  ],
+  "entity_types": [
+    "minecraft:chicken"
+  ]
+}

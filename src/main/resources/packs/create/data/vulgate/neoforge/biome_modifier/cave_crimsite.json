@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:reference/nether/crimson",
+  "features": "vulgate:cave_crimsite",
+  "step": "underground_decoration"
+}

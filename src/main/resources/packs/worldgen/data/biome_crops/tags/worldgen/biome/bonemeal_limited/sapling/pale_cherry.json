@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "minecraft:grove",
-    "minecraft:cherry_grove"
+    "minecraft:cherry_grove",
+    "minecraft:grove"
   ]
 }

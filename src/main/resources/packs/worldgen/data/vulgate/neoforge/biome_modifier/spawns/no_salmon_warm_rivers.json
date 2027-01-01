@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "vulgate:lush_river",
+    "vulgate:arid_river"
+  ],
+  "entity_types": "minecraft:salmon"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:jungle",
+    "vulgate:cloud_forest"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:chicken",
+      "weight": 20,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:pig",
+      "weight": 15,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

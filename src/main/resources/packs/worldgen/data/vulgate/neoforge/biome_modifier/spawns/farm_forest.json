@@ -1,0 +1,33 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:dark_forest"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:sheep",
+      "weight": 12,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:pig",
+      "weight": 10,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:cow",
+      "weight": 8,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:rabbit",
+      "weight": 8,
+      "minCount": 2,
+      "maxCount": 3
+    }
+  ]
+}

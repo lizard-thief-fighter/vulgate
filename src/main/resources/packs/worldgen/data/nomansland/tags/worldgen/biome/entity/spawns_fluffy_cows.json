@@ -1,4 +1,10 @@
 {
   "replace": false,
-  "values": []
+  "values": [
+    "minecraft:taiga",
+    "minecraft:old_growth_spruce_taiga"
+  ],
+  "remove": [
+    "vulgate:lush_desert"
+  ]
 }

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:crop/potato",
+  "features": "farmersdelight:patch_wild_potatoes",
+  "step": "vegetal_decoration"
+}

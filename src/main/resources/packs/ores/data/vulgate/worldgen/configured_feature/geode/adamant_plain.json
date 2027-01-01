@@ -14,29 +14,34 @@
       "alternate_inner_layer_provider": {
         "type": "minecraft:simple_state_provider",
         "state": {
-          "Name": "minecraft:ancient_debris"
+          "Name": "minecraft:magma_block"
         }
       },
       "cannot_replace": "#minecraft:features_cannot_replace",
       "filling_provider": {
-        "type": "minecraft:simple_state_provider",
-        "state": {
-          "Name": "minecraft:air"
-        }
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "data": {
+              "Name": "minecraft:magma_block"
+            },
+            "weight": 82
+          },
+          {
+            "data": {
+              "Name": "minecraft:ancient_debris"
+            },
+            "weight": 18
+          }
+        ]
       },
       "inner_layer_provider": {
         "type": "minecraft:simple_state_provider",
         "state": {
-          "Name": "minecraft:blackstone"
+          "Name": "minecraft:magma_block"
         }
       },
       "inner_placements": [
-        {
-          "Name": "minecraft:ancient_debris"
-        },
-        {
-          "Name": "minecraft:ancient_debris"
-        },
         {
           "Name": "minecraft:ancient_debris"
         }
@@ -45,20 +50,20 @@
       "middle_layer_provider": {
         "type": "minecraft:simple_state_provider",
         "state": {
-          "Name": "minecraft:magma_block"
+          "Name": "minecraft:smooth_basalt"
         }
       },
       "outer_layer_provider": {
         "type": "minecraft:simple_state_provider",
         "state": {
-          "Name": "minecraft:smooth_basalt"
+          "Name": "minecraft:blackstone"
         }
       }
     },
     "crack": {
-      "generate_crack_chance": 0.2,
-      "base_crack_size": 1.5,
-      "crack_point_offset": 1
+      "generate_crack_chance": 0.4,
+      "base_crack_size": 2.0,
+      "crack_point_offset": 2
     },
     "distribution_points": {
       "type": "minecraft:uniform",
@@ -67,10 +72,10 @@
     },
     "invalid_blocks_threshold": 1,
     "layers": {
-      "filling": 0.5,
-      "inner_layer": 0.75,
-      "middle_layer": 2.0,
-      "outer_layer": 3.0
+      "filling": 1.2,
+      "inner_layer": 1.2,
+      "middle_layer": 2.1,
+      "outer_layer": 3.2
     },
     "max_gen_offset": 16,
     "min_gen_offset": -16,
@@ -86,7 +91,7 @@
       "max_inclusive": 2,
       "min_inclusive": 1
     },
-    "use_alternate_layer0_chance": 0.1,
-    "use_potential_placements_chance": 0.2
+    "use_alternate_layer0_chance": 0.0,
+    "use_potential_placements_chance": 0.0
   }
 }

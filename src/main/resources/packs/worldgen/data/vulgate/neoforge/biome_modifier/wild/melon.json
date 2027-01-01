@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:crop/melon",
+  "features": "vulgate:wild/melon",
+  "step": "vegetal_decoration"
+}

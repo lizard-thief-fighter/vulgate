@@ -1,0 +1,12 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "minecraft:savanna",
+  "spawners": [
+    {
+      "type": "minecraft:wolf",
+      "weight": 8,
+      "minCount": 3,
+      "maxCount": 4
+    }
+  ]
+}

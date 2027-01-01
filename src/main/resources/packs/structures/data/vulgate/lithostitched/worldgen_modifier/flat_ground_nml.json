@@ -26,13 +26,41 @@
         "condition": {
           "type": "lithostitched:not",
           "condition": {
-            "type": "lithostitched:height_filter",
-            "range_type": "heightmap_relative",
-            "heightmap": "OCEAN_FLOOR_WG",
-            "permitted_range": {
-              "min_inclusive": -3,
-              "max_inclusive": 3
-            }
+            "type": "lithostitched:all_of",
+            "conditions": [
+              {
+                "type": "lithostitched:any_of",
+                "conditions": [
+                  {
+                    "type": "lithostitched:height_filter",
+                    "range_type": "absolute",
+                    "heightmap": "OCEAN_FLOOR_WG",
+                    "permitted_range": {
+                      "min_inclusive": 63,
+                      "max_inclusive": 320
+                    }
+                  },
+                  {
+                    "type": "lithostitched:height_filter",
+                    "range_type": "absolute",
+                    "heightmap": "WORLD_SURFACE_WG",
+                    "permitted_range": {
+                      "min_inclusive": -2032,
+                      "max_inclusive": 62
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "lithostitched:height_filter",
+                "range_type": "heightmap_relative",
+                "heightmap": "OCEAN_FLOOR_WG",
+                "permitted_range": {
+                  "min_inclusive": -3,
+                  "max_inclusive": 3
+                }
+              }
+            ]
           }
         },
         "allowed_count": {

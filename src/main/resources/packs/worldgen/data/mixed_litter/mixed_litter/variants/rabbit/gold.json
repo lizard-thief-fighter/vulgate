@@ -1,0 +1,14 @@
+{
+  "type": "mixed_litter:simple_texture",
+  "group": "mixed_litter:remodeled_rabbits",
+  "conditions": {
+    "entity_predicate": {
+      "location": {
+        "biomes": "#vulgate:spawns/gold_rabbits"
+      }
+    }
+  },
+  "arguments": {
+    "texture": "mixed_litter:rabbit/rabbit_gold"
+  }
+}

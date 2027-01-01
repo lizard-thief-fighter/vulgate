@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "vulgate:bayou",
+  "entity_types": [
+    "minecraft:sheep",
+    "minecraft:cow",
+    "minecraft:pig"
+  ]
+}

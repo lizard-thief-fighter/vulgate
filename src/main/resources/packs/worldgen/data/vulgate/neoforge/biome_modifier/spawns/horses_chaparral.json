@@ -1,0 +1,12 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "vulgate:chaparral",
+  "spawners": [
+    {
+      "type": "minecraft:horse",
+      "weight": 4,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

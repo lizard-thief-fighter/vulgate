@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#vulgate:crop_group/taiga",
+    "#vulgate:crop_group/forest",
+    "minecraft:swamp",
+    "minecraft:jagged_peaks",
+    "minecraft:lush_caves"
+  ]
+}

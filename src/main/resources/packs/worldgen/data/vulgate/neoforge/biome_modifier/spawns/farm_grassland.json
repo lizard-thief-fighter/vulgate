@@ -1,0 +1,36 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:old_growth_birch_forest",
+    "vulgate:chaparral"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:cow",
+      "weight": 12,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:pig",
+      "weight": 10,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:chicken",
+      "weight": 10,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:rabbit",
+      "weight": 8,
+      "minCount": 2,
+      "maxCount": 3
+    }
+  ]
+}

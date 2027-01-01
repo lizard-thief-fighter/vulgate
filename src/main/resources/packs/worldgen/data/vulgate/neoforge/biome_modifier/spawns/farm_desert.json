@@ -1,0 +1,20 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:desert"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:rabbit",
+      "weight": 4,
+      "minCount": 2,
+      "maxCount": 3
+    },
+    {
+      "type": "minecraft:chicken",
+      "weight": 3,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

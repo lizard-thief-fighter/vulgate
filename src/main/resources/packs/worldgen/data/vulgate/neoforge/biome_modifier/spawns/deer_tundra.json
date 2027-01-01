@@ -1,0 +1,12 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "vulgate:tundra",
+  "spawners": [
+    {
+      "type": "nomansland:deer",
+      "weight": 5,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

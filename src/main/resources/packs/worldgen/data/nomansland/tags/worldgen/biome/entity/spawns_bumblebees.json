@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "vulgate:chaparral"
+    "vulgate:chaparral",
+    "minecraft:meadow",
+    "minecraft:plains"
   ]
 }

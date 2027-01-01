@@ -1,11 +1,11 @@
 {
   "replace": false,
   "values": [
-    "minecraft:swamp",
-    "vulgate:bayou",
     "minecraft:jungle",
-    "vulgate:cloud_forest",
+    "minecraft:swamp",
     "vulgate:arid_river",
+    "vulgate:bayou",
+    "vulgate:cloud_forest",
     "vulgate:lush_river"
   ]
 }

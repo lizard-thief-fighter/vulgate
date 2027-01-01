@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:cache_2d",
+  "argument": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:spline",
+      "spline": {
+        "coordinate": "minecraft:overworld/noise_router/temperature",
+        "points": [
+          {
+            "location": -0.575,
+            "derivative": 0,
+            "value": 1.0
+          },
+          {
+            "location": -0.553,
+            "derivative": 0,
+            "value": 0.0
+          }
+        ]
+      }
+    },
+    "argument2": {
+      "type": "minecraft:spline",
+      "spline": {
+        "coordinate": "minecraft:overworld/noise_router/continents",
+        "points": [
+          {
+            "location": -0.235,
+            "derivative": 0,
+            "value": 1.0
+          },
+          {
+            "location": -0.19,
+            "derivative": 0,
+            "value": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

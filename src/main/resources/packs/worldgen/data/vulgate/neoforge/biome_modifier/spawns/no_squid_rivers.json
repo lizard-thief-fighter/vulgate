@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "vulgate:lush_river",
+    "vulgate:arid_river"
+  ],
+  "entity_types": "minecraft:squid"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:reference/nether/soul",
+  "features": "vulgate:boulder/basalt",
+  "step": "underground_decoration"
+}

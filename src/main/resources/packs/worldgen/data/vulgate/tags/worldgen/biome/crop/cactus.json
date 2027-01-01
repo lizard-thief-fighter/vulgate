@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#vulgate:crop_group/desert",
+    "#vulgate:crop_group/grassland"
+  ]
+}

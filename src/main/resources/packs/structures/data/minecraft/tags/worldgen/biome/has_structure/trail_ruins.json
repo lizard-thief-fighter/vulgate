@@ -6,6 +6,9 @@
     "minecraft:plains",
     "minecraft:desert",
     "minecraft:badlands",
-    "minecraft:swamp"
+    "minecraft:swamp",
+    "minecraft:forest",
+    "vulgate:cloud_forest",
+    "minecraft:grove"
   ]
 }

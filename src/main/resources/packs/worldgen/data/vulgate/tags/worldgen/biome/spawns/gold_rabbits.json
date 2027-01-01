@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_desert",
+    "minecraft:badlands",
+    "minecraft:wooded_badlands"
+  ]
+}

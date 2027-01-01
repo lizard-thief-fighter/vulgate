@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#vulgate:crop_group/jungle",
+    "minecraft:cherry_grove",
+    "minecraft:stony_shore"
+  ]
+}

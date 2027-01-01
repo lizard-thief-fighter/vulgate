@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:reference/nether/wastes",
+  "features": "vulgate:boulder/blackstone",
+  "step": "underground_decoration"
+}

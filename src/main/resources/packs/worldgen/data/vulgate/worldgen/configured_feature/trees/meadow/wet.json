@@ -3,22 +3,22 @@
   "config": {
     "features": [
       {
-        "chance": 0.7,
+        "chance": 0.33,
         "feature": {
-          "feature": "vulgate:tree/birch_small",
+          "feature": "vulgate:tree/birch_bees",
           "placement": []
         }
       },
       {
-        "chance": 0.6667,
+        "chance": 0.7761,
         "feature": {
-          "feature": "vulgate:tree/birch_large",
+          "feature": "vulgate:tree/birch_small",
           "placement": []
         }
       }
     ],
     "default": {
-      "feature": "vulgate:tree/birch_bees",
+      "feature": "vulgate:tree/birch_large",
       "placement": []
     }
   }

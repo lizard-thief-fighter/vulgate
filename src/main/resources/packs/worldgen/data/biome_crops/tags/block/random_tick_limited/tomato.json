@@ -12,6 +12,14 @@
     {
       "id": "farmersdelight:tomatoes_on_rope",
       "required": false
+    },
+    {
+      "id": "supplementaries:rope_tomatoes",
+      "required": false
+    },
+    {
+      "id": "supplementaries:stick_tomatoes",
+      "required": false
     }
   ]
 }

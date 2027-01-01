@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:crop/carrot",
+  "features": "farmersdelight:patch_wild_carrots",
+  "step": "vegetal_decoration"
+}

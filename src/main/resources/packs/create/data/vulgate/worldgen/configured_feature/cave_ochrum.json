@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "infernalexp"
+    }
+  ],
+  "type": "vulgate:cave_patches",
+  "config": {
+    "biomes": "infernalexp:glowstone_canyon",
+    "replaceable": "infernalexp:dullstone",
+    "patches": "vulgate:cave/ochrum",
+    "core": {
+      "block": {
+        "Name": "create:ochrum"
+      }
+    },
+    "core_above": 0.455,
+    "rim": {
+      "block": {
+        "Name": "infernalexp:dimstone"
+      }
+    },
+    "rim_above": 0.335,
+    "cover": 6,
+    "min_y": 33,
+    "depth": 2,
+    "floors": false
+  }
+}

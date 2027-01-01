@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:spline",
+  "spline": {
+    "coordinate": "vulgate:climate/vegetation",
+    "points": [
+      {
+        "location": 0,
+        "value": 0.0,
+        "derivative": 0.0
+      },
+      {
+        "location": 0.06,
+        "value": 24.0,
+        "derivative": 0.0
+      },
+      {
+        "location": 0.1,
+        "value": 24.0,
+        "derivative": 0.0
+      },
+      {
+        "location": 0.15,
+        "value": 0.0,
+        "derivative": 0.0
+      }
+    ]
+  }
+}

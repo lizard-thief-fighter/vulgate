@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:desert"
+  ],
+  "entity_types": [
+    "minecraft:sheep",
+    "minecraft:cow",
+    "minecraft:pig"
+  ]
+}

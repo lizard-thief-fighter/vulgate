@@ -1,8 +1,7 @@
 {
   "replace": false,
   "values": [
-    "minecraft:taiga",
-    "minecraft:old_growth_birch_forest",
-    "minecraft:jagged_peaks"
+    "minecraft:jagged_peaks",
+    "minecraft:taiga"
   ]
 }

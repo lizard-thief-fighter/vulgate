@@ -1,0 +1,104 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "biomes": "#vulgate:has_ore/zinc",
+  "sample_biome_at_surface": false,
+  "probability": 1.0,
+  "generation_order": 10,
+  "spacing": 112,
+  "separation": 32,
+  "radius": 10,
+  "min_height": {
+    "type": "constant",
+    "value": {
+      "absolute": -38
+    }
+  },
+  "max_height": {
+    "type": "constant",
+    "value": {
+      "absolute": -10
+    }
+  },
+  "vein_radius": {
+    "type": "constant",
+    "value": 3.5
+  },
+  "inverted": false,
+  "target_condition": {
+    "type": "matching_blocks",
+    "blocks": [
+      "minecraft:stone",
+      "minecraft:deepslate",
+      "minecraft:granite",
+      "minecraft:diorite",
+      "minecraft:andesite",
+      "minecraft:tuff",
+      "minecraft:calcite",
+      "minecraft:dripstone_block",
+      "minecraft:smooth_sandstone",
+      "minecraft:smooth_red_sandstone"
+    ]
+  },
+  "filler": {
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "create:zinc_ore"
+          },
+          "weight": 50
+        },
+        {
+          "data": {
+            "Name": "minecraft:stone"
+          },
+          "weight": 50
+        }
+      ]
+    },
+    "probability": 1.0,
+    "incoherence": 4.0,
+    "replacements": {
+      "create:zinc_ore": {
+        "minecraft:stone": "create:zinc_ore",
+        "minecraft:deepslate": "create:deepslate_zinc_ore",
+        "minecraft:granite": "vulgate:granite_zinc_ore",
+        "minecraft:diorite": "vulgate:diorite_zinc_ore",
+        "minecraft:andesite": "vulgate:andesite_zinc_ore",
+        "minecraft:tuff": "vulgate:tuff_zinc_ore",
+        "minecraft:calcite": "vulgate:calcite_zinc_ore",
+        "minecraft:dripstone_block": "vulgate:dripstone_zinc_ore",
+        "minecraft:smooth_sandstone": "vulgate:smooth_sandstone_zinc_ore",
+        "minecraft:smooth_red_sandstone": "vulgate:smooth_red_sandstone_zinc_ore"
+      },
+      "minecraft:stone": {
+        "minecraft:stone": "minecraft:stone",
+        "minecraft:deepslate": "minecraft:deepslate",
+        "minecraft:granite": "minecraft:granite",
+        "minecraft:diorite": "minecraft:diorite",
+        "minecraft:andesite": "minecraft:andesite",
+        "minecraft:tuff": "minecraft:tuff",
+        "minecraft:calcite": "minecraft:calcite",
+        "minecraft:dripstone_block": "minecraft:dripstone_block",
+        "minecraft:smooth_sandstone": "minecraft:smooth_sandstone",
+        "minecraft:smooth_red_sandstone": "minecraft:smooth_red_sandstone"
+      }
+    }
+  },
+  "core": {
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "create:raw_zinc_block"
+      }
+    },
+    "probability": 1.0,
+    "incoherence": 0.2
+  }
+}

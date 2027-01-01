@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#vulgate:crop_group/snowy",
+    "#vulgate:crop_group/taiga",
+    "minecraft:beach",
+    "minecraft:snowy_beach",
+    "minecraft:frozen_peaks"
+  ]
+}

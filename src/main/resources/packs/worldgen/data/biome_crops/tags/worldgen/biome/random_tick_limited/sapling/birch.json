@@ -1,12 +1,11 @@
 {
   "replace": false,
   "values": [
-    "minecraft:old_growth_birch_forest",
     "minecraft:forest",
-    "minecraft:dark_forest",
     "minecraft:meadow",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:stony_peaks",
     "minecraft:stony_shore",
-    "vulgate:cloud_forest",
-    "minecraft:stony_peaks"
+    "vulgate:cloud_forest"
   ]
 }

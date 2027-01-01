@@ -1,0 +1,25 @@
+{
+  "type": "vulgate:cave_patches",
+  "config": {
+    "biomes": "#vulgate:reference/nether/crimson",
+    "replaceable": "minecraft:netherrack",
+    "patches": "vulgate:cave/crimsite",
+    "core": {
+      "block": {
+        "Name": "create:crimsite"
+      }
+    },
+    "core_above": 0.43,
+    "rim": {
+      "block": {
+        "Name": "create:crimsite"
+      }
+    },
+    "rim_above": 0.43,
+    "cover": 6,
+    "min_y": 33,
+    "depth": 3,
+    "floors": false,
+    "stretch": 8.0
+  }
+}

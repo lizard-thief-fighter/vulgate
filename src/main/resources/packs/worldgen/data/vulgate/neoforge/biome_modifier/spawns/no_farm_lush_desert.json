@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "vulgate:lush_desert"
+  ],
+  "entity_types": [
+    "minecraft:sheep"
+  ]
+}

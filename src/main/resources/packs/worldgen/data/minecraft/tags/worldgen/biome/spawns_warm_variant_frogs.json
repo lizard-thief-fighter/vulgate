@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "vulgate:bayou"
+    "vulgate:bayou",
+    "vulgate:lush_desert"
   ]
 }

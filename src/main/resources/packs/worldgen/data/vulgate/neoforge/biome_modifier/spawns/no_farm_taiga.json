@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "vulgate:tundra"
+  ],
+  "entity_types": [
+    "minecraft:pig",
+    "minecraft:chicken"
+  ]
+}

@@ -3,7 +3,6 @@
   "structures": [
     "minecraft:pillager_outpost",
     "minecraft:desert_pyramid",
-    "minecraft:swamp_hut",
     "minecraft:mansion"
   ],
   "spawn_condition": {
@@ -15,6 +14,41 @@
         "heightmap": "OCEAN_FLOOR_WG",
         "permitted_range": {
           "min_inclusive": -16,
+          "max_inclusive": 0
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 24,
+        "distance_between_points": 12,
+        "condition": {
+          "type": "lithostitched:not",
+          "condition": {
+            "type": "lithostitched:any_of",
+            "conditions": [
+              {
+                "type": "lithostitched:height_filter",
+                "range_type": "absolute",
+                "heightmap": "OCEAN_FLOOR_WG",
+                "permitted_range": {
+                  "min_inclusive": 63,
+                  "max_inclusive": 320
+                }
+              },
+              {
+                "type": "lithostitched:height_filter",
+                "range_type": "absolute",
+                "heightmap": "WORLD_SURFACE_WG",
+                "permitted_range": {
+                  "min_inclusive": -2032,
+                  "max_inclusive": 62
+                }
+              }
+            ]
+          }
+        },
+        "allowed_count": {
+          "min_inclusive": 0,
           "max_inclusive": 0
         }
       },

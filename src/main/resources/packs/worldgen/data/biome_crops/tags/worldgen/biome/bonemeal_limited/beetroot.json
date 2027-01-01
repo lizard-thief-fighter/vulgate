@@ -1,14 +1,6 @@
 {
   "replace": false,
   "values": [
-    "minecraft:cherry_grove",
-    "minecraft:dark_forest",
-    "minecraft:forest",
-    "minecraft:jagged_peaks",
-    "minecraft:frozen_peaks",
-    "minecraft:meadow",
-    "minecraft:old_growth_spruce_taiga",
-    "minecraft:swamp",
-    "minecraft:taiga"
+    "#vulgate:crop/beetroot"
   ]
 }

@@ -3,23 +3,30 @@
   "config": {
     "features": [
       {
-        "chance": 0.445,
+        "chance": 0.02,
+        "feature": {
+          "feature": "vulgate:tree/walnut_bees",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1633,
+        "feature": {
+          "feature": "vulgate:tree/walnut_large",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1463,
+        "feature": {
+          "feature": "vulgate:tree/oak_large",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4286,
         "feature": {
           "feature": "vulgate:tree/oak_small",
-          "placement": []
-        }
-      },
-      {
-        "chance": 0.009,
-        "feature": {
-          "feature": "vulgate:tree/oak_bees",
-          "placement": []
-        }
-      },
-      {
-        "chance": 0.5455,
-        "feature": {
-          "feature": "vulgate:tree/birch_small",
           "placement": []
         }
       }

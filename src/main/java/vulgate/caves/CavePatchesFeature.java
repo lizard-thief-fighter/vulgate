@@ -62,9 +62,9 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
             top = Math.max(top, roof[i]);
         }
         if (!config.reaches(chunk, roof)) return false;
-        Grid patches = new Grid(state.getOrCreateNoise(config.patches), chunk);
-        Grid icicleNoise = icicles == null ? null : new Grid(state.getOrCreateNoise(icicles.noise), chunk);
-        byte[] columns = new byte[18 * 18];
+        Grid patches = new Grid(state.getOrCreateNoise(config.patches), chunk, config.stretch);
+        Grid icicleNoise = icicles == null ? null : new Grid(state.getOrCreateNoise(icicles.noise), chunk, 1);
+        byte[] columns = new byte[24 * 24];
         int minX = chunk.getPos().getMinBlockX();
         int minZ = chunk.getPos().getMinBlockZ();
         BlockPos.MutableBlockPos open = new BlockPos.MutableBlockPos();
@@ -83,8 +83,14 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
                     if (!isOpen(here)) continue;
                     open.set(minX + (i & 15), y, minZ + (i >> 4));
                     for (Direction side : Direction.values()) {
-                        wall.setWithOffset(open, side);
-                        placed |= cover(level, chunk, config, patches, columns, wall);
+                        if (side == Direction.DOWN && !config.floors) continue;
+                        int depth = config.depth > 2 && random.nextBoolean() ? config.depth - 1 : config.depth;
+                        wall.set(open);
+                        for (int d = 0; d < depth; d++) {
+                            wall.move(side);
+                            if (cover(level, chunk, config, patches, columns, wall)) placed = true;
+                            else if (level.isOutsideBuildHeight(wall) || !config.paints(read(level, chunk, wall))) break;
+                        }
                     }
                     if (icicles != null && here.isAir()) placed |= hang(level, chunk, config, icicles, icicleNoise, random, columns, open, wall);
                 }
@@ -101,6 +107,7 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
         if (pos.getY() < config.minY || level.isOutsideBuildHeight(pos) || !read(level, chunk, pos).is(config.replaceable)) return false;
         double value = noise.at(pos);
         if (value < config.rimAbove || !config.inBiome(level, chunk, columns, pos)) return false;
+        if (!config.floors && isOpen(read(level, chunk, pos.above()))) return false;
         Skin skin = value < config.coreAbove ? config.rim : config.center.isPresent() && value >= config.centerAbove ? config.center.get() : config.core;
         level.setBlock(pos, skin.at(level, pos), Block.UPDATE_CLIENTS);
         return true;
@@ -123,13 +130,15 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
 
     private static final class Grid {
         private final NormalNoise noise;
+        private final double stretch;
         private final int x;
         private final int y;
         private final int z;
         private final double[] values;
 
-        private Grid(NormalNoise noise, ChunkAccess chunk) {
+        private Grid(NormalNoise noise, ChunkAccess chunk, double stretch) {
             this.noise = noise;
+            this.stretch = stretch;
             x = chunk.getPos().getMinBlockX() - 4;
             y = chunk.getMinBuildHeight() - 4;
             z = chunk.getPos().getMinBlockZ() - 4;
@@ -140,7 +149,7 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
         private double corner(int i, int j, int k) {
             int index = (j * 7 + k) * 7 + i;
             double value = values[index];
-            if (value != value) values[index] = value = noise.getValue(x + i * 4, y + j * 4, z + k * 4);
+            if (value != value) values[index] = value = noise.getValue((x + i * 4) / stretch, y + j * 4, (z + k * 4) / stretch);
             return value;
         }
 
@@ -184,7 +193,8 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
     public record Config(HolderSet<Biome> biomes, boolean belowBiome, HolderSet<Block> replaceable,
                          ResourceKey<NormalNoise.NoiseParameters> patches, Optional<Skin> center, double centerAbove,
                          Skin core, double coreAbove, Skin rim, double rimAbove,
-                         Optional<Icicles> icicles, int cover, int minY) implements FeatureConfiguration {
+                         Optional<Icicles> icicles, int cover, int minY,
+                         int depth, boolean floors, double stretch) implements FeatureConfiguration {
         private static final Codec<Config> CODEC = RecordCodecBuilder.create(instance -> instance.group(
                 RegistryCodecs.homogeneousList(Registries.BIOME).fieldOf("biomes").forGetter(Config::biomes),
                 Codec.BOOL.optionalFieldOf("below_biome", false).forGetter(Config::belowBiome),
@@ -198,8 +208,15 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
                 Codec.DOUBLE.fieldOf("rim_above").forGetter(Config::rimAbove),
                 Icicles.CODEC.optionalFieldOf("icicles").forGetter(Config::icicles),
                 Codec.INT.fieldOf("cover").forGetter(Config::cover),
-                Codec.INT.fieldOf("min_y").forGetter(Config::minY)
+                Codec.INT.fieldOf("min_y").forGetter(Config::minY),
+                Codec.intRange(1, 4).optionalFieldOf("depth", 1).forGetter(Config::depth),
+                Codec.BOOL.optionalFieldOf("floors", true).forGetter(Config::floors),
+                Codec.DOUBLE.optionalFieldOf("stretch", 1.0).forGetter(Config::stretch)
         ).apply(instance, Config::new));
+
+        private boolean paints(BlockState state) {
+            return state.is(core.block.getBlock()) || state.is(rim.block.getBlock()) || center.isPresent() && state.is(center.get().block.getBlock());
+        }
 
         private boolean reaches(ChunkAccess chunk, int[] roof) {
             if (!belowBiome) {
@@ -219,7 +236,7 @@ public final class CavePatchesFeature extends Feature<CavePatchesFeature.Config>
 
         private boolean inBiome(WorldGenLevel level, ChunkAccess chunk, byte[] columns, BlockPos pos) {
             if (!belowBiome) return biomes.contains(level.getBiome(pos));
-            int column = (pos.getZ() - chunk.getPos().getMinBlockZ() + 1) * 18 + pos.getX() - chunk.getPos().getMinBlockX() + 1;
+            int column = (pos.getZ() - chunk.getPos().getMinBlockZ() + 4) * 24 + pos.getX() - chunk.getPos().getMinBlockX() + 4;
             if (columns[column] == 0) {
                 int surface = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, pos.getX(), pos.getZ());
                 columns[column] = (byte) (biomes.contains(level.getBiome(pos.atY(surface))) ? 1 : 2);

@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      {
+        "type": "neoforge:not",
+        "value": "#vulgate:crop/pumpkin"
+      }
+    ]
+  },
+  "features": "minecraft:patch_pumpkin"
+}

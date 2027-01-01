@@ -28,7 +28,7 @@
   },
   "features": [
     [
-      "vulgate:boulder/copper_mossy"
+      "vulgate:boulder/mossy"
     ],
     [
       "minecraft:lake_lava_underground",
@@ -78,7 +78,6 @@
       "minecraft:patch_grass_forest",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
-      "minecraft:patch_berry_common",
       "vulgate:flower/dark_forest_mix"
     ],
     [

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#vulgate:crop_group/forest",
+    "#vulgate:crop_group/grassland",
+    "minecraft:river"
+  ]
+}

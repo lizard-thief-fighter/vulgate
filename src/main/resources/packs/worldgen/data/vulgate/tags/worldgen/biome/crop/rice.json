@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#vulgate:crop_group/grassland",
+    "#vulgate:crop_group/jungle",
+    "minecraft:swamp",
+    "minecraft:stony_peaks"
+  ]
+}

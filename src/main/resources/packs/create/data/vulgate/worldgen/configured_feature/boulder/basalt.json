@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:geode",
+  "config": {
+    "blocks": {
+      "alternate_inner_layer_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:smooth_basalt"
+        }
+      },
+      "cannot_replace": "#minecraft:features_cannot_replace",
+      "filling_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "create:asurine"
+        }
+      },
+      "inner_layer_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:smooth_basalt"
+        }
+      },
+      "inner_placements": [
+        {
+          "Name": "minecraft:smooth_basalt"
+        }
+      ],
+      "invalid_blocks": "#minecraft:geode_invalid_blocks",
+      "middle_layer_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:smooth_basalt"
+        }
+      },
+      "outer_layer_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:smooth_basalt"
+        }
+      }
+    },
+    "crack": {
+      "generate_crack_chance": 0.2,
+      "base_crack_size": 2.5,
+      "crack_point_offset": 2
+    },
+    "distribution_points": 3,
+    "invalid_blocks_threshold": 0,
+    "layers": {
+      "filling": 0.62,
+      "inner_layer": 0.1,
+      "middle_layer": 0.3,
+      "outer_layer": 0.6
+    },
+    "max_gen_offset": 12,
+    "min_gen_offset": -12,
+    "noise_multiplier": 0.015,
+    "outer_wall_distance": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    },
+    "point_offset": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    },
+    "use_alternate_layer0_chance": 0,
+    "use_potential_placements_chance": 0
+  }
+}

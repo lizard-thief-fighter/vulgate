@@ -1,0 +1,28 @@
+{
+  "type": "vulgate:ringed_pool",
+  "config": {
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 8
+    },
+    "fit": 0.5,
+    "rim": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:calcite"
+      }
+    },
+    "floor": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:clay"
+      }
+    },
+    "plant": {
+      "feature": "minecraft:dripleaf",
+      "placement": []
+    },
+    "plant_chance": 0.12
+  }
+}

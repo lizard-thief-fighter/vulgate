@@ -1,5 +1,104 @@
 # changelog
 
+## 0.5.36
+- no sugar cane in swamps, bayous have it
+- beetroots and sweet berries on frozen peaks, no cocoa on stony peaks
+
+## 0.5.35
+- sugar cane, melons, pumpkins, cactus and bamboo have their own biomes too, and the wild ones moved there
+- pitcher plants grow wild in jungles, one makes two pods
+- freshwater cod back in swamps and bayous
+
+## 0.5.34
+- farm animals have their own regions: sheep in the snow, sheep and cows in taigas, chickens, pigs and cows in grasslands, chickens in deserts, chickens and pigs in jungles. forests have everything but chickens. rabbits are everywhere except jungles
+- swamps and bayous have frogs, geese and rabbits, bayous chickens too, no more cows and sheep stuck in the mud
+- fish fit their water: salmon in cold rivers, bass in the middle, tropical fish in warm ones
+- deer in meadows and tundra, foxes in both tundras, wild horses in chaparral, llamas in meadows and cherry groves
+- polar bears live on the glaciers
+- more animal looks: shaggy cows in taigas, wild pigs in forests, warthogs in chaparral, gold rabbits in badlands, forest foxes, largemouth bass, flamingos on arid rivers
+- no squid in rivers, no goats in the flat snowy tundra, smaller wolf packs in savannas
+- chickens and rabbits can actually spawn on sand and terracotta
+- dispensers can't bone meal crops in the wrong biome
+
+## 0.5.33
+- forests come in three kinds now: dry and autumny, oak and birch, and damp walnut and oak. big trees in all of them
+- bees in plains, chaparral and more of the forests, lots of them in the wetter old growth birch
+
+## 0.5.32
+- every crop has two biome groups now, where it grows and where the wild ones spawn (growing needs the biome crops mod)
+- big mushrooms, big fungi, chorus, kelp and nether wart only grow in their own biomes too, same mod needed
+- flax is cotton now
+- wild cabbages and beetroots aren't only on beaches anymore
+
+## 0.5.31
+- only 1 in 5 orestone boulders is cracked open now, it was all of them
+
+## 0.5.30
+- trail ruins in forests, cloud forests and groves too
+
+## 0.5.29
+- a lot more orestone boulders, about the same amount of orestone in every biome that has them
+
+## 0.5.28
+- mega spruces are back to their old height
+- tall spruces and pines are 5 blocks shorter again, and the pines are narrower
+
+## 0.5.27
+- tall pines have the same leaf shape as the tall spruces
+
+## 0.5.26
+- tall spruces and pines are about 10 blocks taller, same width. frosted ones too
+
+## 0.5.25
+- new layers for all geodes. diamond, emerald and debris ones have a solid core with the ore mixed in, about as much as before
+- debris and emerald geodes are cracked open more often, amethyst and quartz ones less
+
+## 0.5.24
+- glaciers get a lot taller further out in the frozen ocean
+- no more waterfalls coming out of the glaciers
+- menhirs, creeper monuments, desert wells and outposts stay away from water now, villages mostly do
+
+## 0.5.23
+- asurine glaciers are rare now, most are just ice
+- less veridium in lush caves, a lot of the clay patches are only clay
+- less ochrum in glowstone canyons
+
+## 0.5.22
+- glaciers are blue ice at the bottom and fade into packed ice, the line goes up and down like on the stony shores
+- clear ice on the asurine ones is one block thick, asurine right behind it
+- ice in frozen oceans doesn't melt in the sun anymore, torches still work
+- no more bits of snow on the glacier sides, snow goes right up to the edge on top
+
+## 0.5.21
+- a lot less crimsite in crimson forests, about a quarter of before
+
+## 0.5.20
+- glaciers redone: big broken up plateaus with canyons you can sail through, smaller pointy ones around them
+- they're flat ish on top now, w/ cracks and ridges
+- no more vanilla icebergs
+- stony shore bands sit higher and wave a lot more
+
+## 0.5.19
+- small ore veins in the prime biomes of copper, iron, zinc and lead, and gold, iron and zinc in the nether. ore on the outside, raw ore blocks in the middle
+- raw ore blocks drop 9 raw ore, silk touch keeps the block
+
+## 0.5.18
+- frozen oceans have actual glaciers now, a lot wider and without holes in them
+- some of them are asurine inside, look for the clear ice
+- lush cave pools are flat with a limestone rim instead of clay terraces
+
+## 0.5.17
+- more orestone boulders: asurine in basalt ones in soul sand valleys, crimsite in banded terracotta ones in low badlands, ochrum in blackstone ones around the nether wastes
+- crimsite bands along crimson forest walls and ceilings
+- veridium ringed with clay in lush caves
+- ochrum ringed with dimstone in glowstone canyons (infernal expansion)
+- orestone boulders are smaller, about 30 orestone each, w/ a crack in the shell
+
+## 0.5.16
+- boulders are a shell around create orestones now: veridium in mossy ones, crimsite in jungles, asurine in groves. no ore in them anymore
+- orestones only give 1% crushed metal, cut and polished ones too
+- no more giant orestone veins
+
 ## 0.5.15
 - cleaned up the worldgen files, nothing looks different
 

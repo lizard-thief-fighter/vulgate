@@ -1,0 +1,21 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:badlands",
+    "minecraft:wooded_badlands"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:rabbit",
+      "weight": 10,
+      "minCount": 2,
+      "maxCount": 3
+    },
+    {
+      "type": "minecraft:chicken",
+      "weight": 6,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

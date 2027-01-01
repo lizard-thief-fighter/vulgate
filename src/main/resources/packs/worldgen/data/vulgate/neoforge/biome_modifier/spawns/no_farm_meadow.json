@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:meadow",
+    "minecraft:cherry_grove"
+  ],
+  "entity_types": [
+    "minecraft:chicken"
+  ]
+}

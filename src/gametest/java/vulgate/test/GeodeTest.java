@@ -9,6 +9,8 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.levelgen.feature.configurations.GeodeConfiguration;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
@@ -25,10 +27,11 @@ public final class GeodeTest {
         }
         var feature = level.registryAccess().registryOrThrow(Registries.CONFIGURED_FEATURE).get(ResourceLocation.parse(geode));
         helper.assertTrue(feature != null, "missing " + geode);
+        BlockState outer = ((GeodeConfiguration) feature.config()).geodeBlockSettings.outerLayerProvider.getState(RandomSource.create(1), center);
         boolean placed = feature.place(level, level.getChunkSource().getGenerator(), RandomSource.create(7), center);
         int shell = 0;
         for (BlockPos pos : BlockPos.betweenClosed(center.offset(-8, -8, -8), center.offset(16, 16, 16))) {
-            if (level.getBlockState(pos).is(Blocks.SMOOTH_BASALT)) shell++;
+            if (level.getBlockState(pos).equals(outer)) shell++;
             level.setBlock(pos, Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE);
         }
         helper.assertTrue(placed == shell > 0, geode + " reported " + placed + " with a shell of " + shell);

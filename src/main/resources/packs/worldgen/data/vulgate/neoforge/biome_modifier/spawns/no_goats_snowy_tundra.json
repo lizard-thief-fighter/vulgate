@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "vulgate:snowy_tundra",
+  "entity_types": "minecraft:goat"
+}

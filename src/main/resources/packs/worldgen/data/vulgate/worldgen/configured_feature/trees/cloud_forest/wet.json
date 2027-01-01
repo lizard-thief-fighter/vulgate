@@ -3,21 +3,28 @@
   "config": {
     "features": [
       {
-        "chance": 0.35,
+        "chance": 0.02,
+        "feature": {
+          "feature": "vulgate:tree/walnut_bees",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.3469,
         "feature": {
           "feature": "vulgate:tree/willow_large",
           "placement": []
         }
       },
       {
-        "chance": 0.2308,
+        "chance": 0.2344,
         "feature": {
           "feature": "vulgate:tree/willow_small",
           "placement": []
         }
       },
       {
-        "chance": 0.66,
+        "chance": 0.6531,
         "feature": {
           "feature": "vulgate:tree/walnut_large",
           "placement": []

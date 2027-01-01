@@ -1,0 +1,65 @@
+{
+  "feature": "vulgate:boulder/terracotta",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 3,
+            "weight": 94
+          },
+          {
+            "data": 4,
+            "weight": 6
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "nomansland:height_filter",
+      "height_min": 64,
+      "height_max": 105
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "allowed_search_condition": {
+        "type": "minecraft:true"
+      },
+      "direction_of_search": "down",
+      "max_steps": 6,
+      "target_condition": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:red_sand",
+          "minecraft:red_sandstone",
+          "minecraft:terracotta",
+          "minecraft:orange_terracotta",
+          "minecraft:yellow_terracotta",
+          "minecraft:brown_terracotta",
+          "minecraft:white_terracotta",
+          "minecraft:light_gray_terracotta",
+          "minecraft:red_terracotta",
+          "minecraft:grass_block",
+          "minecraft:coarse_dirt"
+        ],
+        "offset": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

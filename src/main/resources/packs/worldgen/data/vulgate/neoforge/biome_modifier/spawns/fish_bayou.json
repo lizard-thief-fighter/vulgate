@@ -1,0 +1,18 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "vulgate:bayou",
+  "spawners": [
+    {
+      "type": "nomansland:billhook_bass",
+      "weight": 15,
+      "minCount": 1,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:tropical_fish",
+      "weight": 5,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

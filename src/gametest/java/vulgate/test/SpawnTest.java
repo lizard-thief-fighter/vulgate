@@ -7,9 +7,12 @@ import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.random.WeightedRandomList;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.level.biome.MobSpawnSettings.SpawnerData;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.event.EventHooks;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
@@ -23,7 +26,25 @@ public final class SpawnTest {
     public static void spawnsFollowTheBiome(GameTestHelper helper) {
         only(helper, "minecraft:desert", MobCategory.CREATURE, EntityType.CAMEL, 3);
         only(helper, "vulgate:arid_river", MobCategory.MONSTER, EntityType.DROWNED, 27);
-        only(helper, "minecraft:savanna", MobCategory.CREATURE, EntityType.PIG, 3);
+        only(helper, "minecraft:savanna", MobCategory.CREATURE, EntityType.PIG, 10);
+        only(helper, "minecraft:taiga", MobCategory.CREATURE, EntityType.COW, 12);
+        only(helper, "minecraft:snowy_taiga", MobCategory.CREATURE, EntityType.SHEEP, 14);
+        none(helper, "minecraft:savanna", MobCategory.CREATURE, EntityType.SHEEP);
+        only(helper, "minecraft:plains", MobCategory.CREATURE, EntityType.RABBIT, 8);
+        none(helper, "minecraft:jungle", MobCategory.CREATURE, EntityType.RABBIT);
+        only(helper, "vulgate:bayou", MobCategory.CREATURE, EntityType.RABBIT, 4);
+        only(helper, "vulgate:snowy_tundra", MobCategory.CREATURE, EntityType.FOX, 6);
+        only(helper, "minecraft:savanna", MobCategory.CREATURE, EntityType.WOLF, 8);
+        none(helper, "vulgate:snowy_tundra", MobCategory.CREATURE, EntityType.GOAT);
+        none(helper, "minecraft:river", MobCategory.WATER_CREATURE, EntityType.SQUID);
+        helper.assertTrue(Blocks.BLUE_ICE.defaultBlockState().is(BlockTags.POLAR_BEARS_SPAWNABLE_ON_ALTERNATE), "no polar bears on glaciers");
+        looks(helper, "fluffy_cows", "minecraft:taiga", true);
+        looks(helper, "fluffy_cows", "vulgate:lush_desert", false);
+        looks(helper, "yellow_tortoises", "minecraft:savanna", true);
+        helper.assertTrue(Blocks.RED_SAND.defaultBlockState().is(BlockTags.ANIMALS_SPAWNABLE_ON), "no chickens on red sand");
+        none(helper, "minecraft:swamp", MobCategory.CREATURE, EntityType.COW);
+        none(helper, "vulgate:lush_river", MobCategory.WATER_AMBIENT, EntityType.SALMON);
+        none(helper, "minecraft:jungle", MobCategory.CREATURE, EntityType.COW);
         only(helper, "minecraft:dark_forest", MobCategory.CREATURE, EntityType.HOGLIN, 2);
         only(helper, "minecraft:dripstone_caves", MobCategory.MONSTER, EntityType.SLIME, 22);
         only(helper, "minecraft:ocean", MobCategory.UNDERGROUND_WATER_CREATURE, EntityType.GLOW_SQUID, 10);
@@ -58,6 +79,13 @@ public final class SpawnTest {
     private static void only(GameTestHelper helper, String biome, MobCategory category, EntityType<?> type, int weight) {
         List<SpawnerData> found = entries(helper, biome, category, type);
         helper.assertTrue(found.size() == 1 && found.getFirst().getWeight().asInt() == weight, biome + " has " + found);
+    }
+
+    private static void looks(GameTestHelper helper, String look, String biome, boolean expected) {
+        var tag = TagKey.create(Registries.BIOME, ResourceLocation.parse("nomansland:entity/spawns_" + look));
+        boolean found = helper.getLevel().registryAccess().registryOrThrow(Registries.BIOME)
+                .getHolderOrThrow(ResourceKey.create(Registries.BIOME, ResourceLocation.parse(biome))).is(tag);
+        helper.assertTrue(found == expected, look + " in " + biome + ": " + found);
     }
 
     private static void none(GameTestHelper helper, String biome, MobCategory category, EntityType<?> type) {

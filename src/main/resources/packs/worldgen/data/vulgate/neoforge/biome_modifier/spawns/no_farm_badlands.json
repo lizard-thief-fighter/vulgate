@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:badlands",
+    "minecraft:wooded_badlands"
+  ],
+  "entity_types": [
+    "minecraft:sheep",
+    "minecraft:cow",
+    "minecraft:pig"
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "replace": false,
   "values": [
-    "minecraft:taiga",
-    "minecraft:snowy_taiga",
+    "minecraft:frozen_river",
     "minecraft:grove",
     "minecraft:old_growth_spruce_taiga",
     "minecraft:river",
-    "minecraft:frozen_river"
+    "minecraft:snowy_taiga",
+    "minecraft:taiga"
   ]
 }

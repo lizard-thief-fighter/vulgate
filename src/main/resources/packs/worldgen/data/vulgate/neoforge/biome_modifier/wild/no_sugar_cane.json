@@ -1,0 +1,19 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      {
+        "type": "neoforge:not",
+        "value": "#vulgate:crop/sugar_cane"
+      }
+    ]
+  },
+  "features": [
+    "minecraft:patch_sugar_cane",
+    "minecraft:patch_sugar_cane_swamp",
+    "minecraft:patch_sugar_cane_badlands",
+    "minecraft:patch_sugar_cane_desert"
+  ]
+}

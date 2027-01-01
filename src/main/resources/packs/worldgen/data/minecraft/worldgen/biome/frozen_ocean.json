@@ -26,8 +26,7 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:iceberg_packed",
-      "minecraft:iceberg_blue"
+      "vulgate:glacier"
     ],
     [
       "minecraft:monster_room",
@@ -54,7 +53,7 @@
     ],
     [],
     [
-      "minecraft:spring_water",
+      "vulgate:ocean/spring_water",
       "minecraft:spring_lava"
     ],
     [
@@ -72,7 +71,12 @@
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {},
+  "spawn_costs": {
+    "minecraft:polar_bear": {
+      "energy_budget": 0.015,
+      "charge": 1.0
+    }
+  },
   "spawners": {
     "ambient": [
       {
@@ -174,5 +178,6 @@
     ]
   },
   "temperature": 0,
-  "temperature_modifier": "frozen"
+  "temperature_modifier": "frozen",
+  "creature_spawn_probability": 0.02
 }

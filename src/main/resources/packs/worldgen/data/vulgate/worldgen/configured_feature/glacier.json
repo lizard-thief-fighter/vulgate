@@ -1,0 +1,11 @@
+{
+  "type": "vulgate:glacier",
+  "config": {
+    "top": "vulgate:glacier/top",
+    "keel": "vulgate:glacier/keel",
+    "waves": "vulgate:shore/wave",
+    "wave_height": 24.0,
+    "blue_height": 8.0,
+    "blend": 8.0
+  }
+}

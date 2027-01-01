@@ -3,29 +3,29 @@
   "config": {
     "features": [
       {
-        "chance": 0.6,
+        "chance": 0.55,
         "feature": {
           "feature": "vulgate:tree/autumnal_oak_small",
           "placement": []
         }
       },
       {
-        "chance": 0.175,
+        "chance": 0.2889,
         "feature": {
           "feature": "vulgate:tree/autumnal_oak_large",
           "placement": []
         }
       },
       {
-        "chance": 0.9091,
+        "chance": 0.2188,
         "feature": {
-          "feature": "vulgate:tree/yellow_birch_small",
+          "feature": "vulgate:tree/yellow_birch_large",
           "placement": []
         }
       }
     ],
     "default": {
-      "feature": "vulgate:tree/yellow_birch_large",
+      "feature": "vulgate:tree/yellow_birch_small",
       "placement": []
     }
   }

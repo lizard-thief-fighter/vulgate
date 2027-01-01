@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:cache_2d",
+  "argument": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:abs",
+            "argument": {
+              "type": "minecraft:noise",
+              "noise": "vulgate:glacier/canyon_line",
+              "xz_scale": 1.0,
+              "y_scale": 0.0
+            }
+          },
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": 1.0,
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -0.5,
+              "argument2": {
+                "type": "minecraft:clamp",
+                "input": {
+                  "type": "minecraft:noise",
+                  "noise": "vulgate:glacier/canyon_width",
+                  "xz_scale": 1.0,
+                  "y_scale": 0.0
+                },
+                "min": -1.0,
+                "max": 1.0
+              }
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 0.012,
+          "argument2": {
+            "type": "minecraft:noise",
+            "noise": "vulgate:glacier/edge",
+            "xz_scale": 1.0,
+            "y_scale": 0.0
+          }
+        }
+      },
+      "points": [
+        {
+          "location": 0.045,
+          "derivative": 0,
+          "value": 0.0
+        },
+        {
+          "location": 0.07,
+          "derivative": 0,
+          "value": 1.0
+        }
+      ]
+    }
+  }
+}

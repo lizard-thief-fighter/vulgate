@@ -1,0 +1,22 @@
+{
+  "type": "vulgate:cave_patches",
+  "config": {
+    "biomes": "minecraft:lush_caves",
+    "replaceable": "#vulgate:cave_veridium_replaceable",
+    "patches": "vulgate:cave/veridium",
+    "core": {
+      "block": {
+        "Name": "create:veridium"
+      }
+    },
+    "core_above": 0.32,
+    "rim": {
+      "block": {
+        "Name": "minecraft:clay"
+      }
+    },
+    "rim_above": 0.06,
+    "cover": 6,
+    "min_y": 20
+  }
+}

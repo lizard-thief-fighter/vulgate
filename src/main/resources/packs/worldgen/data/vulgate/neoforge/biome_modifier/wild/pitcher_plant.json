@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#vulgate:crop/pitcher",
+  "features": "vulgate:wild/pitcher_plant",
+  "step": "vegetal_decoration"
+}

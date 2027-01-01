@@ -1,0 +1,32 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "vulgate:lush_desert"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:cow",
+      "weight": 4,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:pig",
+      "weight": 3,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:chicken",
+      "weight": 3,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:rabbit",
+      "weight": 3,
+      "minCount": 2,
+      "maxCount": 3
+    }
+  ]
+}

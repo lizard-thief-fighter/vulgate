@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "#vulgate:reference/nether/soul"
+    "#minecraft:is_nether"
   ]
 }

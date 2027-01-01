@@ -1,0 +1,12 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": "vulgate:arid_river",
+  "spawners": [
+    {
+      "type": "nomansland:billhook_bass",
+      "weight": 3,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

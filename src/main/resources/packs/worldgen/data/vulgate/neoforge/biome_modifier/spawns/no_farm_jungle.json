@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "minecraft:jungle",
+    "vulgate:cloud_forest"
+  ],
+  "entity_types": [
+    "minecraft:sheep",
+    "minecraft:cow",
+    "minecraft:rabbit"
+  ]
+}

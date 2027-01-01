@@ -1,0 +1,33 @@
+{
+  "type": "vulgate:set_spawns",
+  "biomes": [
+    "minecraft:meadow",
+    "minecraft:cherry_grove"
+  ],
+  "spawners": [
+    {
+      "type": "minecraft:sheep",
+      "weight": 2,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:cow",
+      "weight": 2,
+      "minCount": 2,
+      "maxCount": 4
+    },
+    {
+      "type": "minecraft:rabbit",
+      "weight": 2,
+      "minCount": 2,
+      "maxCount": 3
+    },
+    {
+      "type": "minecraft:pig",
+      "weight": 1,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

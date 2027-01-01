@@ -1,10 +1,6 @@
 {
   "replace": false,
   "values": [
-    "minecraft:old_growth_birch_forest",
-    "vulgate:lush_river",
-    "minecraft:jungle",
-    "vulgate:bayou",
-    "vulgate:cloud_forest"
+    "#vulgate:crop/rice"
   ]
 }
